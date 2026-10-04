@@ -1,5 +1,0 @@
-# L3.providers.desktop  net=tor on=vm-local
-# flutter test integration_test/providers_flow_test.dart -d linux --dart-define=ONION_DOMAIN=redacted-onion-address-1.onion --dart-define=API_TOKEN=throwaway-vm-test-token-public
-# cwd /home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app
-# started 2026-08-28T22:37:37Z
-
