@@ -1,0 +1,43 @@
+# L3.menus.desktop  net=tor on=vm
+# TMPDIR='/home/a/.cache/dl3/145500-menus' nix develop .#linux -c flutter test integration_test/menus_flow_test.dart -d linux --dart-define=ONION_DOMAIN=redacted-onion-address.onion --dart-define=API_TOKEN=<redacted> --dart-define=SOCKS_PORT=9050
+# cwd /home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app
+# started 2026-11-05T00:41:47Z
+
+warning: Git tree '/home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app' is dirty
+00:00 +0: loading /home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app/integration_test/menus_flow_test.dart
+Building Linux application...                                   
+✓ Built build/linux/x64/debug/bundle/selfprivacy
+00:00 +0: Navigate the main menus (automated)
+[90m[🌎 Easy Localization] [DEBUG] Localization initialized[0m
+[shot] 01-launch -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261105T014140-57bf.shots/01-launch.png
+[shot] 02-providers -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261105T014140-57bf.shots/02-providers.png
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: true
+  Actual: <false>
+App never reached the Providers screen — it likely could not connect within 180s.
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app/integration_test/menus_flow_test.dart:85:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app/integration_test/menus_flow_test.dart line 85
+The test description was:
+  Navigate the main menus (automated)
+════════════════════════════════════════════════════════════════════════════════════════════════════
+03:05 +0 -1: Navigate the main menus (automated) [E]
+  Test failed. See exception logs above.
+  The test description was: Navigate the main menus (automated)
+  
+03:05 +0 -1: (tearDownAll)
+03:05 +0 -1: Some tests failed.
+
+Failing tests:
+  /home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app/integration_test/menus_flow_test.dart: Navigate the main menus (automated)

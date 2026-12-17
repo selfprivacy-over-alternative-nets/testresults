@@ -1,0 +1,58 @@
+# install.usb-0d  net=- on=usb-0d
+# tools/e2e_install_usb.sh
+# ran as: ./dash run install.usb-0d --on usb-0d --to-usb /run/media/a/nixos-minimal-26.05-x86_64 --domain your-domain.example --wifi 'Galaxy A52 4677' --disk only --reach cloudflare --name buy --key /home/a/.ssh/selfprivacy-your-domain.example-20261210-2038_ed25519 --env TRANSPORT=https --env USB_DEV=/dev/sda --env USB_CONFIRMED=/dev/sda --env ISO_FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default --env FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-10T19:39:09Z
+
+ran as (every value written out):
+  DOMAIN=your-domain.example TRANSPORT=https KEY=/home/a/.ssh/selfprivacy-your-domain.example-20261210-2038_ed25519 USB_DEV=/dev/sda TARGET_DISK=only ISO_FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend WIFI_SSID='Galaxy A52 4677' WIFI_PSK=<hidden> CF_TUNNEL_TOKEN=<hidden> bash tools/e2e_install_usb.sh
+   your-domain.example exists in DNS ✓
+
+== 0. preflight — setup availability (USB + wifi spec) ==
+   wifi 'Galaxy A52 4677' is in range ✓ (internet via it not verified — that needs connecting)
+
+== 1. the installer image, from the public repo, with what this install needs ==
+   building/fetching the installer image from github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default (nix build) ...
+   20 parts to fetch and build
+   … 0% (0 of 20) building sp-install
+   … 10% (2 of 20) building system-path
+   … 20% (4 of 20) building X-Restart-Triggers-polkit
+   … 30% (6 of 20) building unit-polkit.service
+   … 40% (8 of 20) building unit-dbus-broker.service
+   … 50% (10 of 20) building user-units
+   … 60% (12 of 20) building etc
+   … 70% (14 of 20) building nixos-system-nixos-26.05.20261202.02c2b5b
+   … 80% (16 of 20) building efi-directory
+   … 90% (18 of 20) building efi-image_eltorito
+   … 100% (20 of 20) building nixos-minimal-26.05.20261202.02c2b5b-x86_64-linux.iso
+   20 parts fetched and built in 2m16s
+   (the image's whole build log: /home/a/.cache/selfprivacy-usb/image-logs/20261210-203910.log)
+   image: /home/a/.cache/selfprivacy-usb/iso/iso/nixos-minimal-26.05.20261202.02c2b5b-x86_64-linux.iso
+   installer image with this install's key and domain, disk, never-erase, secrets: /home/a/.cache/selfprivacy-usb/installer-with-key.iso
+   the stick will install SelfPrivacy for your-domain.example by itself; the disk it erases: the server's ONE internal disk, without a question (with several it asks)
+   never erased by this stick: the 3 serial number(s) of this computer's own disks
+   credentials it carries: CF_TUNNEL_TOKEN WIFI_SSID WIFI_PSK
+
+== 2. write the stick (ERASED): /dev/sda ==
+   (confirmed by name on the command line: dash showed this drive with the other removable drives)
+   unmounted /dev/sda1
+   wiped what an earlier image on this stick may have left after it (MiB 1537 on)
+   … 100% (1611857920 of 1611857920) writing the stick
+   1537 MiB written in 4s
+   verified: /dev/sda holds the image byte for byte (1611857920 bytes)
+   the stick's block is written after the image (MiB 1538): the installer overwrites it once the install is done —
+   a used stick holds no credential and never installs again
+
+==    done — you may REMOVE the USB from this device. ==
+
+== 3. start the SERVER from the stick — it installs by itself ==
+>>> Put the stick into the SERVER, the server's network cable into your router, and switch it on so that it starts from
+    the stick (its boot menu: often F12, F11, F9 or Esc right after switching on).
+    (A computer that refuses to start from the stick: switch "Secure Boot" off in its setup. A start menu that lists the stick
+    twice: take the entry that says UEFI.)
+    Nothing is typed on the server: the stick carries your domain and the credentials and installs by itself.
+    It ERASES the server's one internal disk — it shows that disk for 30 seconds first (switching the server off stops it).
+    This computer watches when it is on the same network (the server is the one host that accepts this install's key).
+   looking for the server started from the stick (up to 20 min) ...
+the server did not show up on this network. The stick installs by itself wherever it is started — but this computer
+can only watch, stamp and verify a server on its own network: is its cable in the same router? (its SSH accepts only /home/a/.ssh/selfprivacy-your-domain.example-20261210-2038_ed25519)

@@ -1,0 +1,25 @@
+# install.usb-0d  net=- on=usb-0d
+# tools/e2e_install_usb.sh
+# ran as: ./dash run install.usb-0d --on usb-0d --to-usb /run/media/a/selfprivacy --domain your-domain.example --wifi Example WiFi --disk only --reach cloudflare --name buy --key /home/a/.ssh/selfprivacy-your-domain.example-20261204-2130_ed25519 --env TRANSPORT=https --env USB_DEV=/dev/sda --env USB_CONFIRMED=/dev/sda --env ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default --env FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-04T20:30:46Z
+
+ran as (every value written out):
+  DOMAIN=your-domain.example TRANSPORT=https KEY=/home/a/.ssh/selfprivacy-your-domain.example-20261204-2130_ed25519 USB_DEV=/dev/sda TARGET_DISK=only ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend WIFI_SSID=Example WiFi WIFI_PSK=<hidden> CF_TUNNEL_TOKEN=<hidden> bash tools/e2e_install_usb.sh
+   your-domain.example exists in DNS ✓
+
+[1m== 0. preflight — setup availability (USB + wifi spec) ==[0m
+   wifi 'Example WiFi' is in range ✓ (internet via it not verified — that needs connecting)
+
+[1m== 1. the installer image, from the public repo, with what this install needs ==[0m
+   building/fetching the installer image from github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default (nix build) ...
+   image: /home/a/.cache/selfprivacy-usb/iso/iso/nixos-minimal-25.11.20260207.23d72da-x86_64-linux.iso
+   installer image with this install's key and domain, disk, never-erase, secrets: /home/a/.cache/selfprivacy-usb/installer-with-key.iso
+   the stick will install SelfPrivacy for your-domain.example by itself; the disk it erases: the server's ONE internal disk, without a question (with several it asks)
+   never erased by this stick: the 3 serial number(s) of this computer's own disks
+   credentials it carries: CF_TUNNEL_TOKEN WIFI_SSID WIFI_PSK
+
+[1m== 2. write the stick (ERASED): /dev/sda ==[0m
+   (confirmed by name on the command line: dash showed this drive with the other removable drives)
+umount: /run/media/a/selfprivacy: target is busy.
+could not unmount /dev/sda

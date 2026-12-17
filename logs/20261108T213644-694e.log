@@ -1,0 +1,27 @@
+# L3.nextcloud.desktop  net=tor on=vm
+# TMPDIR='/home/a/.cache/dl3/44286-nextcloud' nix develop .#linux -c flutter test integration_test/nextcloud_flow_test.dart -d linux --dart-define=ONION_DOMAIN=redacted-onion-address.onion --dart-define=API_TOKEN=<redacted> --dart-define=SOCKS_PORT=9050
+# cwd /home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app
+# started 2026-11-08T20:36:50Z
+
+warning: Git tree '/home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app' is dirty
+00:00 +0: loading /home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app/integration_test/nextcloud_flow_test.dart
+Building Linux application...                                   
+✓ Built build/linux/x64/debug/bundle/selfprivacy
+00:00 +0: Open the Nextcloud service detail (automated)
+[90m[🌎 Easy Localization] [DEBUG] Localization initialized[0m
+GraphQL Response: QueryResult(source: QueryResultSource.network, data: {api: {version: 3.8.3, __typename: Api}, __typename: Query}, context: Context({ResponseExtensions: Instance of 'ResponseExtensions', HttpLinkResponseContext: Instance of 'HttpLinkResponseContext'}), exception: null, timestamp: 2026-11-08 21:37:24.480549)
+[shot] 01-launch -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213644-694e.shots/01-launch.png
+[DEV] Services fetched: 7 services: gitea(ServiceStatus.failed), jitsi-meet(ServiceStatus.active), simple-nixos-mailserver(ServiceStatus.inactive), matrix(ServiceStatus.active), nextcloud(ServiceStatus.active), monitoring(ServiceStatus.active), selfprivacy-api(ServiceStatus.active)
+[90m[🌎 Easy Localization] [DEBUG] Start[0m
+[90m[🌎 Easy Localization] [DEBUG] Init state[0m
+[90m[🌎 Easy Localization] [DEBUG] Build[0m
+[90m[🌎 Easy Localization] [DEBUG] Init Localization Delegate[0m
+[90m[🌎 Easy Localization] [DEBUG] Init provider[0m
+[90m[🌎 Easy Localization] [DEBUG] Load Localization Delegate[0m
+[90m[🌎 Easy Localization] [DEBUG] Load asset from assets/translations[0m
+[90m[🌎 Easy Localization] [DEBUG] Load asset from assets/translations[0m
+[shot] 02-providers -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213644-694e.shots/02-providers.png
+[shot] 03-services -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213644-694e.shots/03-services.png
+[shot] 04-nextcloud-detail -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213644-694e.shots/04-nextcloud-detail.png
+00:12 +1: (tearDownAll)
+00:12 +1: All tests passed!

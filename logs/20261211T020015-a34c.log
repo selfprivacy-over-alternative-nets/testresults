@@ -1,0 +1,43 @@
+# reach.cloudflare-buy  net=- on=usb-0d
+# bash tools/add-cloudflare.sh --key "${KEY:?--key <SSH_KEY> is required}" --ip "${IP:?--ip <BOX_LAN_IP> is required}" --setup "${SP_SETUP:?dash sets SP_SETUP from --on}" --method cloudflare --cf-named --domain-kind paid --domain "${DOMAIN:?--env DOMAIN=<YOUR_DOMAIN> is required}"
+# ran as: ./dash run reach.cloudflare-buy --on usb-0d --ip 192.168.49.160 --env DOMAIN=your-domain.example --key /home/a/.ssh/selfprivacy-your-domain.example-20261211-0147_ed25519
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-11T01:00:20Z
+
+
+== public reachability — how will the box be reached from the internet? ==
+
+== 0/4  checking the box @ 192.168.49.160 ==
+Warning: Permanently added '192.168.49.160' (ED25519) to the list of known hosts.
+Warning: Permanently added '192.168.49.160' (ED25519) to the list of known hosts.
+Warning: Permanently added '192.168.49.160' (ED25519) to the list of known hosts.
+box ok — internal domain your-domain.example
+
+== 3/4  configuring: cloudflare ==
+Warning: Permanently added '192.168.49.160' (ED25519) to the list of known hosts.
+Warning: Permanently added '192.168.49.160' (ED25519) to the list of known hosts.
+✓ the server already holds this tunnel token (it came with the stick); its tunnel service is left as it is.
+Warning: Permanently added '192.168.49.160' (ED25519) to the list of known hosts.
+✓ the tunnel runs as a service of the server (it comes back after a restart) and Cloudflare registered its connection.
+
+== Your registrar: are the settings of your-domain.example right for Cloudflare? ==
+   ✓ registered: your-domain.example is active at the registry of .nl — registrar: RVLT-Domains B.V.; last change there: 8 Dec 2026, 19:41
+   ✓ nameservers: Cloudflare's two (kia.ns.cloudflare.com, owen.ns.cloudflare.com) — in the registry's database, published by all of the registry's 3 nameservers, and the two Cloudflare gave your-domain.example
+   ✓ DNSSEC: off — no key in the registry's database, no record at any of the registry's 3 nameservers
+   ✓ the world: public resolvers (1.1.1.1, 8.8.8.8, 9.9.9.9) go to Cloudflare's nameservers for your-domain.example and get an answer
+   everything at your registrar is right — nothing to do there.
+   (Read from the registry, where every setting of your registrar that plays a part ends up; its own pages are behind your login.
+    Its glue records, its own DNS records and DynDNS play no part while the nameservers are Cloudflare's. Automatic renewal shows only there.)
+
+== Cloudflare: is your-domain.example ready for the tunnel? ==
+   ✓ Cloudflare: api, auth, cloud, git, matrix, meet — each name has its record and Cloudflare proxies it
+   ✓ the way in: https://api.your-domain.example/api/version answers through Cloudflare
+   ✓ the tunnel's routes: api, auth, cloud, git, matrix, meet → https://localhost:443, certificate verification off (Cloudflare's configuration no. 1)
+   everything is in place — the server answers from the internet.
+Checking it's reachable from anywhere on the internet. A brand-new address can take a couple of
+minutes to go live — this is automatic, just wait. Each check is shown below:
+   ✓ check #1 (0s): LIVE — https://api.your-domain.example responds from the public internet.
+Integration test:
+   ./dash run L3.connect.desktop --on usb-0d --reach cloudflare --name buy --net https --ip 192.168.49.160 --key ~/.ssh/selfprivacy-your-domain.example-20261211-0147_ed25519 --token "$(ssh -i ~/.ssh/selfprivacy-your-domain.example-20261211-0147_ed25519 -o BatchMode=yes -o ConnectTimeout=8 -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null root@192.168.49.160 "python3 -c 'import json;print(json.load(open(\"/etc/selfprivacy/secrets.json\"))[\"api\"][\"token\"])'")"
+
+== 4/4  done (cloudflare) ==

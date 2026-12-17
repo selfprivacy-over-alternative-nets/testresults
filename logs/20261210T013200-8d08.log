@@ -1,0 +1,41 @@
+# reach.tailscale  net=- on=usb-0d
+# bash tools/add-cloudflare.sh --key "${KEY:?--key <SSH_KEY> is required}" --ip "${IP:?--ip <BOX_LAN_IP> is required}" --setup "${SP_SETUP:?dash sets SP_SETUP from --on}" --method tailscale
+# ran as: ./dash run reach.tailscale --on usb-0d --ip 192.168.1.201 --env DOMAIN=selfprivacy.box --key /home/a/.ssh/selfprivacy-selfprivacy.box-20261210-0120_ed25519
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-10T00:32:05Z
+
+
+== public reachability — how will the box be reached from the internet? ==
+
+== 0/4  checking the box @ 192.168.1.201 ==
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+box ok — internal domain selfprivacy.box
+
+== 3/4  configuring: tailscale ==
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+✓ Tailscale runs on the server: a service of its system, which starts whenever the server starts.
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+checking your auth key (joining the tailnet) …
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+✓ auth key accepted — the box is on your tailnet.
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+✓ clean name: selfprivacy.tail-example.ts.net
+turning on Funnel :443 (Tailscale terminates TLS with a valid cert) …
+waiting for Funnel to come up (first HTTPS cert can take ~30s) …
+Warning: Permanently added '192.168.1.201' (ED25519) to the list of known hosts.
+✓ Tailscale Funnel configured on the box: https://selfprivacy.tail-example.ts.net  (valid cert, no port-forward, CGNAT-proof)
+Checking it's reachable from anywhere on the internet. A brand-new address can take a couple of
+minutes to go live — this is automatic, just wait. Each check is shown below:
+   · check #1 (12s): no response yet (timed out) — checking again in 10s …
+   · check #2 (34s): no response yet (timed out) — checking again in 15s …
+   ✓ check #3 (49s): LIVE — https://selfprivacy.tail-example.ts.net responds from the public internet.
+Integration test: dash has no automated L3 over a one-hostname tunnel yet — drive the app with the ./dash app command at the end of this run, then log it:
+   ./dash report L3.connect.desktop --status <pass|fail> --duration <seconds> --on usb-0d --reach tailscale --net https --ip 192.168.1.201 --key ~/.ssh/selfprivacy-selfprivacy.box-20261210-0120_ed25519
+NOTE: Funnel is ONE hostname → the app connects at the apex (HTTPS_APEX, below). The full api./cloud./… suite needs a real domain + Cloudflare named tunnel or port-forward.
+
+== 4/4  done (tailscale) ==

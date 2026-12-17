@@ -1,0 +1,460 @@
+# L1.api-suite  net=- on=-
+# nix build --no-link -L .#checks.x86_64-linux.default .#checks.x86_64-linux.fmt-check .#checks.x86_64-linux.i18n-integrity .#checks.x86_64-linux.pam-email-selfprivacy-vm-integration && nix develop -L .#ci-bandit --command bandit -ll -r selfprivacy_api
+# ran as: ./dash run L1.api-suite
+# cwd /home/a/git/personal/selfprivacy/selfprivacy-api
+# started 2026-12-16T11:56:51Z
+
+these 18 derivations will be built:
+  /nix/store/d1mvjy87mp1zg5gnliiykllb2c821v3g-initrd-fstab.drv
+  /nix/store/0vcr8s3hzg5dy738mjkgdcp1m2ngrhc7-initrd-system.conf.drv
+  /nix/store/xvqhlb4gnyzgn47g5ijkf2nx28mrigcn-unit-initrd-parse-etc.service.drv
+  /nix/store/j1mdpjvimzllb5y2gjrrhnirpfff5hld-initrd-units.drv
+  /nix/store/2jg7j5x98dbpxflhiahl0lcq18lf4pnq-initrd-linux-6.18.64.drv
+  /nix/store/4j9h6qh3acq476lfkv3frkyjwf2lk5cb-etc-fstab.drv
+  /nix/store/qvhc5m07kv4qx5z0y9g8flragiyzpr88-etc.drv
+  /nix/store/f5k6zyp98yjv99zjb6av32qa3zvibgjw-activate.drv
+  /nix/store/lv8dg9d5i53awkwr72830ksg8xa6ycn7-boot.json.drv
+  /nix/store/4lvc8rblhplg2nxnaa9bpjz5ia92qgzd-nixos-system-machine-test.drv
+  /nix/store/s329bripbww502ckxq4imxf5d730df2n-closure-info.drv
+  /nix/store/9mqghn66242absadp8xl3sm6dzpyg84i-run-nixos-vm.drv
+  /nix/store/78516h3g67raikbdx5nymd3g5x5w0ff9-nixos-vm.drv
+  /nix/store/aam4zik9f4v1gaf08l8kf1v0v905wwr3-sp-api-fmt-check.drv
+  /nix/store/hds2v76q02dk7xa89arn43gwp1s70n3h-driverConfiguration.json.drv
+  /nix/store/kangnlgx4j55hysv7b9gs54v2vd4x7xj-sp-api-i18n-integrity.drv
+  /nix/store/svf8pq6yqnwvfci6j4ldwm3fxfwihfq0-nixos-test-driver-default.drv
+  /nix/store/vp8kwqirh65zlsjxls25yzf8li1il18j-vm-test-run-default.drv
+building '/nix/store/aam4zik9f4v1gaf08l8kf1v0v905wwr3-sp-api-fmt-check.drv'...
+sp-api-fmt-check> All done! ✨ 🍰 ✨
+sp-api-fmt-check> 267 files would be left unchanged.
+building '/nix/store/4j9h6qh3acq476lfkv3frkyjwf2lk5cb-etc-fstab.drv'...
+building '/nix/store/d1mvjy87mp1zg5gnliiykllb2c821v3g-initrd-fstab.drv'...
+building '/nix/store/qvhc5m07kv4qx5z0y9g8flragiyzpr88-etc.drv'...
+building '/nix/store/0vcr8s3hzg5dy738mjkgdcp1m2ngrhc7-initrd-system.conf.drv'...
+building '/nix/store/f5k6zyp98yjv99zjb6av32qa3zvibgjw-activate.drv'...
+building '/nix/store/kangnlgx4j55hysv7b9gs54v2vd4x7xj-sp-api-i18n-integrity.drv'...
+sp-api-i18n-integrity> selfprivacy_api/exceptions/system.py:63: warning: Message contains an embedded URL.  Better move it out of the translatable string, see https://www.gnu.org/software/gettext/manual/html_node/No-embedded-URLs.html
+sp-api-i18n-integrity> ................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/ar/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ..................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/az/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/be/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/cs/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/de/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/eo/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ...................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/es/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/et/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ..................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/fr/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................. done.
+sp-api-i18n-integrity> selfprivacy_api/locale/he/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/id/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ..................................... done.
+sp-api-i18n-integrity> .................................. done.
+sp-api-i18n-integrity> selfprivacy_api/locale/ja/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................. done.
+sp-api-i18n-integrity> selfprivacy_api/locale/ka/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/kk/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/lv/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ..................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/mk/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/nl/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/pl/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................... done.
+sp-api-i18n-integrity> ....................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/sk/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ..................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/sl/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ......................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/th/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ...................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/uk/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ...................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/uz/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> .................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/zh_Hans/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> ..................................... done.
+sp-api-i18n-integrity> selfprivacy_api/locale/zh_Hant/LC_MESSAGES/messages.po:7: warning: header field 'PO-Revision-Date' still has the initial default value
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/messages.pot       1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/messages.pot  2026-12-16 11:57:12.299645044 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/ar/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/ar/LC_MESSAGES/messages.po    2026-12-16 11:57:12.322839250 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/az/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/az/LC_MESSAGES/messages.po    2026-12-16 11:57:12.352839442 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/be/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/be/LC_MESSAGES/messages.po    2026-12-16 11:57:12.384839647 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/cs/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/cs/LC_MESSAGES/messages.po    2026-12-16 11:57:12.428839928 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/de/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/de/LC_MESSAGES/messages.po    2026-12-16 11:57:12.464840158 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/eo/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/eo/LC_MESSAGES/messages.po    2026-12-16 11:57:12.499840382 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/es/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/es/LC_MESSAGES/messages.po    2026-12-16 11:57:12.539840638 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/et/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/et/LC_MESSAGES/messages.po    2026-12-16 11:57:12.573840855 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/fr/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/fr/LC_MESSAGES/messages.po    2026-12-16 11:57:12.611841098 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/he/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/he/LC_MESSAGES/messages.po    2026-12-16 11:57:12.650841347 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/id/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/id/LC_MESSAGES/messages.po    2026-12-16 11:57:12.706841705 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/it/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/it/LC_MESSAGES/messages.po    2026-12-16 11:57:12.773842134 +0000
+sp-api-i18n-integrity> @@ -622,6 +622,10 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr "Impostazioni SSH modificate"
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +#, fuzzy
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr "Impostazioni SSH modificate"
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr "Avvio ricostruzione del sistema"
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/ja/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/ja/LC_MESSAGES/messages.po    2026-12-16 11:57:12.821842441 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/ka/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/ka/LC_MESSAGES/messages.po    2026-12-16 11:57:12.863842709 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/kk/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/kk/LC_MESSAGES/messages.po    2026-12-16 11:57:12.899842939 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/lv/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/lv/LC_MESSAGES/messages.po    2026-12-16 11:57:12.934843163 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/mk/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/mk/LC_MESSAGES/messages.po    2026-12-16 11:57:12.976843432 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/nl/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/nl/LC_MESSAGES/messages.po    2026-12-16 11:57:13.018843700 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/pl/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/pl/LC_MESSAGES/messages.po    2026-12-16 11:57:13.054843930 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/ru/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/ru/LC_MESSAGES/messages.po    2026-12-16 11:57:13.106844263 +0000
+sp-api-i18n-integrity> @@ -631,6 +631,10 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr "Настройки SSH изменены"
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +#, fuzzy
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr "Настройки SSH изменены"
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr "Запуск пересборки системы"
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/sk/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/sk/LC_MESSAGES/messages.po    2026-12-16 11:57:13.170844672 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/sl/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/sl/LC_MESSAGES/messages.po    2026-12-16 11:57:13.211844934 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/th/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/th/LC_MESSAGES/messages.po    2026-12-16 11:57:13.271845318 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/uk/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/uk/LC_MESSAGES/messages.po    2026-12-16 11:57:13.320845631 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/uz/LC_MESSAGES/messages.po 1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/uz/LC_MESSAGES/messages.po    2026-12-16 11:57:13.364845912 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/zh_Hans/LC_MESSAGES/messages.po    1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/zh_Hans/LC_MESSAGES/messages.po       2026-12-16 11:57:13.410846206 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/zh_Hant/LC_MESSAGES/messages.po    1970-01-01 00:00:01.000000000 +0000
+sp-api-i18n-integrity> +++ selfprivacy_api/locale/zh_Hant/LC_MESSAGES/messages.po       2026-12-16 11:57:13.459846520 +0000
+sp-api-i18n-integrity> @@ -536,6 +536,9 @@
+sp-api-i18n-integrity>  msgid "SSH settings changed"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> +msgid "Tor settings changed"
+sp-api-i18n-integrity> +msgstr ""
+sp-api-i18n-integrity> +
+sp-api-i18n-integrity>  msgid "Starting system rebuild"
+sp-api-i18n-integrity>  msgstr ""
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> 
+sp-api-i18n-integrity> ERROR: i18n files are stale.
+sp-api-i18n-integrity> Run 'nix run .#gettext-extract' and commit the result.
+error: Cannot build '/nix/store/kangnlgx4j55hysv7b9gs54v2vd4x7xj-sp-api-i18n-integrity.drv'.
+       Reason: builder failed with exit code 1.
+       Output paths:
+         /nix/store/31gbrwarakszlmhjsc0clzfbjfwwyn6a-sp-api-i18n-integrity
+       Last 25 log lines:
+       > @@ -536,6 +536,9 @@
+       >  msgid "SSH settings changed"
+       >  msgstr ""
+       >
+       > +msgid "Tor settings changed"
+       > +msgstr ""
+       > +
+       >  msgid "Starting system rebuild"
+       >  msgstr ""
+       >
+       > --- /nix/store/l74qfnj7662iwyfhirg0y7k5b92s4kx8-source/selfprivacy_api/locale/zh_Hant/LC_MESSAGES/messages.po    1970-01-01 00:00:01.000000000 +0000
+       > +++ selfprivacy_api/locale/zh_Hant/LC_MESSAGES/messages.po  2026-12-16 11:57:13.459846520 +0000
+       > @@ -536,6 +536,9 @@
+       >  msgid "SSH settings changed"
+       >  msgstr ""
+       >
+       > +msgid "Tor settings changed"
+       > +msgstr ""
+       > +
+       >  msgid "Starting system rebuild"
+       >  msgstr ""
+       >
+       >
+       > ERROR: i18n files are stale.
+       > Run 'nix run .#gettext-extract' and commit the result.
+       For full logs, run:
+         nix-store -l /nix/store/kangnlgx4j55hysv7b9gs54v2vd4x7xj-sp-api-i18n-integrity.drv

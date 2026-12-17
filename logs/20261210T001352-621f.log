@@ -1,0 +1,22 @@
+# install.usb-0d  net=- on=usb-0d
+# tools/e2e_install_usb.sh
+# ran as: ./dash run install.usb-0d --on usb-0d --to-usb /run/media/a/nixos-minimal-25.11-x86_64 --domain selfprivacy.box --wifi 'Example WiFi' --disk only --reach tailscale --key /home/a/.ssh/selfprivacy-selfprivacy.box-20261210-0013_ed25519 --env TRANSPORT=https --env USB_DEV=/dev/sda --env USB_CONFIRMED=/dev/sda --env ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default --env FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-09T23:13:52Z
+
+ran as (every value written out):
+  DOMAIN=selfprivacy.box TRANSPORT=https KEY=/home/a/.ssh/selfprivacy-selfprivacy.box-20261210-0013_ed25519 USB_DEV=/dev/sda TARGET_DISK=only ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend WIFI_SSID='Example WiFi' WIFI_PSK=<hidden> bash tools/e2e_install_usb.sh
+   warning: selfprivacy.box does not resolve yet — fine before its records are written, wrong if it is a typo
+
+== 0. preflight — setup availability (USB + wifi spec) ==
+   wifi 'Example WiFi' is in range ✓ (internet via it not verified — that needs connecting)
+
+== 1. the installer image, from the public repo, with what this install needs ==
+   building/fetching the installer image from github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default (nix build) ...
+unpacking 'github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor/467536b6c061fc32192798d01a602d2af3b49239' into the Git cache...
+this derivation will be built:
+  /nix/store/xws0kqf12kzc22vaa3jfjqwczmkf1inj-nixos-minimal-25.11.20260207.23d72da-x86_64-linux.iso.drv
+building '/nix/store/xws0kqf12kzc22vaa3jfjqwczmkf1inj-nixos-minimal-25.11.20260207.23d72da-x86_64-linux.iso.drv'...
+nixos-minimal> structuredAttrs is enabled
+nixos-minimal> Parallel mksquashfs: Using 16 processors
+nixos-minimal> Creating 4.0 filesystem on nix-store.squashfs, block size 1048576.

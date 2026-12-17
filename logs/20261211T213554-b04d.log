@@ -1,0 +1,12 @@
+# install.usb-0d  net=- on=usb-0d
+# tools/e2e_install_usb.sh
+# ran as: ./dash run install.usb-0d --on usb-0d --to-usb /run/media/a/nixos-minimal-26.05-x86_64 --domain your-domain.example --wifi 'Example WiFi' --disk only --reach cloudflare --name buy --key /home/a/.ssh/selfprivacy-your-domain.example-20261211-2135_ed25519 --env TRANSPORT=https --env USB_DEV=/dev/sda --env USB_CONFIRMED=/dev/sda --env ISO_FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default --env FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-11T20:35:54Z
+
+ran as (every value written out):
+  DOMAIN=your-domain.example TRANSPORT=https KEY=/home/a/.ssh/selfprivacy-your-domain.example-20261211-2135_ed25519 USB_DEV=/dev/sda TARGET_DISK=only ISO_FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend WIFI_SSID='Example WiFi' WIFI_PSK=<hidden> CF_TUNNEL_TOKEN=<hidden> bash tools/e2e_install_usb.sh
+   your-domain.example exists in DNS ✓
+
+== 0. preflight — setup availability (USB + wifi spec) ==
+   ⚠ wifi 'Example WiFi' is NOT visible in a scan — aborting.

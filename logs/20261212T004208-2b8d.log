@@ -1,0 +1,20 @@
+# reach.cloudflare-buy  net=- on=usb-0d
+# bash tools/add-cloudflare.sh --key "${KEY:?--key <SSH_KEY> is required}" --ip "${IP:?--ip <BOX_LAN_IP> is required}" --setup "${SP_SETUP:?dash sets SP_SETUP from --on}" --method cloudflare --cf-named --domain-kind paid --domain "${DOMAIN:?--env DOMAIN=<YOUR_DOMAIN> is required}"
+# ran as: ./dash run reach.cloudflare-buy --on usb-0d --ip 192.168.49.160 --env DOMAIN=your-domain.example --key /home/a/.ssh/selfprivacy-your-domain.example-20261212-0026_ed25519
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-11T23:42:13Z
+
+
+== public reachability — how will the box be reached from the internet? ==
+
+== 0/4  checking the box @ 192.168.49.160 ==
+box ok — internal domain your-domain.example
+
+== 3/4  configuring: cloudflare ==
+✓ the server already holds this tunnel token (it came with the stick); its tunnel service is left as it is.
+✓ the tunnel runs as a service of the server (it comes back after a restart) and Cloudflare registered its connection.
+
+== 12. Verify your-domain.example is reachable from the internet (max 10 minutes) ==
+   A brand-new address can take a few minutes to go live — this is automatic, just wait.
+   ✓ check #1 (0s): https://api.your-domain.example is live
+== 4/4  done (cloudflare) ==

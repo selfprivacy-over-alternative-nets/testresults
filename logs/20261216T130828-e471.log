@@ -1,0 +1,607 @@
+# L2.backend  net=https on=test-vm
+# nix build .#checks.x86_64-linux.https-integration --no-link -L
+# ran as: ./dash run L2.backend --net https
+# cwd /home/a/git/personal/selfprivacy/selfprivacy-tor-tests
+# started 2026-12-16T12:08:45Z
+
+... [546 lines trimmed] ...
+vm-test-run-selfprivacy-https-integration> backend # [    2.252427] systemd-modules-load[93]: Inserted module 'dm_mod'
+vm-test-run-selfprivacy-https-integration> backend # [    2.254963] systemd-modules-load[93]: Inserted module 'virtio_gpu'
+vm-test-run-selfprivacy-https-integration> backend # [    2.256649] systemd[1]: Starting Create System Files and Directories...
+vm-test-run-selfprivacy-https-integration> backend # [    2.270386] systemd[1]: Finished Create System Files and Directories.
+vm-test-run-selfprivacy-https-integration> backend # [    2.281222] systemd-udevd[105]: Using default interface naming scheme 'v260'.
+vm-test-run-selfprivacy-https-integration> backend # [    2.301455] systemd[1]: Started Rule-based Manager for Device Events and Files.
+vm-test-run-selfprivacy-https-integration> backend # [    2.320346] systemd[1]: Finished Coldplug All udev Devices.
+vm-test-run-selfprivacy-https-integration> backend # [    2.321727] systemd[1]: Reached target System Initialization.
+vm-test-run-selfprivacy-https-integration> backend # [    2.323053] systemd[1]: Reached target Basic System.
+vm-test-run-selfprivacy-https-integration> backend # [    2.748170] uhci_hcd 0000:00:01.2: UHCI Host Controller
+vm-test-run-selfprivacy-https-integration> backend # [    2.751420] uhci_hcd 0000:00:01.2: new USB bus registered, assigned bus number 1
+vm-test-run-selfprivacy-https-integration> backend # [    2.753300] uhci_hcd 0000:00:01.2: detected 2 ports
+vm-test-run-selfprivacy-https-integration> backend # [    2.754944] uhci_hcd 0000:00:01.2: irq 11, io port 0x0000c100
+vm-test-run-selfprivacy-https-integration> backend # [    2.756718] usb usb1: New USB device found, idVendor=1d6b, idProduct=0001, bcdDevice= 6.18
+vm-test-run-selfprivacy-https-integration> backend # [    2.758572] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+vm-test-run-selfprivacy-https-integration> backend # [    2.760396] usb usb1: Product: UHCI Host Controller
+vm-test-run-selfprivacy-https-integration> backend # [    2.761549] usb usb1: Manufacturer: Linux 6.18.66 uhci_hcd
+vm-test-run-selfprivacy-https-integration> backend # [    2.763321] usb usb1: SerialNumber: 0000:00:01.2
+vm-test-run-selfprivacy-https-integration> backend # [    2.774215] hub 1-0:1.0: USB hub found
+vm-test-run-selfprivacy-https-integration> backend # [    2.775457] hub 1-0:1.0: 2 ports detected
+vm-test-run-selfprivacy-https-integration> backend # [    2.802381] virtio_blk virtio5: 4/0/0 default/read/poll queues
+vm-test-run-selfprivacy-https-integration> backend # [    2.805649] SCSI subsystem initialized
+vm-test-run-selfprivacy-https-integration> backend # [    2.810160] virtio_blk virtio5: [vda] 2097152 512-byte logical blocks (1.07 GB/1.00 GiB)
+vm-test-run-selfprivacy-https-integration> backend # [    2.815438] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+vm-test-run-selfprivacy-https-integration> backend # [    2.818906] serio: i8042 KBD port at 0x60,0x64 irq 1
+vm-test-run-selfprivacy-https-integration> backend # [    2.820239] serio: i8042 AUX port at 0x60,0x64 irq 12
+vm-test-run-selfprivacy-https-integration> backend # [    2.597892] (udev-worker)[132]: eth1: Config file /etc/systemd/network/40-eth1.link is applied to device based on potentially unpredictable interface name.
+vm-test-run-selfprivacy-https-integration> backend # [    2.601735] systemd[1]: Starting Virtual Console Setup...
+vm-test-run-selfprivacy-https-integration> backend # [    2.603234] (udev-worker)[132]: Network interface NamePolicy= disabled on kernel command line.
+vm-test-run-selfprivacy-https-integration> backend # [    2.610666] (udev-worker)[121]: Network interface NamePolicy= disabled on kernel command line.
+vm-test-run-selfprivacy-https-integration> backend # [    2.881785] scsi host0: ata_piix
+vm-test-run-selfprivacy-https-integration> backend # [    2.884228] scsi host1: ata_piix
+vm-test-run-selfprivacy-https-integration> backend # [    2.885222] ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc1e0 irq 14 lpm-pol 0
+vm-test-run-selfprivacy-https-integration> backend # [    2.886958] ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc1e8 irq 15 lpm-pol 0
+vm-test-run-selfprivacy-https-integration> backend # [    2.888975] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input0
+vm-test-run-selfprivacy-https-integration> backend # [    2.630422] systemd[1]: Found device /dev/disk/by-label/nixos.
+vm-test-run-selfprivacy-https-integration> backend # [    2.633880] systemd[1]: Reached target Initrd Root Device.
+vm-test-run-selfprivacy-https-integration> backend # [    2.638261] systemd[1]: Starting File System Check on /dev/disk/by-label/nixos...
+vm-test-run-selfprivacy-https-integration> backend # [    2.642225] systemd-vconsole-setup[144]: Configuration of first virtual console was skipped, ignoring remaining ones.
+vm-test-run-selfprivacy-https-integration> backend # [    2.656876] systemd[1]: Finished Virtual Console Setup.
+vm-test-run-selfprivacy-https-integration> backend # [    2.677523] systemd-fsck[159]: nixos: clean, 12/65536 files, 13019/262144 blocks
+vm-test-run-selfprivacy-https-integration> backend # [    2.689857] systemd[1]: Finished File System Check on /dev/disk/by-label/nixos.
+vm-test-run-selfprivacy-https-integration> backend # [    3.023496] usb 1-1: new full-speed USB device number 2 using uhci_hcd
+vm-test-run-selfprivacy-https-integration> backend # [    3.052510] ata2: found unknown device (class 0)
+vm-test-run-selfprivacy-https-integration> backend # [    3.054622] ata2.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+vm-test-run-selfprivacy-https-integration> backend # [    3.058565] scsi 1:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+vm-test-run-selfprivacy-https-integration> backend # [    3.114459] sr 1:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+vm-test-run-selfprivacy-https-integration> backend # [    3.140726] cdrom: Uniform CD-ROM driver Revision: 3.20
+vm-test-run-selfprivacy-https-integration> backend # [    3.194106] usb 1-1: New USB device found, idVendor=0627, idProduct=0001, bcdDevice= 0.00
+vm-test-run-selfprivacy-https-integration> backend # [    3.196373] usb 1-1: New USB device strings: Mfr=1, Product=3, SerialNumber=10
+vm-test-run-selfprivacy-https-integration> backend # [    3.198133] usb 1-1: Product: QEMU USB Tablet
+vm-test-run-selfprivacy-https-integration> backend # [    3.199241] usb 1-1: Manufacturer: QEMU
+vm-test-run-selfprivacy-https-integration> backend # [    3.200178] usb 1-1: SerialNumber: 28754-0000:00:01.2-1
+vm-test-run-selfprivacy-https-integration> backend # [    3.228920] hid: raw HID events driver (C) Jiri Kosina
+vm-test-run-selfprivacy-https-integration> backend # [    3.241874] usbcore: registered new interface driver usbhid
+vm-test-run-selfprivacy-https-integration> backend # [    3.243609] usbhid: USB HID core driver
+vm-test-run-selfprivacy-https-integration> backend # [    3.250998] input: QEMU QEMU USB Tablet as /devices/pci0000:00/0000:00:01.2/usb1/1-1/1-1:1.0/0003:0627:0001.0001/input/input2
+vm-test-run-selfprivacy-https-integration> backend # [    3.253584] hid-generic 0003:0627:0001.0001: input,hidraw0: USB HID v0.01 Mouse [QEMU QEMU USB Tablet] on usb-0000:00:01.2-1/input0
+vm-test-run-selfprivacy-https-integration> backend # [    3.125066] systemd[1]: Mounting /sysroot...
+vm-test-run-selfprivacy-https-integration> backend # [    3.568602] EXT4-fs (vda): mounted filesystem 03aca312-c627-4f55-8bbb-ec9c98175b85 r/w with ordered data mode. Quota mode: none.
+vm-test-run-selfprivacy-https-integration> backend # [    3.308762] systemd[1]: Mounted /sysroot.
+vm-test-run-selfprivacy-https-integration> backend # [    3.309996] systemd[1]: Reached target Initrd Root File System.
+vm-test-run-selfprivacy-https-integration> backend # [    3.312160] systemd[1]: Mounting /sysroot/nix/.ro-store...
+vm-test-run-selfprivacy-https-integration> backend # [    3.313733] systemd[1]: Mounting /sysroot/nix/.rw-store...
+vm-test-run-selfprivacy-https-integration> backend # [    3.315089] systemd[1]: Mounting /sysroot/run...
+vm-test-run-selfprivacy-https-integration> backend # [    3.317220] systemd[1]: Mounting /sysroot/tmp/shared...
+vm-test-run-selfprivacy-https-integration> backend # [    3.320209] systemd[1]: Mounting /sysroot/tmp/xchg...
+vm-test-run-selfprivacy-https-integration> backend # [    3.327526] systemd[1]: Starting Mountpoints Configured in the Real Root...
+vm-test-run-selfprivacy-https-integration> backend # [    3.332309] systemd[1]: Mounted /sysroot/nix/.rw-store.
+vm-test-run-selfprivacy-https-integration> backend # [    3.338168] systemd[1]: Mounted /sysroot/run.
+vm-test-run-selfprivacy-https-integration> backend # [    3.343351] systemd-sysroot-fstab-check[180]: /sysroot should be mounted in the initrd, will request daemon-reload.
+vm-test-run-selfprivacy-https-integration> backend # [    3.346336] systemd[1]: Starting rw-sysroot-nix-store.service...
+vm-test-run-selfprivacy-https-integration> backend # [    3.614376] 9p: Installing v9fs 9p2000 file system support
+vm-test-run-selfprivacy-https-integration> backend # [    3.352165] systemd[1]: Reload requested from client PID 180 ('systemd-sysroot') (unit initrd-parse-etc.service)...
+vm-test-run-selfprivacy-https-integration> backend # [    3.354996] systemd[1]: Reloading...
+vm-test-run-selfprivacy-https-integration> backend # [    3.457929] systemd[1]: Reloading finished in 106 ms.
+vm-test-run-selfprivacy-https-integration> backend # [    3.471113] systemd-sysroot-fstab-check[180]: Requesting initrd-fs.target/start/replace...
+vm-test-run-selfprivacy-https-integration> backend # [    3.473756] systemd[1]: Mounted /sysroot/nix/.ro-store.
+vm-test-run-selfprivacy-https-integration> backend # [    3.475287] systemd[1]: Mounted /sysroot/tmp/shared.
+vm-test-run-selfprivacy-https-integration> backend # [    3.476526] systemd[1]: Mounted /sysroot/tmp/xchg.
+vm-test-run-selfprivacy-https-integration> backend # [    3.477676] systemd[1]: rw-sysroot-nix-store.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    3.479402] systemd[1]: Finished rw-sysroot-nix-store.service.
+vm-test-run-selfprivacy-https-integration> backend # [    3.480926] systemd-sysroot-fstab-check[180]: Requesting swap.target/start/replace...
+vm-test-run-selfprivacy-https-integration> backend # [    3.484107] systemd[1]: initrd-parse-etc.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    3.485597] systemd[1]: Finished Mountpoints Configured in the Real Root.
+vm-test-run-selfprivacy-https-integration> backend # [    3.486929] systemd[1]: initrd-parse-etc.service: Triggering OnSuccess= dependencies.
+vm-test-run-selfprivacy-https-integration> backend # [    3.488542] systemd[1]: Starting rw-sysroot-nix-store.service...
+vm-test-run-selfprivacy-https-integration> backend # [    3.506333] systemd[1]: rw-sysroot-nix-store.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    3.507953] systemd[1]: Finished rw-sysroot-nix-store.service.
+vm-test-run-selfprivacy-https-integration> backend # [    4.126334] systemd[1]: Mounting /sysroot/nix/store...
+vm-test-run-selfprivacy-https-integration> backend # [    4.177629] systemd[1]: Mounted /sysroot/nix/store.
+vm-test-run-selfprivacy-https-integration> backend # [    4.179194] systemd[1]: Reached target Initrd File Systems.
+vm-test-run-selfprivacy-https-integration> backend # [    4.180527] systemd[1]: Starting Find NixOS closure...
+vm-test-run-selfprivacy-https-integration> backend # [    4.181937] systemd[1]: Starting Create Volatile Files and Directories in the Real Root...
+vm-test-run-selfprivacy-https-integration> backend # [    4.210609] systemd[1]: Finished Create Volatile Files and Directories in the Real Root.
+vm-test-run-selfprivacy-https-integration> backend # [    4.212420] systemd[1]: sysroot-run-credentials-systemd\x2dtmpfiles\x2dsetup\x2dsysroot.service.mount: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.223930] systemd[1]: Finished Find NixOS closure.
+vm-test-run-selfprivacy-https-integration> backend # [    4.225231] systemd[1]: Reached target Initrd Default Target.
+vm-test-run-selfprivacy-https-integration> backend # [    4.227132] systemd[1]: Starting Cleaning Up and Shutting Down Daemons...
+vm-test-run-selfprivacy-https-integration> backend # [    4.265126] systemd[1]: Stopped target Initrd Default Target.
+vm-test-run-selfprivacy-https-integration> backend # [    4.266665] systemd[1]: Stopped target Basic System.
+vm-test-run-selfprivacy-https-integration> backend # [    4.268040] systemd[1]: Stopped target Initrd Root Device.
+vm-test-run-selfprivacy-https-integration> backend # [    4.269481] systemd[1]: Stopped target Path Units.
+vm-test-run-selfprivacy-https-integration> backend # [    4.270914] systemd[1]: systemd-ask-password-console.path: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.272600] systemd[1]: Stopped Dispatch Password Requests to Console Directory Watch.
+vm-test-run-selfprivacy-https-integration> backend # [    4.274282] systemd[1]: Stopped target Slice Units.
+vm-test-run-selfprivacy-https-integration> backend # [    4.275676] systemd[1]: Stopped target Socket Units.
+vm-test-run-selfprivacy-https-integration> backend # [    4.277465] systemd[1]: Stopped target System Initialization.
+vm-test-run-selfprivacy-https-integration> backend # [    4.279487] systemd[1]: Stopped target Swaps.
+vm-test-run-selfprivacy-https-integration> backend # [    4.281453] systemd[1]: Stopped target Timer Units.
+vm-test-run-selfprivacy-https-integration> backend # [    4.283183] systemd[1]: dbus.socket: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.284995] systemd[1]: Closed D-Bus System Message Bus Socket.
+vm-test-run-selfprivacy-https-integration> backend # [    4.287133] systemd[1]: initrd-find-nixos-closure.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.289445] systemd[1]: Stopped Find NixOS closure.
+vm-test-run-selfprivacy-https-integration> backend # [    4.291304] systemd[1]: Load Kernel Module 9pnet_virtio skipped, unmet condition check ConditionKernelModuleLoaded=!9pnet_virtio
+vm-test-run-selfprivacy-https-integration> backend # [    4.294944] systemd[1]: Starting rw-sysroot-nix-store.service...
+vm-test-run-selfprivacy-https-integration> backend # [    4.297161] systemd[1]: systemd-sysctl.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.299161] systemd[1]: Stopped Apply Kernel Variables.
+vm-test-run-selfprivacy-https-integration> backend # [    4.300933] systemd[1]: systemd-modules-load.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.303203] systemd[1]: Stopped Load Kernel Modules.
+vm-test-run-selfprivacy-https-integration> backend # [    4.304761] systemd[1]: systemd-tmpfiles-setup-sysroot.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.306889] systemd[1]: Stopped Create Volatile Files and Directories in the Real Root.
+vm-test-run-selfprivacy-https-integration> backend # [    4.309466] systemd[1]: systemd-tmpfiles-setup.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.311155] systemd[1]: Stopped Create System Files and Directories.
+vm-test-run-selfprivacy-https-integration> backend # [    4.313144] systemd[1]: Stopped target Local File Systems.
+vm-test-run-selfprivacy-https-integration> backend # [    4.314483] systemd[1]: Stopped target Preparation for Local File Systems.
+vm-test-run-selfprivacy-https-integration> backend # [    4.315901] systemd[1]: systemd-udev-trigger.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.317509] systemd[1]: Stopped Coldplug All udev Devices.
+vm-test-run-selfprivacy-https-integration> backend # [    4.318741] systemd[1]: Stopping Rule-based Manager for Device Events and Files...
+vm-test-run-selfprivacy-https-integration> backend # [    4.320329] systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.321932] systemd[1]: Stopped Virtual Console Setup.
+vm-test-run-selfprivacy-https-integration> backend # [    4.323161] systemd[1]: initrd-cleanup.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.324548] systemd[1]: Finished Cleaning Up and Shutting Down Daemons.
+vm-test-run-selfprivacy-https-integration> backend # [    4.326195] systemd[1]: rw-sysroot-nix-store.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.327880] systemd[1]: Finished rw-sysroot-nix-store.service.
+vm-test-run-selfprivacy-https-integration> backend # [    4.329430] systemd[1]: systemd-udevd.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.331357] systemd[1]: Stopped Rule-based Manager for Device Events and Files.
+vm-test-run-selfprivacy-https-integration> backend # [    4.332879] systemd[1]: systemd-udevd.service: Consumed 1.074s CPU time over 2.075s wall clock time, 24M memory peak.
+vm-test-run-selfprivacy-https-integration> backend # [    4.335048] systemd[1]: systemd-udevd-control.socket: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.336603] systemd[1]: Closed udev Control Socket.
+vm-test-run-selfprivacy-https-integration> backend # [    4.337840] systemd[1]: Starting Cleanup udev Database...
+vm-test-run-selfprivacy-https-integration> backend # [    4.339142] systemd[1]: systemd-tmpfiles-setup-dev.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.340734] systemd[1]: Stopped Create Static Device Nodes in /dev.
+vm-test-run-selfprivacy-https-integration> backend # [    4.342038] systemd[1]: systemd-tmpfiles-setup-dev-early.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.343693] systemd[1]: Stopped Create Static Device Nodes in /dev gracefully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.345508] systemd[1]: kmod-static-nodes.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.347492] systemd[1]: Stopped Create List of Static Device Nodes.
+vm-test-run-selfprivacy-https-integration> backend # [    4.349324] systemd[1]: initrd-udevadm-cleanup-db.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    4.351531] systemd[1]: Finished Cleanup udev Database.
+vm-test-run-selfprivacy-https-integration> backend # [    4.352773] systemd[1]: Reached target Switch Root.
+vm-test-run-selfprivacy-https-integration> backend # [    4.354068] systemd[1]: Starting NixOS Activation...
+vm-test-run-selfprivacy-https-integration> backend # [    4.588584] initrd-nixos-activation-start[231]: booting system configuration /nix/store/w8j1djia39adccq2nqz8b7fvpjxjm131-nixos-system-backend-test
+vm-test-run-selfprivacy-https-integration> backend # [    4.669870] initrd-nixos-activation-start[231]: running activation script...
+vm-test-run-selfprivacy-https-integration> backend # [    5.360759] initrd-nixos-activation-start[254]: setting up /etc...
+vm-test-run-selfprivacy-https-integration> backend # [    5.859099] systemd[1]: initrd-nixos-activation.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    5.861136] systemd[1]: Finished NixOS Activation.
+vm-test-run-selfprivacy-https-integration> backend # [    5.863100] systemd[1]: Starting Switch Root...
+vm-test-run-selfprivacy-https-integration> backend # [    5.900498] systemd[1]: Switching root.
+vm-test-run-selfprivacy-https-integration> backend # [    6.200425] systemd-journald[92]: Received SIGTERM from PID 1 (systemd).
+vm-test-run-selfprivacy-https-integration> backend # [    6.504510] NET: Registered PF_VSOCK protocol family
+vm-test-run-selfprivacy-https-integration> backend # [    6.918147] systemd[1]: systemd 260.5 running in system mode (+PAM +AUDIT -SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK -BTF -XKBCOMMON +UTMP +LIBARCHIVE)
+vm-test-run-selfprivacy-https-integration> backend # [    6.926339] systemd[1]: Detected virtualization kvm.
+vm-test-run-selfprivacy-https-integration> backend # [    6.927862] systemd[1]: Detected architecture x86-64.
+vm-test-run-selfprivacy-https-integration> backend # [    6.929511] systemd[1]: Detected first boot.
+vm-test-run-selfprivacy-https-integration> backend # [    6.946194] systemd[1]: Initializing machine ID from random generator.
+vm-test-run-selfprivacy-https-integration> backend # [    7.150381] systemd[1]: bpf-restrict-fs: LSM BPF program attached
+vm-test-run-selfprivacy-https-integration> backend # [    7.268873] systemd[1]: Applying preset policy.
+vm-test-run-selfprivacy-https-integration> backend # [    7.910397] systemd[1]: Populated /etc with preset unit settings.
+vm-test-run-selfprivacy-https-integration> backend # [    8.405275] systemd[1]: initrd-switch-root.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    8.407756] systemd[1]: Stopped initrd-switch-root.service.
+vm-test-run-selfprivacy-https-integration> backend # [    8.412632] systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 1.
+vm-test-run-selfprivacy-https-integration> backend # [    8.416755] systemd[1]: Created slice Slice /system/getty.
+vm-test-run-selfprivacy-https-integration> backend # [    8.419387] systemd[1]: Created slice User and Session Slice.
+vm-test-run-selfprivacy-https-integration> backend # [    8.421429] systemd[1]: Started Dispatch Password Requests to Console Directory Watch.
+vm-test-run-selfprivacy-https-integration> backend # [    8.423885] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+vm-test-run-selfprivacy-https-integration> backend # [    8.425727] systemd[1]: Expecting device /dev/hvc0...
+vm-test-run-selfprivacy-https-integration> backend # [    8.427258] systemd[1]: Expecting device /dev/ttyS0...
+vm-test-run-selfprivacy-https-integration> backend # [    8.428749] systemd[1]: Reached target Local Encrypted Volumes.
+vm-test-run-selfprivacy-https-integration> backend # [    8.430369] systemd[1]: Stopped target initrd-fs.target.
+vm-test-run-selfprivacy-https-integration> backend # [    8.431736] systemd[1]: Stopped target initrd-root-fs.target.
+vm-test-run-selfprivacy-https-integration> backend # [    8.433307] systemd[1]: Stopped target initrd-switch-root.target.
+vm-test-run-selfprivacy-https-integration> backend # [    8.435092] systemd[1]: Reached target Virtual Machines and Containers.
+vm-test-run-selfprivacy-https-integration> backend # [    8.436882] systemd[1]: Reached target Path Units.
+vm-test-run-selfprivacy-https-integration> backend # [    8.438325] systemd[1]: Reached target Remote File Systems.
+vm-test-run-selfprivacy-https-integration> backend # [    8.439700] systemd[1]: Reached target Slice Units.
+vm-test-run-selfprivacy-https-integration> backend # [    8.441055] systemd[1]: Reached target Swaps.
+vm-test-run-selfprivacy-https-integration> backend # [    8.446107] systemd[1]: Listening on Process Core Dump Socket.
+vm-test-run-selfprivacy-https-integration> backend # [    8.450477] systemd[1]: Listening on Credential Encryption/Decryption.
+vm-test-run-selfprivacy-https-integration> backend # [    8.456323] systemd[1]: Starting Journal Log Access Socket...
+vm-test-run-selfprivacy-https-integration> backend # [    8.458911] systemd[1]: Listening on Journal Audit Socket.
+vm-test-run-selfprivacy-https-integration> backend # [    8.460893] systemd[1]: Listening on Userspace Out-Of-Memory (OOM) Killer Socket.
+vm-test-run-selfprivacy-https-integration> backend # [    8.463224] systemd[1]: Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+vm-test-run-selfprivacy-https-integration> backend # [    8.465761] systemd[1]: Listening on udev Control Socket.
+vm-test-run-selfprivacy-https-integration> backend # [    8.472188] systemd[1]: Mounting Huge Pages File System...
+vm-test-run-selfprivacy-https-integration> backend # [    8.476932] systemd[1]: Mounting POSIX Message Queue File System...
+vm-test-run-selfprivacy-https-integration> backend # [    8.482796] systemd[1]: Mounting Kernel Debug File System...
+vm-test-run-selfprivacy-https-integration> backend # [    8.488397] systemd[1]: Mounting Kernel Trace File System...
+vm-test-run-selfprivacy-https-integration> backend # [    8.503130] systemd[1]: Starting Create List of Static Device Nodes...
+vm-test-run-selfprivacy-https-integration> backend # [    8.505489] systemd[1]: Load Kernel Module 9pnet_virtio skipped, unmet condition check ConditionKernelModuleLoaded=!9pnet_virtio
+vm-test-run-selfprivacy-https-integration> backend # [    8.513072] systemd[1]: Starting Load Kernel Module configfs...
+vm-test-run-selfprivacy-https-integration> backend # [    8.516377] systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+vm-test-run-selfprivacy-https-integration> backend # [    8.522385] systemd[1]: Load Kernel Module efi_pstore skipped, unmet condition check ConditionKernelModuleLoaded=!efi_pstore
+vm-test-run-selfprivacy-https-integration> backend # [    8.527140] systemd[1]: Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+vm-test-run-selfprivacy-https-integration> backend # [    8.534800] systemd[1]: Mounting FUSE Control File System...
+vm-test-run-selfprivacy-https-integration> backend # [    8.539110] systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+vm-test-run-selfprivacy-https-integration> backend # [    8.550234] systemd[1]: Starting Journal Service...
+vm-test-run-selfprivacy-https-integration> backend # [    8.561338] systemd[1]: Starting Load Kernel Modules...
+vm-test-run-selfprivacy-https-integration> backend # [    8.571783] systemd[1]: Starting Userspace Out-Of-Memory (OOM) Killer...
+vm-test-run-selfprivacy-https-integration> backend # [    8.580274] systemd[1]: Starting Remount Root and Kernel File Systems...
+vm-test-run-selfprivacy-https-integration> backend # [    8.584224] systemd[1]: Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+vm-test-run-selfprivacy-https-integration> backend # [    8.591940] systemd[1]: Starting Coldplug All udev Devices...
+vm-test-run-selfprivacy-https-integration> backend # [    8.597299] systemd[1]: Listening on Journal Log Access Socket.
+vm-test-run-selfprivacy-https-integration> backend # [    8.599913] systemd[1]: Mounted Huge Pages File System.
+vm-test-run-selfprivacy-https-integration> backend # [    8.601437] systemd[1]: Mounted POSIX Message Queue File System.
+vm-test-run-selfprivacy-https-integration> backend # [    8.603302] systemd[1]: Mounted Kernel Debug File System.
+vm-test-run-selfprivacy-https-integration> backend # [    8.605212] systemd[1]: Mounted Kernel Trace File System.
+vm-test-run-selfprivacy-https-integration> backend # [    8.609425] systemd[1]: Finished Create List of Static Device Nodes.
+vm-test-run-selfprivacy-https-integration> backend # [    8.618679] systemd[1]: modprobe@configfs.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    8.623001] systemd[1]: Finished Load Kernel Module configfs.
+vm-test-run-selfprivacy-https-integration> backend # [    8.625610] systemd[1]: Mounted FUSE Control File System.
+vm-test-run-selfprivacy-https-integration> backend # [    8.630026] loop: module loaded
+vm-test-run-selfprivacy-https-integration> backend # [    8.632884] systemd[1]: Mounting Kernel Configuration File System...
+vm-test-run-selfprivacy-https-integration> backend # [    8.633067] systemd-journald[332]: Collecting audit messages is enabled.
+vm-test-run-selfprivacy-https-integration> backend # [    8.637172] systemd[1]: Starting Create Static Device Nodes in /dev gracefully...
+vm-test-run-selfprivacy-https-integration> backend # [    8.667168] systemd[1]: Finished Load Kernel Modules.
+vm-test-run-selfprivacy-https-integration> backend # [    8.668223] EXT4-fs (vda): re-mounted 03aca312-c627-4f55-8bbb-ec9c98175b85.
+vm-test-run-selfprivacy-https-integration> backend # [    8.680928] systemd[1]: Starting Firewall...
+vm-test-run-selfprivacy-https-integration> backend # [    8.686634] systemd[1]: Starting Apply Kernel Variables...
+vm-test-run-selfprivacy-https-integration> backend # [    8.696234] systemd[1]: Finished Remount Root and Kernel File Systems.
+vm-test-run-selfprivacy-https-integration> backend # [    8.434269] systemd[1]: Queued start job for [    8.699401] systemd[1]: Started Journal Service.
+vm-test-run-selfprivacy-https-integration> backend # default target Multi-User System.
+vm-test-run-selfprivacy-https-integration> backend # [    8.439447] systemd[1]: systemd-journald.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    8.443130] systemd-modules-load[333]: Using 3 probe threads
+vm-test-run-selfprivacy-https-integration> backend # [    8.447535] systemd-modules-load[333]: Inserted module 'loop'
+vm-test-run-selfprivacy-https-integration> backend # [    8.450347] systemd-modules-load[333]: Inserted module 'tls'
+vm-test-run-selfprivacy-https-integration> backend # [    8.453824] systemd[1]: Starting Flush Journal to Persistent Storage...
+vm-test-run-selfprivacy-https-integration> backend # [    8.459637] systemd[1]: Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+vm-test-run-selfprivacy-https-integration> backend # [    8.465191] systemd[1]: Starting Load/Save OS Random Seed...
+vm-test-run-selfprivacy-https-integration> backend # [    8.468896] systemd[1]: TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+vm-test-run-selfprivacy-https-integration> backend # [    8.473198] systemd-oomd[334]: No swap; memory pressure usage will be degraded
+vm-test-run-selfprivacy-https-integration> backend # [    8.479600] systemd[1]: Mounted Kernel Configuration File System.
+vm-test-run-selfprivacy-https-integration> backend # [    8.488994] systemd[1]: Started Userspace Out-Of-Memory (OOM) Killer.
+vm-test-run-selfprivacy-https-integration> backend # [    8.778537] systemd-journald[332]: Received client request to flush runtime journal.
+vm-test-run-selfprivacy-https-integration> backend # [    8.591464] systemd[1]: Finished Create Static Device Nodes in /dev gracefully.
+vm-test-run-selfprivacy-https-integration> backend # [    8.596255] systemd[1]: Starting Create Static Device Nodes in /dev...
+vm-test-run-selfprivacy-https-integration> backend # [    8.598487] systemd[1]: Finished Load/Save OS Random Seed.
+vm-test-run-selfprivacy-https-integration> backend # [    8.599959] systemd[1]: Finished Apply Kernel Variables.
+vm-test-run-selfprivacy-https-integration> backend # [    8.601804] systemd[1]: Reached target First Boot Complete.
+vm-test-run-selfprivacy-https-integration> backend # [    8.603893] systemd[1]: Finished Create Static Device Nodes in /dev.
+vm-test-run-selfprivacy-https-integration> backend # [    8.605458] systemd[1]: Reached target Preparation for Local File Systems.
+vm-test-run-selfprivacy-https-integration> backend # [    8.607160] systemd[1]: Starting Rule-based Manager for Device Events and Files...
+vm-test-run-selfprivacy-https-integration> backend # [    8.608770] systemd[1]: Finished Flush Journal to Persistent Storage.
+vm-test-run-selfprivacy-https-integration> backend # [    8.663128] systemd[1]: Finished Coldplug All udev Devices.
+vm-test-run-selfprivacy-https-integration> backend # [    8.688398] systemd-udevd[368]: Using default interface naming scheme 'v260'.
+vm-test-run-selfprivacy-https-integration> backend # [    8.825107] systemd[1]: Started Rule-based Manager for Device Events and Files.
+vm-test-run-selfprivacy-https-integration> backend # [    8.958445] systemd[1]: Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+vm-test-run-selfprivacy-https-integration> backend # [    8.983667] systemd[1]: Condition check resulted in /dev/hvc0 being skipped.
+vm-test-run-selfprivacy-https-integration> backend # [    9.014163] systemd[1]: Condition check resulted in /dev/ttyS0 being skipped.
+vm-test-run-selfprivacy-https-integration> backend # [    9.084814] (udev-worker)[403]: eth1: Config file /etc/systemd/network/40-eth1.link is applied to device based on potentially unpredictable interface name.
+vm-test-run-selfprivacy-https-integration> backend # [    9.089943] (udev-worker)[403]: Network interface NamePolicy= disabled on kernel command line.
+vm-test-run-selfprivacy-https-integration> backend # [    9.093061] (udev-worker)[417]: Network interface NamePolicy= disabled on kernel command line.
+vm-test-run-selfprivacy-https-integration> backend # [    9.417212] input: Power Button as /devices/platform/LNXPWRBN:00/input/input3
+vm-test-run-selfprivacy-https-integration> backend # [    9.417393] rtc_cmos PNP0B00:00: RTC can wake from S4
+vm-test-run-selfprivacy-https-integration> backend # [    9.418044] ACPI: button: Power Button [PWRF]
+vm-test-run-selfprivacy-https-integration> backend # [    9.431282] rtc_cmos PNP0B00:00: registered as rtc0
+vm-test-run-selfprivacy-https-integration> backend # [    9.433213] rtc_cmos PNP0B00:00: setting system clock to 2026-12-16T12:09:04 UTC (1797422944)
+vm-test-run-selfprivacy-https-integration> backend # [    9.436858] rtc_cmos PNP0B00:00: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+vm-test-run-selfprivacy-https-integration> backend # [    9.439692] systemd-journald[332]: Time jumped backwards, rotating.
+vm-test-run-selfprivacy-https-integration> backend # [    9.443532] bochs-drm 0000:00:02.0: vgaarb: deactivate vga console
+vm-test-run-selfprivacy-https-integration> backend # [    9.198432] systemd[1]: Condition check resulted in Virtio network device being skipped.
+vm-test-run-selfprivacy-https-integration> backend # [    9.446294] piix4_smbus 0000:00:01.3: SMBus Host Controller at 0x700, revision 0
+vm-test-run-selfprivacy-https-integration> backend # [    9.446398] i2c i2c-0: Memory type 0x07 not supported yet, not instantiating SPD
+vm-test-run-selfprivacy-https-integration> backend # [    9.465644] Console: switching to colour dummy device 80x25
+vm-test-run-selfprivacy-https-integration> backend # [    9.204460] systemd[1]: Mounting /run/wrapper[    9.470740] [drm] Found bochs VGA, ID 0xb0c5.
+vm-test-run-selfprivacy-https-integration> backend # s...[    9.470744] [drm] Framebuffer size 16384 kB @ 0xfd000000, mmio @ 0xfebd0000.
+vm-test-run-selfprivacy-https-integration> backend # 
+vm-test-run-selfprivacy-https-integration> backend # [    9.474324] bochs-drm 0000:00:02.0: [drm] Registered 1 planes with drm panic
+vm-test-run-selfprivacy-https-integration> backend # [    9.211322] s[    9.476392] [drm] Initialized bochs-drm 1.0.0 for 0000:00:02.0 on minor 0
+vm-test-run-selfprivacy-https-integration> backend # ystemd[1]: Load Kernel Module efi_pstore skipped, unmet condition check ConditionKernelModuleLoaded=!efi_pstore
+vm-test-run-selfprivacy-https-integration> backend # [    9.218486] systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+vm-test-run-selfprivacy-https-integration> backend # [    9.243654] systemd[1]: Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+vm-test-run-selfprivacy-https-integration> backend # [    9.495926] fbcon: bochs-drmdrmfb (fb0) is primary device
+vm-test-run-selfprivacy-https-integration> backend # [    9.517988] Console: switching to colour frame buffer device 160x50
+vm-test-run-selfprivacy-https-integration> backend # [    9.526875] bochs-drm 0000:00:02.0: [drm] fb0: bochs-drmdrmfb frame buffer device
+vm-test-run-selfprivacy-https-integration> backend # [    9.536039] parport_pc 00:03: reported by Plug and Play ACPI
+vm-test-run-selfprivacy-https-integration> backend # [    9.273453] systemd[1]: Early TPM SRK Setup skipped, unmet co[    9.540028] Floppy drive(s): fd0 is 2.88M AMI BIOS
+vm-test-run-selfprivacy-https-integration> backend # ndition check ConditionSecurity=measured-uki
+vm-test-run-selfprivacy-https-integration> backend # [    9.553761] FDC 0 is a S82078B
+vm-test-run-selfprivacy-https-integration> backend # [    9.292868] systemd[1]: TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+vm-test-run-selfprivacy-https-integration> backend # [    9.565547] parport0: PC-style at 0x378, irq 7 [PCSPP(,...)]
+vm-test-run-selfprivacy-https-integration> backend # [    9.300713] systemd[1]: Mounted /run/wrappers.
+vm-test-run-selfprivacy-https-integration> backend # [    9.304966] systemd[1]: Reached target Local File Systems.
+vm-test-run-selfprivacy-https-integration> backend # [    9.315155] systemd[1]: Listening on Boot Loader Control Service Socket.
+vm-test-run-selfprivacy-https-integration> backend # [    9.587864] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input5
+vm-test-run-selfprivacy-https-integration> backend # [    9.323392] systemd[1]: Starting register-nix-paths.service...
+vm-test-run-selfprivacy-https-integration> backend # [    9.330257] systemd[1]: Starting Create SUID/SGID Wrappers...
+vm-test-run-selfprivacy-https-integration> backend # [    9.335140] systemd[1]: Update Boot Loader Random Seed skipped, no trigger condition checks were met.
+vm-test-run-selfprivacy-https-integration> backend # [    9.628194] input: QEMU Virtio Keyboard as /devices/pci0000:00/0000:00:0a.0/virtio7/input/input6
+vm-test-run-selfprivacy-https-integration> backend # [    9.403438] systemd[1]: Starting Save Transient machine-id to Disk...
+vm-test-run-selfprivacy-https-integration> backend # [    9.428909] systemd[1]: Starting Create System Files and Directories...
+vm-test-run-selfprivacy-https-integration> backend # [    9.708521] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input4
+vm-test-run-selfprivacy-https-integration> backend # [    9.712744] mousedev: PS/2 mouse device common for all mice
+vm-test-run-selfprivacy-https-integration> backend # [    9.753871] RAPL PMU: API unit is 2^-32 Joules, 0 fixed counters, 10737418240 ms ovfl timer
+vm-test-run-selfprivacy-https-integration> backend # [    9.505521] systemd[1]: etc-machine\x2did.mount: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    9.511440] systemd[1]: Finished Save Transient machine-id to Disk.
+vm-test-run-selfprivacy-https-integration> backend # [    9.531536] systemd[1]: Finished Create System Files and Directories.
+vm-test-run-selfprivacy-https-integration> backend # [    9.551127] systemd[1]: Starting Rebuild Journal Catalog...
+vm-test-run-selfprivacy-https-integration> backend # [    9.557587] systemd[1]: Starting Record System Boot/Shutdown in UTMP...
+vm-test-run-selfprivacy-https-integration> backend # [    9.571153] systemd[1]: Starting Virtual Console Setup...
+vm-test-run-selfprivacy-https-integration> backend # [    9.626457] systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    9.629422] systemd[1]: Stopped Virtual Console Setup.
+vm-test-run-selfprivacy-https-integration> backend # [    9.908087] ppdev: user-space parallel port driver
+vm-test-run-selfprivacy-https-integration> backend # [    9.655568] systemd[1]: Starting Virtual Console Setup...
+vm-test-run-selfprivacy-https-integration> backend # [    9.659931] systemd[1]: Finished Record System Boot/Shutdown in UTMP.
+vm-test-run-selfprivacy-https-integration> backend # [    9.690122] systemd[1]: Finished Rebuild Journal Catalog.
+vm-test-run-selfprivacy-https-integration> backend # [    9.697800] systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [    9.699830] systemd[1]: Stopped Virtual Console Setup.
+vm-test-run-selfprivacy-https-integration> backend # [    9.707438] systemd[1]: Starting Update is Completed...
+vm-test-run-selfprivacy-https-integration> backend # [    9.714181] systemd[1]: Starting Virtual Console Setup...
+vm-test-run-selfprivacy-https-integration> backend # [    9.775601] systemd[1]: Finished Update is Completed.
+vm-test-run-selfprivacy-https-integration> backend # [    9.932457] systemd[1]: Finished Firewall.
+vm-test-run-selfprivacy-https-integration> backend # [    9.992056] systemd-vconsole-setup[531]: Configuration of first virtual console was skipped, ignoring remaining ones.
+vm-test-run-selfprivacy-https-integration> backend # [    9.996122] systemd[1]: Finished Virtual Console Setup.
+vm-test-run-selfprivacy-https-integration> backend # [   10.006719] systemd[1]: suid-sgid-wrappers.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [   10.009309] systemd[1]: Finished Create SUID/SGID Wrappers.
+vm-test-run-selfprivacy-https-integration> backend # [   10.355785] systemd[1]: Finished register-nix-paths.service.
+vm-test-run-selfprivacy-https-integration> backend # [   10.357805] systemd[1]: Reached target System Initialization.
+vm-test-run-selfprivacy-https-integration> backend # [   10.360276] systemd[1]: Started Discard unused filesystem blocks once a week.
+vm-test-run-selfprivacy-https-integration> backend # [   10.361859] systemd[1]: Started Daily Cleanup of Temporary Directories.
+vm-test-run-selfprivacy-https-integration> backend # [   10.363374] systemd[1]: Reached target Timer Units.
+vm-test-run-selfprivacy-https-integration> backend # [   10.364728] systemd[1]: Listening on D-Bus System Message Bus Socket.
+vm-test-run-selfprivacy-https-integration> backend # [   10.366362] systemd[1]: Listening on Nix Daemon Socket.
+vm-test-run-selfprivacy-https-integration> backend # [   10.367661] systemd[1]: Listening on Hostname Service Socket.
+vm-test-run-selfprivacy-https-integration> backend # [   10.369229] systemd[1]: Reached target Socket Units.
+vm-test-run-selfprivacy-https-integration> backend # [   10.370392] systemd[1]: Reached target Basic System.
+vm-test-run-selfprivacy-https-integration> backend # [   10.375402] systemd[1]: Started backdoor.service.
+vm-test-run-selfprivacy-https-integration> backend # [   10.379900] systemd[1]: Starting Import lastlog data into lastlog2 database...
+vm-test-run-selfprivacy-https-integration> backend # [   10.386962] systemd[1]: Starting Name Service Cache Daemon (nsncd)...
+vm-test-run-selfprivacy-https-integration> backend # [   10.389926] systemd[1]: Starting Post-Boot Actions...
+vm-test-run-selfprivacy-https-integration> backend # [   10.397233] systemd[1]: Started Reset console on configuration changes.
+vm-test-run-selfprivacy-https-integration> backend # [   10.402297] systemd[1]: Starting resolvconf update...
+vm-test-run-selfprivacy-https-integration> backend # [   10.413599] systemd[1]: Starting Generate self-signed TLS certificate for HTTPS...
+vm-test-run-selfprivacy-https-integration> backend # [   10.430430] systemd[1]: Starting D-Bus System Message Bus...
+vm-test-run-selfprivacy-https-integration> backend # [   10.463405] systemd[1]: Finished Post-Boot Actions.
+vm-test-run-selfprivacy-https-integration> backend # [   10.469248] systemd[1]: Started Name Service Cache Daemon (nsncd).
+vm-test-run-selfprivacy-https-integration> backend # [   10.471319] systemd[1]: Reached target Host and Network Name Lookups.
+vm-test-run-selfprivacy-https-integration> backend # [   10.474807] nsncd[599]: Dec 16 12:09:05.799 INFO started, config: Config { ignored_request_types: {}, worker_count: 8, handoff_timeout: 10s }, path: "/var/run/nscd/socket"
+vm-test-run-selfprivacy-https-integration> backend # [   10.479760] systemd[1]: Reached target User and Group Name Lookups.
+vm-test-run-selfprivacy-https-integration> backend # [   10.482624] systemd[1]: Starting User Login Management...
+vm-test-run-selfprivacy-https-integration> backend # connecting to host...
+vm-test-run-selfprivacy-https-integration> backend # [   10.500232] systemd[1]: Finished Import lastlog data into lastlog2 database.
+vm-test-run-selfprivacy-https-integration> backend: Guest shell says: b'Spawning backdoor root shell...\n'
+vm-test-run-selfprivacy-https-integration> backend: connected to guest root shell
+vm-test-run-selfprivacy-https-integration> backend # [   10.532864] selfprivacy-generate-https-cert-start[626]: -----
+vm-test-run-selfprivacy-https-integration> backend: (connecting took 11.56 seconds)
+vm-test-run-selfprivacy-https-integration> backend: (finished: waiting for the VM to finish booting, in 11.56 seconds)
+vm-test-run-selfprivacy-https-integration> backend # [   10.582503] dbus-broker-launch[605]: Looking up NSS user entry for 'systemd-timesync'...
+vm-test-run-selfprivacy-https-integration> backend # [   10.584851] selfprivacy-generate-https-cert-start[604]: Generated self-signed TLS certificate for sp-test.example.com (dev/test mode)
+vm-test-run-selfprivacy-https-integration> backend # [   10.586753] selfprivacy-generate-https-cert-start[604]: For production, use security.acme and set useACMEHost on virtual hosts.
+vm-test-run-selfprivacy-https-integration> backend # [   10.589523] dbus-broker-launch[605]: NSS returned no entry for 'systemd-timesync'
+vm-test-run-selfprivacy-https-integration> backend # [   10.591194] dbus-broker-launch[605]: Invalid user-name in /nix/store/1lcsjcg0hhsvkw2p41d09rlk1mfm3k8m-system-path/share/dbus-1/system.d/org.freedesktop.timesync1.conf +16: user="systemd-timesync"
+vm-test-run-selfprivacy-https-integration> backend # [   10.597616] systemd-logind[624]: New seat seat0.
+vm-test-run-selfprivacy-https-integration> backend # [   10.598979] systemd-logind[624]: Watching system buttons on /dev/input/event5 (QEMU Virtio Keyboard)
+vm-test-run-selfprivacy-https-integration> backend # [   10.600726] systemd-logind[624]: Watching system buttons on /dev/input/event2 (Power Button)
+vm-test-run-selfprivacy-https-integration> backend # [   10.601885] systemd-logind[624]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+vm-test-run-selfprivacy-https-integration> backend # [   10.607476] systemd[1]: Started User Login Management.
+vm-test-run-selfprivacy-https-integration> backend # [   10.610106] systemd[1]: Finished Generate self-signed TLS certificate for HTTPS.
+vm-test-run-selfprivacy-https-integration> backend # [   10.646290] systemd[1]: Started D-Bus System Message Bus.
+vm-test-run-selfprivacy-https-integration> backend # [   10.650484] systemd[1]: Stopped target Host and Network Name Lookups.
+vm-test-run-selfprivacy-https-integration> backend # [   10.652702] systemd[1]: Stopping Host and Network Name Lookups...
+vm-test-run-selfprivacy-https-integration> backend # [   10.656580] systemd[1]: Stopped target User and Group Name Lookups.
+vm-test-run-selfprivacy-https-integration> backend # [   10.660209] systemd[1]: Stopping User and Group Name Lookups...
+vm-test-run-selfprivacy-https-integration> backend # [   10.663778] systemd[1]: Starting linger-users.service...
+vm-test-run-selfprivacy-https-integration> backend # [   10.665129] systemd[1]: Stopping Name Service Cache Daemon (nsncd)...
+vm-test-run-selfprivacy-https-integration> backend # [   10.667641] dbus-broker-launch[605]: Ready
+vm-test-run-selfprivacy-https-integration> backend # [   10.669982] systemd[1]: nscd.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [   10.671065] systemd[1]: Stopped Name Service Cache Daemon (nsncd).
+vm-test-run-selfprivacy-https-integration> backend # [   10.678936] systemd[1]: Starting Name Service Cache Daemon (nsncd)...
+vm-test-run-selfprivacy-https-integration> backend # [   10.708513] systemd[1]: linger-users.service: Deactivated successfully.
+vm-test-run-selfprivacy-https-integration> backend # [   10.710353] systemd[1]: Finished linger-users.service.
+vm-test-run-selfprivacy-https-integration> backend # [   10.734671] systemd[1]: Started Name Service Cache Daemon (nsncd).
+vm-test-run-selfprivacy-https-integration> backend # [   10.736775] systemd[1]: Reached target Host and Network Name Lookups.
+vm-test-run-selfprivacy-https-integration> backend # [   10.739150] nsncd[688]: Dec 16 12:09:06.065 INFO started, config: Config { ignored_request_types: {}, worker_count: 8, handoff_timeout: 10s }, path: "/var/run/nscd/socket"
+vm-test-run-selfprivacy-https-integration> backend # [   10.740263] systemd[1]: Reached target User and Group Name Lookups.
+vm-test-run-selfprivacy-https-integration> backend # [   10.747121] systemd[1]: Finished resolvconf update.
+vm-test-run-selfprivacy-https-integration> backend # [   10.748157] systemd[1]: Reached target Preparation for Network.
+vm-test-run-selfprivacy-https-integration> backend # [   10.752990] systemd[1]: Starting DHCP Client...
+vm-test-run-selfprivacy-https-integration> backend # [   10.756439] systemd[1]: Starting Address configuration of eth1...
+vm-test-run-selfprivacy-https-integration> backend # [   10.759837] systemd[1]: Starting Extra networking commands....
+vm-test-run-selfprivacy-https-integration> backend # [   10.855210] network-addresses-eth1-start[715]: adding address 192.168.1.1/24... done
+vm-test-run-selfprivacy-https-integration> backend # [   10.870310] network-addresses-eth1-start[715]: adding address 2001:db8:1::1/64... done
+vm-test-run-selfprivacy-https-integration> backend # [   10.891320] systemd[1]: Finished Address configuration of eth1.
+vm-test-run-selfprivacy-https-integration> backend # [   10.925905] dhcpcd[722]: dhcpcd-10.3.2 starting
+vm-test-run-selfprivacy-https-integration> backend # [   10.935458] dhcpcd[775]: dev: loaded udev
+vm-test-run-selfprivacy-https-integration> backend # [   10.949652] systemd[1]: Finished Extra networking commands..
+vm-test-run-selfprivacy-https-integration> backend # [   10.952126] systemd[1]: Reached target Network.
+vm-test-run-selfprivacy-https-integration> backend # [   10.957657] systemd[1]: Starting Nginx Web Server...
+vm-test-run-selfprivacy-https-integration> backend # [   10.960100] systemd[1]: Starting Redis Server - redis-sp-api...
+vm-test-run-selfprivacy-https-integration> backend # [   11.227300] 8021q: 802.1Q VLAN Support v1.8
+vm-test-run-selfprivacy-https-integration> backend # [   11.229201] 8021q: adding VLAN 0 to HW filter on device eth1
+vm-test-run-selfprivacy-https-integration> backend # [   10.965271] systemd[1]: Starting Permit User Sessions...
+vm-test-run-selfprivacy-https-integration> backend # [   11.001045] systemd[1]: Listening on Load/Save RF Kill Switch Status /dev/rfkill Watch.
+vm-test-run-selfprivacy-https-integration> backend # [   11.014323] systemd[1]: Finished Permit User Sessions.
+vm-test-run-selfprivacy-https-integration> backend # [   11.019707] systemd[1]: Started Getty on tty1.
+vm-test-run-selfprivacy-https-integration> backend # [   11.021699] systemd[1]: Reached target Login Prompts.
+vm-test-run-selfprivacy-https-integration> backend # [   11.430069] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+vm-test-run-selfprivacy-https-integration> backend # [   11.453730] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+vm-test-run-selfprivacy-https-integration> backend # [   11.455309] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+vm-test-run-selfprivacy-https-integration> backend # [   11.459277] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+vm-test-run-selfprivacy-https-integration> backend # [   11.460905] cfg80211: failed to load regulatory.db
+vm-test-run-selfprivacy-https-integration> backend # [   11.226580] valkey-server[797]: Supervised by systemd. Please make sure you set appropriate values for TimeoutStartSec and TimeoutStopSec in your service unit.
+vm-test-run-selfprivacy-https-integration> backend # [   11.228321] valkey-server[797]: oO0OoO0OoO0Oo Valkey is starting oO0OoO0OoO0Oo
+vm-test-run-selfprivacy-https-integration> backend # [   11.229529] valkey-server[797]: Valkey version=9.1.3, bits=64, commit=00000000, modified=0, pid=797, just started
+vm-test-run-selfprivacy-https-integration> backend # [   11.230704] valkey-server[797]: Configuration loaded
+vm-test-run-selfprivacy-https-integration> backend # [   11.234089] valkey[797]: monotonic clock: POSIX clock_gettime
+vm-test-run-selfprivacy-https-integration> backend # [   11.235594] nginx-pre-start[798]: nginx: the configuration file /nix/store/wh9y41dzskl0rflnhnlnqvx5nh1z5a43-nginx.conf syntax is ok
+vm-test-run-selfprivacy-https-integration> backend # [   11.236902] nginx-pre-start[798]: nginx: configuration file /nix/store/wh9y41dzskl0rflnhnlnqvx5nh1z5a43-nginx.conf test is successful
+vm-test-run-selfprivacy-https-integration> backend # [   11.239201] valkey[797]: Running mode=standalone, port=0.
+vm-test-run-selfprivacy-https-integration> backend # [   11.247107] systemd[1]: Started Nginx Web Server.
+vm-test-run-selfprivacy-https-integration> backend # [   11.248637] valkey[797]: Static Module 'lua' successfully loaded
+vm-test-run-selfprivacy-https-integration> backend # [   11.252169] valkey[797]: Server initialized
+vm-test-run-selfprivacy-https-integration> backend # [   11.254868] valkey[797]: Ready to accept connections unix
+vm-test-run-selfprivacy-https-integration> backend # [   11.257240] systemd[1]: Started Redis Server - redis-sp-api.
+vm-test-run-selfprivacy-https-integration> backend # [   11.550770] 8021q: adding VLAN 0 to HW filter on device eth0
+vm-test-run-selfprivacy-https-integration> backend # [   11.287943] dhcpcd[775]: eth0: waiting for carrier
+vm-test-run-selfprivacy-https-integration> backend # [   11.289418] dhcpcd[775]: eth0: carrier acquired
+vm-test-run-selfprivacy-https-integration> backend # [   11.302877] dhcpcd[775]: DUID 00:01:00:01:32:b5:3b:e2:52:54:00:12:34:56
+vm-test-run-selfprivacy-https-integration> backend # [   11.303809] dhcpcd[775]: eth0: IAID 00:12:34:56
+vm-test-run-selfprivacy-https-integration> backend # [   11.304811] dhcpcd[775]: eth0: adding address fe80::5054:ff:fe12:3456
+vm-test-run-selfprivacy-https-integration> backend # [   11.903906] dhcpcd[775]: eth0: soliciting a DHCP lease
+vm-test-run-selfprivacy-https-integration> backend # [   12.188985] NET: Registered PF_PACKET protocol family
+vm-test-run-selfprivacy-https-integration> backend # [   11.932907] dhcpcd[775]: eth0: offered 10.0.2.15 from 10.0.2.2
+vm-test-run-selfprivacy-https-integration> backend # [   11.939270] dhcpcd[775]: eth0: probing address 10.0.2.15/24
+vm-test-run-selfprivacy-https-integration> backend # [   12.867789] dhcpcd[775]: eth0: soliciting an IPv6 router
+vm-test-run-selfprivacy-https-integration> backend # [   12.869513] dhcpcd[775]: eth0: Router Advertisement from fe80::2
+vm-test-run-selfprivacy-https-integration> backend # [   12.870909] dhcpcd[775]: eth0: adding address fec0::5054:ff:fe12:3456/64
+vm-test-run-selfprivacy-https-integration> backend # [   12.872988] dhcpcd[775]: eth0: adding route to fec0::/64
+vm-test-run-selfprivacy-https-integration> backend # [   12.874441] dhcpcd[775]: eth0: adding default route via fe80::2
+vm-test-run-selfprivacy-https-integration> backend # [   17.694577] dhcpcd[775]: eth0: leased 10.0.2.15 for 86400 seconds
+vm-test-run-selfprivacy-https-integration> backend # [   17.697172] dhcpcd[775]: eth0: adding route to 10.0.2.0/24
+vm-test-run-selfprivacy-https-integration> backend # [   17.698925] dhcpcd[775]: eth0: adding default route via 10.0.2.2
+vm-test-run-selfprivacy-https-integration> backend # [   17.850922] systemd[1]: Started DHCP Client.
+vm-test-run-selfprivacy-https-integration> backend # [   17.852652] systemd[1]: Reached target Network is Online.
+vm-test-run-selfprivacy-https-integration> backend # [   17.856697] systemd[1]: Started SelfPrivacy API Task Worker.
+vm-test-run-selfprivacy-https-integration> backend # [   17.860551] systemd[1]: Started SelfPrivacy GraphQL API.
+vm-test-run-selfprivacy-https-integration> backend # [   17.863801] systemd[1]: Reached target Multi-User System.
+vm-test-run-selfprivacy-https-integration> backend # [   17.865935] systemd[1]: Startup finished in 1.452s (kernel) + 4.671s (initrd) + 11.736s (userspace) = 17.861s.
+vm-test-run-selfprivacy-https-integration> backend: (finished: waiting for unit selfprivacy-api.service, in 19.42 seconds)
+vm-test-run-selfprivacy-https-integration> backend: waiting for TCP port 5050 on localhost
+vm-test-run-selfprivacy-https-integration> backend # [   23.942106] python[942]: [2026-12-16 12:09:19,272] INFO:huey.consumer:MainThread:Huey consumer started with 1 thread, PID 942 at 2026-12-16 12:09:19.271995
+vm-test-run-selfprivacy-https-integration> backend # [   23.947721] python[942]: [2026-12-16 12:09:19,273] INFO:huey.consumer:MainThread:Scheduler runs every 1 second(s).
+vm-test-run-selfprivacy-https-integration> backend # [   23.952406] python[942]: [2026-12-16 12:09:19,273] INFO:huey.consumer:MainThread:Periodic tasks are enabled.
+vm-test-run-selfprivacy-https-integration> backend # [   23.957483] python[942]: [2026-12-16 12:09:19,273] INFO:huey.consumer:MainThread:The following commands are available:
+vm-test-run-selfprivacy-https-integration> backend # [   23.961667] python[942]: + selfprivacy_api.jobs.upgrade_system.rebuild_system_task
+vm-test-run-selfprivacy-https-integration> backend # [   23.965384] python[942]: + selfprivacy_api.backup.tasks.start_backup
+vm-test-run-selfprivacy-https-integration> backend # [   23.968171] python[942]: + selfprivacy_api.backup.tasks.prune_autobackup_snapshots
+vm-test-run-selfprivacy-https-integration> backend # [   23.971297] python[942]: + selfprivacy_api.backup.tasks.restore_snapshot
+vm-test-run-selfprivacy-https-integration> backend # [   23.974118] python[942]: + selfprivacy_api.backup.tasks.full_restore
+vm-test-run-selfprivacy-https-integration> backend # [   23.977135] python[942]: + selfprivacy_api.backup.tasks.automatic_backup
+vm-test-run-selfprivacy-https-integration> backend # [   23.979156] python[942]: + selfprivacy_api.backup.tasks.total_backup
+vm-test-run-selfprivacy-https-integration> backend # [   23.981036] python[942]: + selfprivacy_api.backup.tasks.reload_snapshot_cache
+vm-test-run-selfprivacy-https-integration> backend # [   23.982894] python[942]: + selfprivacy_api.jobs.nix_collect_garbage.nix_collect_garbage_task
+vm-test-run-selfprivacy-https-integration> backend # [   23.985047] python[942]: + selfprivacy_api.jobs.test.test_job
+vm-test-run-selfprivacy-https-integration> backend # [   23.986616] python[942]: + selfprivacy_api.services.tasks.suggested_services_sync
+vm-test-run-selfprivacy-https-integration> backend # [   23.988545] python[942]: + selfprivacy_api.services.tasks.move_service
+vm-test-run-selfprivacy-https-integration> backend # [   28.014791] app.py[943]: /nix/store/8r5751iak8ldmg0hni1l9kab9i2q3h1j-python3.12-authlib-1.9.1/lib/python3.12/site-packages/authlib/integrations/httpx_client/assertion_client.py:5: AuthlibDeprecationWarning: The httpx module is deprecated; please use httpx2 instead.
+vm-test-run-selfprivacy-https-integration> backend # [   28.024102] app.py[943]:   from ._compat import httpx2
+vm-test-run-selfprivacy-https-integration> backend # [   29.184609] app.py[943]: INFO:     Started server process [943]
+vm-test-run-selfprivacy-https-integration> backend # [   29.187196] app.py[943]: INFO:     Waiting for application startup.
+vm-test-run-selfprivacy-https-integration> backend # [   29.202550] app.py[943]: ERROR:root:Done
+vm-test-run-selfprivacy-https-integration> backend # [   29.596251] app.py[943]: INFO:     Application startup complete.
+vm-test-run-selfprivacy-https-integration> backend # [   29.976601] app.py[943]: INFO:     Uvicorn running on http://127.0.0.1:5050 (Press CTRL+C to quit)
+vm-test-run-selfprivacy-https-integration> backend # [   30.015596] app.py[943]: ERROR:asyncio:Task exception was never retrieved
+vm-test-run-selfprivacy-https-integration> backend # [   30.016646] app.py[943]: future: <Task finished name='Task-12' coro=<SuggestedServices.sync() done, defined at /nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/services/suggested.py:24> exception=ConnectError('[Errno -2] Name or service not known')>
+vm-test-run-selfprivacy-https-integration> backend # [   30.017816] app.py[943]: Traceback (most recent call last):
+vm-test-run-selfprivacy-https-integration> backend # [   30.018743] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+vm-test-run-selfprivacy-https-integration> backend # [   30.019672] app.py[943]:     yield
+vm-test-run-selfprivacy-https-integration> backend # [   30.020836] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_transports/default.py", line 394, in handle_async_request
+vm-test-run-selfprivacy-https-integration> backend # [   30.021798] app.py[943]:     resp = await self._pool.handle_async_request(req)
+vm-test-run-selfprivacy-https-integration> backend # [   30.022804] app.py[943]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.023715] app.py[943]:   File "/nix/store/aprgh6jnhcri043qmfxbixa0lilyz4gd-python3.12-httpcore-1.0.9/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+vm-test-run-selfprivacy-https-integration> backend # [   30.024709] app.py[943]:     raise exc from None
+vm-test-run-selfprivacy-https-integration> backend # [   30.025656] app.py[943]:   File "/nix/store/aprgh6jnhcri043qmfxbixa0lilyz4gd-python3.12-httpcore-1.0.9/lib/python3.12/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+vm-test-run-selfprivacy-https-integration> backend # [   30.026725] app.py[943]:     response = await connection.handle_async_request(
+vm-test-run-selfprivacy-https-integration> backend # [   30.027716] app.py[943]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.028668] app.py[943]:   File "/nix/store/aprgh6jnhcri043qmfxbixa0lilyz4gd-python3.12-httpcore-1.0.9/lib/python3.12/site-packages/httpcore/_async/connection.py", line 101, in handle_async_request
+vm-test-run-selfprivacy-https-integration> backend # [   30.029721] app.py[943]:     raise exc
+vm-test-run-selfprivacy-https-integration> backend # [   30.031080] app.py[943]:   File "/nix/store/aprgh6jnhcri043qmfxbixa0lilyz4gd-python3.12-httpcore-1.0.9/lib/python3.12/site-packages/httpcore/_async/connection.py", line 78, in handle_async_request
+vm-test-run-selfprivacy-https-integration> backend # [   30.032309] app.py[943]:     stream = await self._connect(request)
+vm-test-run-selfprivacy-https-integration> backend # [   30.033349] app.py[943]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.033994] app.py[943]:   File "/nix/store/aprgh6jnhcri043qmfxbixa0lilyz4gd-python3.12-httpcore-1.0.9/lib/python3.12/site-packages/httpcore/_async/connection.py", line 124, in _connect
+vm-test-run-selfprivacy-https-integration> backend # [   30.034819] app.py[943]:     stream = await self._network_backend.connect_tcp(**kwargs)
+vm-test-run-selfprivacy-https-integration> backend # [   30.035861] app.py[943]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.036841] app.py[943]:   File "/nix/store/aprgh6jnhcri043qmfxbixa0lilyz4gd-python3.12-httpcore-1.0.9/lib/python3.12/site-packages/httpcore/_backends/auto.py", line 31, in connect_tcp
+vm-test-run-selfprivacy-https-integration> backend # [   30.037607] app.py[943]:     return await self._backend.connect_tcp(
+vm-test-run-selfprivacy-https-integration> backend # [   30.038314] app.py[943]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.039077] app.py[943]:   File "/nix/store/aprgh6jnhcri043qmfxbixa0lilyz4gd-python3.12-httpcore-1.0.9/lib/python3.12/site-packages/httpcore/_backends/anyio.py", line 113, in connect_tcp
+vm-test-run-selfprivacy-https-integration> backend # [   30.039799] app.py[943]:     with map_exceptions(exc_map):
+vm-test-run-selfprivacy-https-integration> backend # [   30.040804] app.py[943]:          ^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.041825] app.py[943]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/contextlib.py", line 158, in __exit__
+vm-test-run-selfprivacy-https-integration> backend # [   30.042751] app.py[943]:     self.gen.throw(value)
+vm-test-run-selfprivacy-https-integration> backend # [   30.043749] app.py[943]:   File "/nix/store/aprgh6jnhcri043qmfxbixa0lilyz4gd-python3.12-httpcore-1.0.9/lib/python3.12/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+vm-test-run-selfprivacy-https-integration> backend # [   30.044668] app.py[943]:     raise to_exc(exc) from exc
+vm-test-run-selfprivacy-https-integration> backend # [   30.045646] app.py[943]: httpcore.ConnectError: [Errno -2] Name or service not known
+vm-test-run-selfprivacy-https-integration> backend # [   30.046647] app.py[943]: The above exception was the direct cause of the following exception:
+vm-test-run-selfprivacy-https-integration> backend # [   30.047702] app.py[943]: Traceback (most recent call last):
+vm-test-run-selfprivacy-https-integration> backend # [   30.048314] app.py[943]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/services/suggested.py", line 33, in sync
+vm-test-run-selfprivacy-https-integration> backend # [   30.049064] app.py[943]:     forgejo_response = await client.get(
+vm-test-run-selfprivacy-https-integration> backend # [   30.049803] app.py[943]:                        ^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.050940] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_client.py", line 1768, in get
+vm-test-run-selfprivacy-https-integration> backend # [   30.051933] app.py[943]:     return await self.request(
+vm-test-run-selfprivacy-https-integration> backend # [   30.052853] app.py[943]:            ^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.053570] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_client.py", line 1540, in request
+vm-test-run-selfprivacy-https-integration> backend # [   30.054704] app.py[943]:     return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+vm-test-run-selfprivacy-https-integration> backend # [   30.055603] app.py[943]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.056590] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_client.py", line 1629, in send
+vm-test-run-selfprivacy-https-integration> backend # [   30.057369] app.py[943]:     response = await self._send_handling_auth(
+vm-test-run-selfprivacy-https-integration> backend # [   30.058085] app.py[943]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.058737] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+vm-test-run-selfprivacy-https-integration> backend # [   30.059648] app.py[943]:     response = await self._send_handling_redirects(
+vm-test-run-selfprivacy-https-integration> backend # [   30.060654] app.py[943]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.061803] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+vm-test-run-selfprivacy-https-integration> backend # [   30.062672] app.py[943]:     response = await self._send_single_request(request)
+vm-test-run-selfprivacy-https-integration> backend # [   30.063614] app.py[943]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.064297] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_client.py", line 1730, in _send_single_request
+vm-test-run-selfprivacy-https-integration> backend # [   30.065042] app.py[943]:     response = await transport.handle_async_request(request)
+vm-test-run-selfprivacy-https-integration> backend # [   30.065795] app.py[943]:                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.066964] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_transports/default.py", line 393, in handle_async_request
+vm-test-run-selfprivacy-https-integration> backend # [   30.068073] app.py[943]:     with map_httpcore_exceptions():
+vm-test-run-selfprivacy-https-integration> backend # [   30.069102] app.py[943]:          ^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.070118] app.py[943]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/contextlib.py", line 158, in __exit__
+vm-test-run-selfprivacy-https-integration> backend # [   30.071141] app.py[943]:     self.gen.throw(value)
+vm-test-run-selfprivacy-https-integration> backend # [   30.072280] app.py[943]:   File "/nix/store/7v0sh8zzrxrmfbcc87zxjqh2z8xbyskq-python3.12-httpx-0.28.1/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+vm-test-run-selfprivacy-https-integration> backend # [   30.073474] app.py[943]:     raise mapped_exc(message) from exc
+vm-test-run-selfprivacy-https-integration> backend # [   30.074503] app.py[943]: httpx.ConnectError: [Errno -2] Name or service not known
+vm-test-run-selfprivacy-https-integration> backend # Connection to localhost (127.0.0.1) 5050 port [tcp/mmcc] succeeded!
+vm-test-run-selfprivacy-https-integration> backend: (finished: waiting for TCP port 5050 on localhost, in 11.77 seconds)
+vm-test-run-selfprivacy-https-integration> backend: must succeed: curl -ks https://api.sp-test.example.com/api/version
+vm-test-run-selfprivacy-https-integration> backend # [   30.345643] app.py[943]: INFO:     127.0.0.1:0 - "GET /api/version HTTP/1.1" 200 OK
+vm-test-run-selfprivacy-https-integration> backend: (finished: must succeed: curl -ks https://api.sp-test.example.com/api/version, in 0.19 seconds)
+vm-test-run-selfprivacy-https-integration> T3.1 PASS: API version = 3.9.2
+vm-test-run-selfprivacy-https-integration> backend: must succeed: curl -ks -X POST https://api.sp-test.example.com/graphql -H 'Content-Type: application/json' -H 'Authorization: Bearer wrong-token' -d '{"query":"{ system { __typename } }"}'
+vm-test-run-selfprivacy-https-integration> backend # [   30.482819] app.py[943]: ERROR:strawberry.execution:You must be authenticated to access this resource.
+vm-test-run-selfprivacy-https-integration> backend # [   30.484803] app.py[943]: GraphQL request:1:3
+vm-test-run-selfprivacy-https-integration> backend # [   30.485971] app.py[943]: 1 | { system { __typename } }
+vm-test-run-selfprivacy-https-integration> backend # [   30.487207] app.py[943]:   |   ^
+vm-test-run-selfprivacy-https-integration> backend: (finished: must succeed: curl -ks -X POST https://api.sp-test.example.com/graphql -H 'Content-Type: application/json' -H 'Authorization: Bearer wrong-token' -d '{"query":"{ system { __typename } }"}', in 0.13 seconds)
+vm-test-run-selfprivacy-https-integration> T3.2 PASS: wrong token rejected by GraphQL
+vm-test-run-selfprivacy-https-integration> backend: must succeed: curl -ks -X POST https://api.sp-test.example.com/graphql -H 'Content-Type: application/json' -H 'Authorization: Bearer test-token-for-https-development' -d '{"query":"{ api { version } }"}'
+vm-test-run-selfprivacy-https-integration> backend # [   30.489308] app.py[943]: Traceback (most recent call last):
+vm-test-run-selfprivacy-https-integration> backend # [   30.491093] app.py[943]:   File "/nix/store/h1pr4k5y8c6s1iwmhb8b1v9nvm41kcbh-python3.12-graphql-core-3.2.13/lib/python3.12/site-packages/graphql/execution/execute.py", line 684, in await_result
+vm-test-run-selfprivacy-https-integration> backend # [   30.496334] app.py[943]:     return_type, field_nodes, info, path, await result
+vm-test-run-selfprivacy-https-integration> backend # [   30.499487] app.py[943]:                                           ^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.502248] app.py[943]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/graphql/__init__.py", line 98, in resolve
+vm-test-run-selfprivacy-https-integration> backend # [   30.505979] app.py[943]:     result = await result
+vm-test-run-selfprivacy-https-integration> backend # [   30.507375] app.py[943]:              ^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.509300] app.py[943]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/schema/schema_converter.py", line 789, in _async_resolver
+vm-test-run-selfprivacy-https-integration> backend # [   30.514611] app.py[943]:     return await await_maybe(
+vm-test-run-selfprivacy-https-integration> backend # [   30.516487] app.py[943]:            ^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.518271] app.py[943]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/utils/await_maybe.py", line 13, in await_maybe
+vm-test-run-selfprivacy-https-integration> backend # [   30.522941] app.py[943]:     return await value
+vm-test-run-selfprivacy-https-integration> backend # [   30.524557] app.py[943]:            ^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.526398] app.py[943]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/permission.py", line 209, in resolve_async
+vm-test-run-selfprivacy-https-integration> backend # [   30.531353] app.py[943]:     return self._on_unauthorized(permission)
+vm-test-run-selfprivacy-https-integration> backend # [   30.532855] app.py[943]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.534325] app.py[943]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/permission.py", line 181, in _on_unauthorized
+vm-test-run-selfprivacy-https-integration> backend # [   30.537472] app.py[943]:     return permission.on_unauthorized()
+vm-test-run-selfprivacy-https-integration> backend # [   30.539249] app.py[943]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-selfprivacy-https-integration> backend # [   30.540577] app.py[943]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/permission.py", line 105, in on_unauthorized
+vm-test-run-selfprivacy-https-integration> backend # [   30.545094] app.py[943]:     raise error
+vm-test-run-selfprivacy-https-integration> backend # [   30.546167] app.py[943]: strawberry.exceptions.StrawberryGraphQLError: You must be authenticated to access this resource.
+vm-test-run-selfprivacy-https-integration> backend # [   30.548344] app.py[943]: INFO:     127.0.0.1:0 - "POST /graphql HTTP/1.1" 200 OK
+vm-test-run-selfprivacy-https-integration> backend # [   30.561372] app.py[943]: INFO:     127.0.0.1:0 - "POST /graphql HTTP/1.1" 200 OK
+vm-test-run-selfprivacy-https-integration> backend: (finished: must succeed: curl -ks -X POST https://api.sp-test.example.com/graphql -H 'Content-Type: application/json' -H 'Authorization: Bearer test-token-for-https-development' -d '{"query":"{ api { version } }"}', in 0.08 seconds)
+vm-test-run-selfprivacy-https-integration> T3.3 PASS: GraphQL version = 3.9.2
+vm-test-run-selfprivacy-https-integration> backend: must succeed: curl -ks -X POST https://api.sp-test.example.com/graphql -H 'Content-Type: application/json' -H 'Authorization: Bearer test-token-for-https-development' -d '{"query":"{ services { allServices { id url } } }"}'
+vm-test-run-selfprivacy-https-integration> backend # [   30.808754] app.py[943]: INFO:     127.0.0.1:0 - "POST /graphql HTTP/1.1" 200 OK
+vm-test-run-selfprivacy-https-integration> backend: (finished: must succeed: curl -ks -X POST https://api.sp-test.example.com/graphql -H 'Content-Type: application/json' -H 'Authorization: Bearer test-token-for-https-development' -d '{"query":"{ services { allServices { id url } } }"}', in 0.25 seconds)
+vm-test-run-selfprivacy-https-integration> T3.4 PASS: 7 services all use subdomain routing
+vm-test-run-selfprivacy-https-integration>   selfprivacy-api: https://api.sp-test.example.com
+vm-test-run-selfprivacy-https-integration> T3.5 PASS: selfprivacy-api URL = https://api.sp-test.example.com
+vm-test-run-selfprivacy-https-integration> backend: must succeed: curl -ks https://api.sp-test.example.com/api/version
+vm-test-run-selfprivacy-https-integration> backend # [   30.883472] app.py[943]: INFO:     127.0.0.1:0 - "GET /api/version HTTP/1.1" 200 OK
+vm-test-run-selfprivacy-https-integration> backend: (finished: must succeed: curl -ks https://api.sp-test.example.com/api/version, in 0.07 seconds)
+vm-test-run-selfprivacy-https-integration> T3.6 PASS: nginx routes api.sp-test.example.com
+vm-test-run-selfprivacy-https-integration> backend: must succeed: openssl x509 -in /etc/ssl/selfprivacy-https/cert.pem -noout -text
+vm-test-run-selfprivacy-https-integration> backend: (finished: must succeed: openssl x509 -in /etc/ssl/selfprivacy-https/cert.pem -noout -text, in 0.10 seconds)
+vm-test-run-selfprivacy-https-integration> T3.7 PASS: TLS cert covers sp-test.example.com and *.sp-test.example.com
+vm-test-run-selfprivacy-https-integration> backend: must succeed: curl -ks --max-time 10 https://api.sp-test.example.com/api/version > /dev/null
+vm-test-run-selfprivacy-https-integration> backend # [   31.061239] app.py[943]: INFO:     127.0.0.1:0 - "GET /api/version HTTP/1.1" 200 OK
+vm-test-run-selfprivacy-https-integration> backend: (finished: must succeed: curl -ks --max-time 10 https://api.sp-test.example.com/api/version > /dev/null, in 0.08 seconds)
+vm-test-run-selfprivacy-https-integration> T3.8 PASS: TLS handshake to api.sp-test.example.com:443 succeeds
+vm-test-run-selfprivacy-https-integration> 
+vm-test-run-selfprivacy-https-integration> ===== HTTPS integration tests: ALL PASSED (T3.1–T3.8) =====
+vm-test-run-selfprivacy-https-integration> (finished: run the VM test script, in 32.34 seconds)
+vm-test-run-selfprivacy-https-integration> test script finished in 32.40s
+vm-test-run-selfprivacy-https-integration> cleanup
+vm-test-run-selfprivacy-https-integration> kill QemuMachine (pid 12)
+vm-test-run-selfprivacy-https-integration> backend # qemu-system-x86_64: terminating on signal 15 from pid 6 (/nix/store/9qkpw9669q6w9nl6bmh2k35nq76i52nf-python3-3.13.18/bin/python3.13)
+vm-test-run-selfprivacy-https-integration> (finished: cleanup, in 0.23 seconds)

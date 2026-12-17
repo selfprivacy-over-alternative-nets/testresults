@@ -1,0 +1,554 @@
+# install.usb-0d  net=- on=usb-0d
+# tools/e2e_install_usb.sh
+# ran as: ./dash run install.usb-0d --on usb-0d --to-usb /run/media/a/nixos-minimal-25.11-x86_64 --domain selfprivacy.box --wifi 'Example WiFi' --disk only --reach tailscale --key /home/a/.ssh/selfprivacy-selfprivacy.box-20261210-0120_ed25519 --env TRANSPORT=https --env USB_DEV=/dev/sda --env USB_CONFIRMED=/dev/sda --env ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default --env FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-10T00:20:36Z
+
+ran as (every value written out):
+  DOMAIN=selfprivacy.box TRANSPORT=https KEY=/home/a/.ssh/selfprivacy-selfprivacy.box-20261210-0120_ed25519 USB_DEV=/dev/sda TARGET_DISK=only ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend WIFI_SSID='Example WiFi' WIFI_PSK=<hidden> bash tools/e2e_install_usb.sh
+   warning: selfprivacy.box does not resolve yet — fine before its records are written, wrong if it is a typo
+
+== 0. preflight — setup availability (USB + wifi spec) ==
+   wifi 'Example WiFi' is in range ✓ (internet via it not verified — that needs connecting)
+
+== 1. the installer image, from the public repo, with what this install needs ==
+   building/fetching the installer image from github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default (nix build) ...
+unpacking 'github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor/efdc4848add9a8b5dbb9c2db607fa596e6bab6c0' into the Git cache...
+evaluation warning: `boot.zfs.forceImportRoot` is using the default value of `true`. It is highly recommended to set it to `false`, the new default from 26.11 on, to reduce the risk of data loss. Alternatively, you can silence this warning by explicitly setting it to `true`.
+this derivation will be built:
+  /nix/store/ix56j1y6l4bfprf90zqlxf2i1h1ci4zr-nixos-minimal-26.05.20261122.0dc498b-x86_64-linux.iso.drv
+building '/nix/store/ix56j1y6l4bfprf90zqlxf2i1h1ci4zr-nixos-minimal-26.05.20261122.0dc498b-x86_64-linux.iso.drv'...
+nixos-minimal> structuredAttrs is enabled
+nixos-minimal> Parallel mksquashfs: Using 16 processors
+nixos-minimal> Creating 4.0 filesystem on nix-store.squashfs, block size 1048576.
+nixos-minimal> 
+nixos-minimal> 
+nixos-minimal> Exportable Squashfs 4.0 filesystem, zstd compressed, data block size 1048576
+nixos-minimal>  compressed data, compressed metadata, compressed fragments,
+nixos-minimal>  compressed xattrs, compressed ids
+nixos-minimal>  duplicates are removed
+nixos-minimal> Filesystem size 1504642.40 Kbytes (1469.38 Mbytes)
+nixos-minimal>  53.06% of uncompressed filesystem size (2835669.94 Kbytes)
+nixos-minimal> Inode table size 1434419 bytes (1400.80 Kbytes)
+nixos-minimal>  19.67% of uncompressed inode table size (7293597 bytes)
+nixos-minimal> Directory table size 1716290 bytes (1676.06 Kbytes)
+nixos-minimal>  33.86% of uncompressed directory table size (5069532 bytes)
+nixos-minimal> Number of duplicate files found 8707
+nixos-minimal> Number of inodes 190306
+nixos-minimal> Number of files 119264
+nixos-minimal> Number of fragments 1566
+nixos-minimal> Number of symbolic links 21430
+nixos-minimal> Number of device nodes 0
+nixos-minimal> Number of fifo nodes 0
+nixos-minimal> Number of socket nodes 0
+nixos-minimal> Number of directories 49612
+nixos-minimal> Number of hard-links 0
+nixos-minimal> Number of ids (unique uids + gids) 1
+nixos-minimal> Number of uids 1
+nixos-minimal>  root (0)
+nixos-minimal> Number of gids 1
+nixos-minimal>  root (0)
+nixos-minimal> xorriso 1.5.6 : RockRidge filesystem manipulator, libburnia project.
+nixos-minimal> 
+nixos-minimal> xorriso : NOTE : Environment variable SOURCE_DATE_EPOCH encountered with value 315532800
+nixos-minimal> Drive current: -outdev 'stdio:/nix/store/1x6pknmdk7dxxvq93abi4nqk5fn83jv0-nixos-minimal-26.05.20261122.0dc498b-x86_64-linux.iso/iso/nixos-minimal-26.05.20261122.0dc498b-x86_64-linux.iso'
+nixos-minimal> Media current: stdio file, overwriteable
+nixos-minimal> Media status : is blank
+nixos-minimal> Media summary: 0 sessions, 0 data blocks, 0 data, 64.4g free
+nixos-minimal> xorriso : WARNING : -volid text does not comply to ISO 9660 / ECMA 119 rules
+nixos-minimal> xorriso : UPDATE :     208 files added in 1 seconds
+nixos-minimal> Added 13 items from file 'pathlist'
+nixos-minimal> xorriso : UPDATE :     208 files added in 1 seconds
+nixos-minimal> xorriso : NOTE : Copying to System Area: 432 bytes from file '/nix/store/iql2szhgjn3y92bchx42yn9n42bziynk-syslinux-unstable-2019-02-07/share/syslinux/isohdpfx.bin'
+nixos-minimal> libisofs: NOTE : Automatically adjusted MBR geometry to 1015/96/32
+nixos-minimal> libisofs: NOTE : Aligned image size to cylinder size by 522 blocks
+nixos-minimal> xorriso : UPDATE :  9.36% done
+nixos-minimal> xorriso : UPDATE :  56.13% done
+nixos-minimal> ISO image produced: 779520 sectors
+nixos-minimal> Written to medium : 779520 sectors at LBA 0
+nixos-minimal> Writing to 'stdio:/nix/store/1x6pknmdk7dxxvq93abi4nqk5fn83jv0-nixos-minimal-26.05.20261122.0dc498b-x86_64-linux.iso/iso/nixos-minimal-26.05.20261122.0dc498b-x86_64-linux.iso' completed successfully.
+nixos-minimal> 
+   image: /home/a/.cache/selfprivacy-usb/iso/iso/nixos-minimal-26.05.20261122.0dc498b-x86_64-linux.iso
+   the image carries what reach.tailscale needs: nixos/sp-tailscale.nix
+   installer image with this install's key and domain, disk, never-erase, secrets: /home/a/.cache/selfprivacy-usb/installer-with-key.iso
+   the stick will install SelfPrivacy for selfprivacy.box by itself; the disk it erases: the server's ONE internal disk, without a question (with several it asks)
+   never erased by this stick: the 2 serial number(s) of this computer's own disks
+   credentials it carries: WIFI_SSID WIFI_PSK
+
+== 2. write the stick (ERASED): /dev/sda ==
+   (confirmed by name on the command line: dash showed this drive with the other removable drives)
+   unmounted /dev/sda1
+   wiped what an earlier image on this stick may have left after it (MiB 1297 on)
+   … 64% (1027604480 of 1596784640) writing the stick
+   … 79% (1270874112 of 1596784640) writing the stick
+   … 100% (1596784640 of 1596784640) writing the stick
+   1522 MiB written in 6s
+   verified: /dev/sda holds the image byte for byte (1596784640 bytes)
+   the stick's block is written after the image (MiB 1523): the installer overwrites it once the install is done —
+   a used stick holds no credential and never installs again
+
+==    done — you may REMOVE the USB from this device. ==
+
+== 3. start the SERVER from the stick — it installs by itself ==
+>>> Put the stick into the SERVER, the server's network cable into your router, and switch it on so that it starts from
+    the stick (its boot menu: often F12, F11, F9 or Esc right after switching on).
+    (A computer that refuses to start from the stick: switch "Secure Boot" off in its setup. A start menu that lists the stick
+    twice: take the entry that says UEFI.)
+    Nothing is typed on the server: the stick carries your domain and the credentials and installs by itself.
+    It ERASES the server's one internal disk — it shows that disk for 30 seconds first (switching the server off stops it).
+    This computer watches when it is on the same network (the server is the one host that accepts this install's key).
+   looking for the server started from the stick (up to 20 min) ...
+   found: the installer runs on the server at root@192.168.1.201 (MAC ec:5c:68:68:51:77)
+
+== 4. the server's disk (ERASED) ==
+   Disks in this computer — the one you choose is ERASED, all of it:
+     > nvme0n1    WDC PC SN730 SDBQNTY-1T00-1001   953.9 GB   serial number 21023T800722   holds now: vfat "SPBOOT", ext4 "selfprivacy"
+     - sda        Kingston DataTraveler Max        953.9 GB   the stick this installer started from: never erased
+
+== 5. the stick installs SelfPrivacy for selfprivacy.box (10 to 40 minutes; what it prints follows) ==
+   (every line the stick prints: /home/a/.cache/selfprivacy-usb/install-logs/20261210-012836.log)
+   == starting: reading what the stick was given
+   SelfPrivacy installer — for selfprivacy.box, on a uefi computer
+   the stick carries: WIFI_SSID WIFI_PSK (kept in memory; written to the server's disk at the end, then wiped off the stick)
+   Disks in this computer — the one you choose is ERASED, all of it:
+     > nvme0n1    WDC PC SN730 SDBQNTY-1T00-1001   953.9 GB   serial number 21023T800722   holds now: vfat "SPBOOT", ext4 "selfprivacy"
+     - sda        Kingston DataTraveler Max        953.9 GB   the stick this installer started from: never erased
+   == countdown: ERASING nvme0n1 (WDC PC SN730 SDBQNTY-1T00-1001, 953.9 GB) — this computer's only internal disk — in 30 seconds, to install SelfPrivacy for selfprivacy.box. SWITCH THIS COMPUTER OFF NOW to stop.
+      erasing nvme0n1 in 30 s (switch the computer off to stop)
+      erasing nvme0n1 in 20 s (switch the computer off to stop)
+      erasing nvme0n1 in 10 s (switch the computer off to stop)
+   == installing: erasing /dev/nvme0n1 and installing SelfPrivacy for selfprivacy.box on it
+   waiting for the internet — through this computer's network cable into your router, or the stick's wifi
+   no internet over a cable — joining the wifi 'Example WiFi' with the stick's password
+      joined 'Example WiFi'
+   -- 1/6  erasing /dev/nvme0n1 (953.9 GB) — uefi layout
+   -- 2/6  file systems
+   -- 3/6  the configuration from the stick, for selfprivacy.box, with this install's key and this computer's hardware
+      / is the file system 9829b707-129d-4011-844b-10f68ee9135e on /dev/nvme0n1p2, /boot is 2284-E289 on /dev/nvme0n1p1 (IDs read on the partitions)
+   -- 4/6  nixos-install: downloads and builds the system (10 to 40 minutes)
+   reading the configuration and working out what this server needs (minutes without news are normal) ...
+   remote: Enumerating objects: 466, done.        
+   remote: Counting objects:   0% (1/466)        
+remote: Counting objects:   1% (5/466)        
+remote: Counting objects:   2% (10/466)        
+remote: Counting objects:   3% (14/466)        
+remote: Counting objects:   4% (19/466)        
+remote: Counting objects:   5% (24/466)        
+remote: Counting objects:   6% (28/466)        
+remote: Counting objects:   7% (33/466)        
+remote: Counting objects:   8% (38/466)        
+remote: Counting objects:   9% (42/466)        
+remote: Counting objects:  10% (47/466)        
+remote: Counting objects:  11% (52/466)        
+remote: Counting objects:  12% (56/466)        
+remote: Counting objects:  13% (61/466)        
+remote: Counting objects:  14% (66/466)        
+remote: Counting objects:  15% (70/466)        
+remote: Counting objects:  16% (75/466)        
+remote: Counting objects:  17% (80/466)        
+remote: Counting objects:  18% (84/466)        
+remote: Counting objects:  19% (89/466)        
+remote: Counting objects:  20% (94/466)        
+remote: Counting objects:  21% (98/466)        
+remote: Counting objects:  22% (103/466)        
+remote: Counting objects:  23% (108/466)        
+remote: Counting objects:  24% (112/466)        
+remote: Counting objects:  25% (117/466)        
+remote: Counting objects:  26% (122/466)        
+remote: Counting objects:  27% (126/466)        
+remote: Counting objects:  28% (131/466)        
+remote: Counting objects:  29% (136/466)        
+remote: Counting objects:  30% (140/466)        
+remote: Counting objects:  31% (145/466)        
+remote: Counting objects:  32% (150/466)        
+remote: Counting objects:  33% (154/466)        
+remote: Counting objects:  34% (159/466)        
+remote: Counting objects:  35% (164/466)        
+remote: Counting objects:  36% (168/466)        
+remote: Counting objects:  37% (173/466)        
+remote: Counting objects:  38% (178/466)        
+remote: Counting objects:  39% (182/466)        
+remote: Counting objects:  40% (187/466)        
+remote: Counting objects:  41% (192/466)        
+remote: Counting objects:  42% (196/466)        
+remote: Counting objects:  43% (201/466)        
+remote: Counting objects:  44% (206/466)        
+remote: Counting objects:  45% (210/466)        
+remote: Counting objects:  46% (215/466)        
+remote: Counting objects:  47% (220/466)        
+remote: Counting objects:  48% (224/466)        
+remote: Counting objects:  49% (229/466)        
+remote: Counting objects:  50% (233/466)        
+remote: Counting objects:  51% (238/466)        
+remote: Counting objects:  52% (243/466)        
+remote: Counting objects:  53% (247/466)        
+remote: Counting objects:  54% (252/466)        
+remote: Counting objects:  55% (257/466)        
+remote: Counting objects:  56% (261/466)        
+remote: Counting objects:  57% (266/466)        
+remote: Counting objects:  58% (271/466)        
+remote: Counting objects:  59% (275/466)        
+remote: Counting objects:  60% (280/466)        
+remote: Counting objects:  61% (285/466)        
+remote: Counting objects:  62% (289/466)        
+remote: Counting objects:  63% (294/466)        
+remote: Counting objects:  64% (299/466)        
+remote: Counting objects:  65% (303/466)        
+remote: Counting objects:  66% (308/466)        
+remote: Counting objects:  67% (313/466)        
+remote: Counting objects:  68% (317/466)        
+remote: Counting objects:  69% (322/466)        
+remote: Counting objects:  70% (327/466)        
+remote: Counting objects:  71% (331/466)        
+remote: Counting objects:  72% (336/466)        
+remote: Counting objects:  73% (341/466)        
+remote: Counting objects:  74% (345/466)        
+remote: Counting objects:  75% (350/466)        
+remote: Counting objects:  76% (355/466)        
+remote: Counting objects:  77% (359/466)        
+remote: Counting objects:  78% (364/466)        
+remote: Counting objects:  79% (369/466)        
+remote: Counting objects:  80% (373/466)        
+remote: Counting objects:  81% (378/466)        
+remote: Counting objects:  82% (383/466)        
+remote: Counting objects:  83% (387/466)        
+remote: Counting objects:  84% (392/466)        
+remote: Counting objects:  85% (397/466)        
+remote: Counting objects:  86% (401/466)        
+remote: Counting objects:  87% (406/466)        
+remote: Counting objects:  88% (411/466)        
+remote: Counting objects:  89% (415/466)        
+remote: Counting objects:  90% (420/466)        
+remote: Counting objects:  91% (425/466)        
+remote: Counting objects:  92% (429/466)        
+remote: Counting objects:  93% (434/466)        
+remote: Counting objects:  94% (439/466)        
+remote: Counting objects:  95% (443/466)        
+remote: Counting objects:  96% (448/466)        
+remote: Counting objects:  97% (453/466)        
+remote: Counting objects:  98% (457/466)        
+remote: Counting objects:  99% (462/466)        
+remote: Counting objects: 100% (466/466)        
+remote: Counting objects: 100% (466/466), done.        
+   remote: Compressing objects:   0% (1/354)        
+remote: Compressing objects:   1% (4/354)        
+remote: Compressing objects:   2% (8/354)        
+remote: Compressing objects:   3% (11/354)        
+remote: Compressing objects:   4% (15/354)        
+remote: Compressing objects:   5% (18/354)        
+remote: Compressing objects:   6% (22/354)        
+remote: Compressing objects:   7% (25/354)        
+remote: Compressing objects:   8% (29/354)        
+remote: Compressing objects:   9% (32/354)        
+remote: Compressing objects:  10% (36/354)        
+remote: Compressing objects:  11% (39/354)        
+remote: Compressing objects:  12% (43/354)        
+remote: Compressing objects:  13% (47/354)        
+remote: Compressing objects:  14% (50/354)        
+remote: Compressing objects:  15% (54/354)        
+remote: Compressing objects:  16% (57/354)        
+remote: Compressing objects:  17% (61/354)        
+remote: Compressing objects:  18% (64/354)        
+remote: Compressing objects:  19% (68/354)        
+remote: Compressing objects:  20% (71/354)        
+remote: Compressing objects:  21% (75/354)        
+remote: Compressing objects:  22% (78/354)        
+remote: Compressing objects:  23% (82/354)        
+remote: Compressing objects:  24% (85/354)        
+remote: Compressing objects:  25% (89/354)        
+remote: Compressing objects:  26% (93/354)        
+remote: Compressing objects:  27% (96/354)        
+remote: Compressing objects:  28% (100/354)        
+remote: Compressing objects:  29% (103/354)        
+remote: Compressing objects:  30% (107/354)        
+remote: Compressing objects:  31% (110/354)        
+remote: Compressing objects:  32% (114/354)        
+remote: Compressing objects:  33% (117/354)        
+remote: Compressing objects:  34% (121/354)        
+remote: Compressing objects:  35% (124/354)        
+remote: Compressing objects:  36% (128/354)        
+remote: Compressing objects:  37% (131/354)        
+remote: Compressing objects:  38% (135/354)        
+remote: Compressing objects:  39% (139/354)        
+remote: Compressing objects:  40% (142/354)        
+remote: Compressing objects:  41% (146/354)        
+remote: Compressing objects:  42% (149/354)        
+remote: Compressing objects:  43% (153/354)        
+remote: Compressing objects:  44% (156/354)        
+remote: Compressing objects:  45% (160/354)        
+remote: Compressing objects:  46% (163/354)        
+remote: Compressing objects:  47% (167/354)        
+remote: Compressing objects:  48% (170/354)        
+remote: Compressing objects:  49% (174/354)        
+remote: Compressing objects:  50% (177/354)        
+remote: Compressing objects:  51% (181/354)        
+remote: Compressing objects:  52% (185/354)        
+remote: Compressing objects:  53% (188/354)        
+remote: Compressing objects:  54% (192/354)        
+remote: Compressing objects:  55% (195/354)        
+remote: Compressing objects:  56% (199/354)        
+remote: Compressing objects:  57% (202/354)        
+remote: Compressing objects:  58% (206/354)        
+remote: Compressing objects:  59% (209/354)        
+remote: Compressing objects:  60% (213/354)        
+remote: Compressing objects:  61% (216/354)        
+remote: Compressing objects:  62% (220/354)        
+remote: Compressing objects:  63% (224/354)        
+remote: Compressing objects:  64% (227/354)        
+remote: Compressing objects:  65% (231/354)        
+remote: Compressing objects:  66% (234/354)        
+remote: Compressing objects:  67% (238/354)        
+remote: Compressing objects:  68% (241/354)        
+remote: Compressing objects:  69% (245/354)        
+remote: Compressing objects:  70% (248/354)        
+remote: Compressing objects:  71% (252/354)        
+remote: Compressing objects:  72% (255/354)        
+remote: Compressing objects:  73% (259/354)        
+remote: Compressing objects:  74% (262/354)        
+remote: Compressing objects:  75% (266/354)        
+remote: Compressing objects:  76% (270/354)        
+remote: Compressing objects:  77% (273/354)        
+remote: Compressing objects:  78% (277/354)        
+remote: Compressing objects:  79% (280/354)        
+remote: Compressing objects:  80% (284/354)        
+remote: Compressing objects:  81% (287/354)        
+remote: Compressing objects:  82% (291/354)        
+remote: Compressing objects:  83% (294/354)        
+remote: Compressing objects:  84% (298/354)        
+remote: Compressing objects:  85% (301/354)        
+remote: Compressing objects:  86% (305/354)        
+remote: Compressing objects:  87% (308/354)        
+remote: Compressing objects:  88% (312/354)        
+remote: Compressing objects:  89% (316/354)        
+remote: Compressing objects:  90% (319/354)        
+remote: Compressing objects:  91% (323/354)        
+remote: Compressing objects:  92% (326/354)        
+remote: Compressing objects:  93% (330/354)        
+remote: Compressing objects:  94% (333/354)        
+remote: Compressing objects:  95% (337/354)        
+remote: Compressing objects:  96% (340/354)        
+remote: Compressing objects:  97% (344/354)        
+remote: Compressing objects:  98% (347/354)        
+remote: Compressing objects:  99% (351/354)        
+remote: Compressing objects: 100% (354/354)        
+remote: Compressing objects: 100% (354/354), done.        
+   Receiving objects:   0% (1/466)
+Receiving objects:   1% (5/466)
+Receiving objects:   2% (10/466)
+Receiving objects:   3% (14/466)
+Receiving objects:   4% (19/466)
+Receiving objects:   5% (24/466)
+Receiving objects:   6% (28/466)
+Receiving objects:   7% (33/466)
+Receiving objects:   8% (38/466)
+Receiving objects:   9% (42/466)
+Receiving objects:  10% (47/466)
+Receiving objects:  11% (52/466)
+Receiving objects:  12% (56/466)
+Receiving objects:  13% (61/466)
+Receiving objects:  14% (66/466)
+Receiving objects:  15% (70/466)
+Receiving objects:  16% (75/466)
+Receiving objects:  17% (80/466)
+Receiving objects:  18% (84/466)
+Receiving objects:  19% (89/466)
+Receiving objects:  20% (94/466)
+Receiving objects:  21% (98/466)
+Receiving objects:  22% (103/466)
+Receiving objects:  23% (108/466)
+Receiving objects:  24% (112/466)
+Receiving objects:  25% (117/466)
+Receiving objects:  26% (122/466)
+Receiving objects:  27% (126/466)
+Receiving objects:  28% (131/466)
+Receiving objects:  29% (136/466)
+Receiving objects:  30% (140/466)
+Receiving objects:  31% (145/466)
+Receiving objects:  32% (150/466)
+Receiving objects:  33% (154/466)
+Receiving objects:  34% (159/466)
+Receiving objects:  35% (164/466)
+Receiving objects:  36% (168/466)
+Receiving objects:  37% (173/466)
+Receiving objects:  38% (178/466)
+Receiving objects:  39% (182/466)
+Receiving objects:  40% (187/466)
+Receiving objects:  41% (192/466)
+Receiving objects:  42% (196/466)
+Receiving objects:  43% (201/466)
+Receiving objects:  44% (206/466)
+Receiving objects:  45% (210/466)
+Receiving objects:  46% (215/466)
+Receiving objects:  47% (220/466)
+Receiving objects:  48% (224/466)
+Receiving objects:  49% (229/466)
+Receiving objects:  50% (233/466)
+Receiving objects:  51% (238/466)
+Receiving objects:  52% (243/466)
+Receiving objects:  53% (247/466)
+Receiving objects:  54% (252/466)
+Receiving objects:  55% (257/466)
+Receiving objects:  56% (261/466)
+Receiving objects:  57% (266/466)
+Receiving objects:  58% (271/466)
+Receiving objects:  59% (275/466)
+Receiving objects:  60% (280/466)
+Receiving objects:  61% (285/466)
+Receiving objects:  62% (289/466)
+Receiving objects:  63% (294/466)
+Receiving objects:  64% (299/466)
+Receiving objects:  65% (303/466)
+Receiving objects:  66% (308/466)
+Receiving objects:  67% (313/466)
+Receiving objects:  68% (317/466)
+Receiving objects:  69% (322/466)
+Receiving objects:  70% (327/466)
+Receiving objects:  71% (331/466)
+Receiving objects:  72% (336/466)
+Receiving objects:  73% (341/466)
+Receiving objects:  74% (345/466)
+Receiving objects:  75% (350/466)
+Receiving objects:  76% (355/466)
+Receiving objects:  77% (359/466)
+Receiving objects:  78% (364/466)
+Receiving objects:  79% (369/466)
+Receiving objects:  80% (373/466)
+Receiving objects:  81% (378/466)
+Receiving objects:  82% (383/466)
+Receiving objects:  83% (387/466)
+Receiving objects:  84% (392/466)
+Receiving objects:  85% (397/466)
+Receiving objects:  86% (401/466)
+Receiving objects:  87% (406/466)
+Receiving objects:  88% (411/466)
+Receiving objects:  89% (415/466)
+Receiving objects:  90% (420/466)
+Receiving objects:  91% (425/466)
+Receiving objects:  92% (429/466)
+remote: Total 466 (delta 52), reused 341 (delta 44), pack-reused 0 (from 0)        
+   Receiving objects:  93% (434/466)
+Receiving objects:  94% (439/466)
+Receiving objects:  95% (443/466)
+Receiving objects:  96% (448/466)
+Receiving objects:  97% (453/466)
+Receiving objects:  98% (457/466)
+Receiving objects:  99% (462/466)
+Receiving objects: 100% (466/466)
+Receiving objects: 100% (466/466), 374.64 KiB | 1.80 MiB/s, done.
+   Resolving deltas:   0% (0/52)
+Resolving deltas:   1% (1/52)
+Resolving deltas:   3% (2/52)
+Resolving deltas:   5% (3/52)
+Resolving deltas:   7% (4/52)
+Resolving deltas:   9% (5/52)
+Resolving deltas:  11% (6/52)
+Resolving deltas:  13% (7/52)
+Resolving deltas:  15% (8/52)
+Resolving deltas:  23% (12/52)
+Resolving deltas:  25% (13/52)
+Resolving deltas:  26% (14/52)
+Resolving deltas:  28% (15/52)
+Resolving deltas:  30% (16/52)
+Resolving deltas:  32% (17/52)
+Resolving deltas:  34% (18/52)
+Resolving deltas:  36% (19/52)
+Resolving deltas:  38% (20/52)
+Resolving deltas:  40% (21/52)
+Resolving deltas:  42% (22/52)
+Resolving deltas:  44% (23/52)
+Resolving deltas:  46% (24/52)
+Resolving deltas:  48% (25/52)
+Resolving deltas:  50% (26/52)
+Resolving deltas:  53% (28/52)
+Resolving deltas:  55% (29/52)
+Resolving deltas:  57% (30/52)
+Resolving deltas:  59% (31/52)
+Resolving deltas:  61% (32/52)
+Resolving deltas:  65% (34/52)
+Resolving deltas:  67% (35/52)
+Resolving deltas:  69% (36/52)
+Resolving deltas:  71% (37/52)
+Resolving deltas:  73% (38/52)
+Resolving deltas:  75% (39/52)
+Resolving deltas:  76% (40/52)
+Resolving deltas:  78% (41/52)
+Resolving deltas:  80% (42/52)
+Resolving deltas:  82% (43/52)
+Resolving deltas:  86% (45/52)
+Resolving deltas:  88% (46/52)
+Resolving deltas:  90% (47/52)
+Resolving deltas:  92% (48/52)
+Resolving deltas:  94% (49/52)
+Resolving deltas:  96% (50/52)
+Resolving deltas:  98% (51/52)
+Resolving deltas: 100% (52/52)
+Resolving deltas: 100% (52/52), done.
+   From https://github.com/selfprivacy-over-alternative-nets/selfprivacy-api
+    * branch            66293b16b7c994a2865c322d4ddd9dbee4ad5657 -> FETCH_HEAD
+   303 parts to build, 618 to fetch (184.6 MiB download, 2.9 GiB unpacked)
+   … 0% (1 of 921) downloading ensure-all-wrappers-paths-exist
+   … 10% (93 of 921) copying nano-9.3-man
+   … 20% (185 of 921) copying expat-2.10.0
+   … 30% (277 of 921) copying make-initrd-ng-0.1.0
+   … 40% (369 of 921) copying xz-5.8.4
+   … 50% (461 of 921) downloading kmod-31-dev
+   … 60% (553 of 921) downloading texinfo-7.2
+   … 70% (645 of 921) building etc-profile
+   … 80% (737 of 921) building unit-local-fs.target
+   … 90% (829 of 921) copying python3.12-opentelemetry-instrumentation-asgi-0.55b0
+   … 100% (921 of 921) building nixos-system-selfprivacy-26.05.20261122.0dc498b
+   921 parts fetched and built in 44s
+   installing the boot loader...
+   setting up /etc...
+   Not checking switch inhibitors (action = boot)
+   Created directory "/boot/EFI".
+   Created directory "/boot/EFI/systemd".
+   Created directory "/boot/EFI/BOOT".
+   Created directory "/boot/loader".
+   Created directory "/boot/loader/keys".
+   Created directory "/boot/loader".
+   Created directory "/boot/loader/entries".
+   Created directory "/boot/EFI".
+   Created directory "/boot/EFI/Linux".
+   Copied "/nix/store/c07lnqjmlanqigp5g007i561n0gmb95l-systemd-260.5/lib/systemd/boot/efi/systemd-bootx64.efi" to "/boot/EFI/systemd/systemd-bootx64.efi".
+   Copied "/nix/store/c07lnqjmlanqigp5g007i561n0gmb95l-systemd-260.5/lib/systemd/boot/efi/systemd-bootx64.efi" to "/boot/EFI/BOOT/BOOTX64.EFI".
+   Random seed file /boot/loader/random-seed successfully written (32 bytes).
+   Created EFI boot entry "Linux Boot Manager".
+   installation finished!
+   -- 5/6  finishing
+      checked: what the installed system waits for at its start (/ and /boot) is on this disk, under those IDs
+      the wifi 'Example WiFi' is on the server's disk (only root reads its password): the server joins it when it starts
+      the stick is marked as used: it holds no credential any more and never erases a disk again (to install again, write it again)
+   == installed: SelfPrivacy for selfprivacy.box is on /dev/nvme0n1 — restarting from it (the stick can come out)
+   -- 6/6  restarting
+   installed; the server restarts from its own disk.
+
+== 6. the installed server, on your network ==
+   your server is up at root@192.168.1.201 (MAC ec:5c:68:68:51:77)
+   (the stick can come out of the server: it holds no credential any more and never installs again)
+
+== 6b. the server's wifi 'Example WiFi' ==
+   the server joined 'Example WiFi' (its wifi address: 192.168.1.201)
+[dash-found] IP=192.168.1.201 MAC=ec:5c:68:68:51:77 DISK=nvme0n1 BOOT=uefi
+
+== 7. stamp the box with its build identity ==
+   stamped.
+
+== 8. VERIFY over transport=https — on your home network: the server answers for selfprivacy.box ==
+# transport = https-lan
+
+=== 1. required data present ===
+PASS domain=selfprivacy.box lan-ip=192.168.1.201 token=<64 chars>
+
+=== 2. the server's certificate is for selfprivacy.box (the domain went into the install) ===
+PASS certificate names selfprivacy.box, *.selfprivacy.box cover api.selfprivacy.box
+
+=== 3. the API answers for api.selfprivacy.box at 192.168.1.201 (on your home network) ===
+PASS https://api.selfprivacy.box/api/version at 192.168.1.201 -> {"version":"3.9.2"}
+
+=== 4. API token accepted ===
+PASS unauthenticated request rejected
+PASS token accepted by the server
+
+=== summary ===
+install.native-ethernet [https-lan]: VERIFIED (0 warning(s))

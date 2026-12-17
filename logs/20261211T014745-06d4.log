@@ -1,0 +1,162 @@
+# install.usb-0d  net=- on=usb-0d
+# tools/e2e_install_usb.sh
+# ran as: ./dash run install.usb-0d --on usb-0d --to-usb /run/media/a/nixos-minimal-26.05-x86_64 --domain your-domain.example --wifi Scherpenkampweg49 --disk only --reach cloudflare --name buy --key /home/a/.ssh/selfprivacy-your-domain.example-20261211-0147_ed25519 --env TRANSPORT=https --env USB_DEV=/dev/sda --env USB_CONFIRMED=/dev/sda --env ISO_FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default --env FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-11T00:47:45Z
+
+ran as (every value written out):
+  DOMAIN=your-domain.example TRANSPORT=https KEY=/home/a/.ssh/selfprivacy-your-domain.example-20261211-0147_ed25519 USB_DEV=/dev/sda TARGET_DISK=only ISO_FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend WIFI_SSID='Scherpenkampweg49' WIFI_PSK=<hidden> CF_TUNNEL_TOKEN=<hidden> bash tools/e2e_install_usb.sh
+   your-domain.example exists in DNS ✓
+
+== 0. preflight — setup availability (USB + wifi spec) ==
+   wifi 'Scherpenkampweg49' is in range ✓ (internet via it not verified — that needs connecting)
+
+== 1. the installer image, from the public repo, with what this install needs ==
+   building/fetching the installer image from github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default (nix build) ...
+   1 parts to fetch and build
+   … 0% (0 of 1) building nixos-minimal-26.05.20261202.02c2b5b-x86_64-linux.iso
+   … 100% (1 of 1) building nixos-minimal-26.05.20261202.02c2b5b-x86_64-linux.iso
+   1 parts fetched and built in 1m57s
+   (the image's whole build log: /home/a/.cache/selfprivacy-usb/image-logs/20261211-014745.log)
+   image: /home/a/.cache/selfprivacy-usb/iso/iso/nixos-minimal-26.05.20261202.02c2b5b-x86_64-linux.iso
+   installer image with this install's key and domain, disk, tor, never-erase, secrets: /home/a/.cache/selfprivacy-usb/installer-with-key.iso
+   the stick will install SelfPrivacy for your-domain.example by itself; the disk it erases: the server's ONE internal disk, without a question (with several it asks)
+   never erased by this stick: the 3 serial number(s) of this computer's own disks
+   credentials it carries: CF_TUNNEL_TOKEN WIFI_SSID WIFI_PSK
+   Tor: on — the server is also an onion service, the second way in (switched off with --no-tor, or later in the app)
+
+== 2. write the stick (ERASED): /dev/sda ==
+   (confirmed by name on the command line: dash showed this drive with the other removable drives)
+   unmounted /dev/sda1
+   wiped what an earlier image on this stick may have left after it (MiB 1537 on)
+   … 46% (754974720 of 1611857920) writing the stick
+   … 100% (1611857920 of 1611857920) writing the stick
+   1537 MiB written in 6s
+   verified: /dev/sda holds the image byte for byte (1611857920 bytes)
+   the stick's block is written after the image (MiB 1538): the installer overwrites it once the install is done —
+   a used stick holds no credential and never installs again
+
+==    done — you may REMOVE the USB from this device. ==
+
+== 3. start the SERVER from the stick — it installs by itself ==
+>>> Put the stick into the SERVER, the server's network cable into your router, and switch it on so that it starts from
+    the stick (its boot menu: often F12, F11, F9 or Esc right after switching on).
+    (A computer that refuses to start from the stick: switch "Secure Boot" off in its setup. A start menu that lists the stick
+    twice: take the entry that says UEFI.)
+    Nothing is typed on the server: the stick carries your domain and the credentials and installs by itself.
+    It ERASES the server's one internal disk — it shows that disk for 30 seconds first (switching the server off stops it).
+    This computer watches when it is on the same network (the server is the one host that accepts this install's key).
+   looking for the server started from the stick (up to 20 min) ...
+   found: the installer runs on the server at root@192.168.49.160 (MAC ec:5c:68:68:51:77)
+
+== 4. the server's disk (ERASED) ==
+   Disks in this computer — the one you choose is ERASED, all of it:
+     > nvme0n1    WDC PC SN730 SDBQNTY-1T00-1001   953.9 GB   serial number 21023T800722   holds now: vfat "SPBOOT", ext4 "selfprivacy"
+     - sda        Kingston DataTraveler Max        953.9 GB   the stick this installer started from: never erased
+
+== 5. the stick installs SelfPrivacy for your-domain.example (10 to 40 minutes; what it prints follows) ==
+   (every line the stick prints: /home/a/.cache/selfprivacy-usb/install-logs/20261211-015156.log)
+   == starting: reading what the stick was given
+   SelfPrivacy installer — for your-domain.example, on a uefi computer
+   the stick carries: CF_TUNNEL_TOKEN WIFI_SSID WIFI_PSK (kept in memory; written to the server's disk at the end, then wiped off the stick)
+   Disks in this computer — the one you choose is ERASED, all of it:
+     > nvme0n1    WDC PC SN730 SDBQNTY-1T00-1001   953.9 GB   serial number 21023T800722   holds now: vfat "SPBOOT", ext4 "selfprivacy"
+     - sda        Kingston DataTraveler Max        953.9 GB   the stick this installer started from: never erased
+   == countdown: ERASING nvme0n1 (WDC PC SN730 SDBQNTY-1T00-1001, 953.9 GB) — this computer's only internal disk — in 30 seconds, to install SelfPrivacy for your-domain.example. SWITCH THIS COMPUTER OFF NOW to stop.
+      erasing nvme0n1 in 30 s (switch the computer off to stop)
+      erasing nvme0n1 in 20 s (switch the computer off to stop)
+      erasing nvme0n1 in 10 s (switch the computer off to stop)
+   == installing: erasing /dev/nvme0n1 and installing SelfPrivacy for your-domain.example on it
+   waiting for the internet — through this computer's network cable into your router, or the stick's wifi
+   no internet over a cable — joining the wifi 'Scherpenkampweg49' with the stick's password
+      joined 'Scherpenkampweg49'
+   -- 1/6  erasing /dev/nvme0n1 (953.9 GB) — uefi layout
+   -- 2/6  file systems
+   -- 3/6  the configuration from the stick, for your-domain.example, with this install's key and this computer's hardware
+      userdata.json: your-domain.example, { type: systemd-boot-efi }, Nextcloud on (its data on nvme0n1p2), Tor on
+      / is the file system 15b6a538-c01d-4272-aa9b-023d49e68a75 on /dev/nvme0n1p2, /boot is 920D-9B9F on /dev/nvme0n1p1 (IDs read on the partitions)
+   -- 4/6  nixos-install: downloads and builds the system (10 to 40 minutes)
+   reading the configuration and working out what this server needs (minutes without news are normal) ...
+   evaluation warning: kanidm 1.11 is deprecated and will reach end-of-life on 2026-12-01
+   
+                       Please upgrade by verifying `kanidmd domain upgrade-check` and choosing the
+                       next version with `services.kanidm.package = pkgs.kanidm_1_x;`
+   
+                       See upgrade guide at https://kanidm.github.io/kanidm/master/server_updates.html
+   481 parts to build, 747 to fetch (1.3 GiB download, 6.6 GiB unpacked)
+   … 0% (1 of 1228) copying linux-6.18.66
+   … 10% (123 of 1228) copying c-ares-1.34.9
+   … 20% (246 of 1228) copying make-initrd-ng-0.1.0
+   … 30% (369 of 1228) copying aws-c-mqtt-1.0.0
+   … 40% (492 of 1228) building abstractions-audio
+   … 50% (614 of 1228) building etc-sp-modules-monitoring
+   … 60% (737 of 1228) downloading python3.13-setuptools-80.10.1
+   … 70% (860 of 1228) downloading libwebp-1.6.0
+   … 80% (983 of 1228) building etc-ssh-ssh_config
+   … 90% (1106 of 1228) building unit-generate-shutdown-ramfs.service
+   1222 parts fetched and built in 3m43s
+   installing the boot loader...
+   setting up /etc...
+   Not checking switch inhibitors (action = boot)
+   Created directory "/boot/EFI".
+   Created directory "/boot/EFI/systemd".
+   Created directory "/boot/EFI/BOOT".
+   Created directory "/boot/loader".
+   Created directory "/boot/loader/keys".
+   Created directory "/boot/loader".
+   Created directory "/boot/loader/entries".
+   Created directory "/boot/EFI".
+   Created directory "/boot/EFI/Linux".
+   Copied "/nix/store/c07lnqjmlanqigp5g007i561n0gmb95l-systemd-260.5/lib/systemd/boot/efi/systemd-bootx64.efi" to "/boot/EFI/systemd/systemd-bootx64.efi".
+   Copied "/nix/store/c07lnqjmlanqigp5g007i561n0gmb95l-systemd-260.5/lib/systemd/boot/efi/systemd-bootx64.efi" to "/boot/EFI/BOOT/BOOTX64.EFI".
+   Random seed file /boot/loader/random-seed successfully written (32 bytes).
+   Created EFI boot entry "Linux Boot Manager".
+   installation finished!
+   -- 5/6  finishing
+      checked: what the installed system waits for at its start (/ and /boot) is on this disk, under those IDs
+      the Cloudflare tunnel's token is on the server's disk (only root reads it): the tunnel starts with the server
+      the wifi 'Scherpenkampweg49' is on the server's disk (only root reads its password): the server joins it when it starts
+      the stick is marked as used: it holds no credential any more and never erases a disk again (to install again, write it again)
+   == installed: SelfPrivacy for your-domain.example is on /dev/nvme0n1 — restarting from it (the stick can come out)
+   -- 6/6  restarting
+   installed; the server restarts from its own disk.
+
+== 6. the installed server, on your network ==
+   your server is up at root@192.168.49.160 (MAC ec:5c:68:68:51:77)
+   (the stick can come out of the server: it holds no credential any more and never installs again)
+
+== 6b. the server's wifi 'Scherpenkampweg49' ==
+   the server joined 'Scherpenkampweg49' (its wifi address: 192.168.49.160)
+[dash-found] IP=192.168.49.160 MAC=ec:5c:68:68:51:77 DISK=nvme0n1 BOOT=uefi
+
+== 7. stamp the box with its build identity ==
+   stamped.
+
+== 8. VERIFY over transport=https — on your home network: the server answers for your-domain.example ==
+# transport = https-lan
+
+=== 1. required data present ===
+PASS domain=your-domain.example lan-ip=192.168.49.160 token=<64 chars>
+
+=== 2. the server's certificate is for your-domain.example (the domain went into the install) ===
+PASS certificate names *.your-domain.example cover api.your-domain.example
+
+=== 3. the API answers for api.your-domain.example at 192.168.49.160 (on your home network) ===
+PASS https://api.your-domain.example/api/version at 192.168.49.160 -> {"version":"3.9.2"}
+
+=== 4. API token accepted ===
+PASS unauthenticated request rejected
+PASS token accepted by the server
+
+=== summary ===
+install.native-ethernet [https-lan]: VERIFIED (0 warning(s))
+
+== 9. the Cloudflare tunnel started with the server ==
+   the tunnel runs and Cloudflare registered its connection ✓ (its public names are set in Cloudflare's dashboard)
+
+== 10. the second way in: Tor — the server's onion address ==
+   the server's onion address: ny6tq6rg…dak7id.onion (made on the server: the same after every restart; a new install makes a new one)
+   on the server: Tor runs, and the onion's web server answers for that address
+   started Tor on this computer for you (as you, no sudo; its files in ~/.cache/dash-tor) — it keeps running for the app
+   NOT checked from this computer: its Tor does not get into the Tor network (does this network keep Tor out?)
+   (the server's side of it is right; the address is in the app's commands at the end of the run — try it where Tor works)

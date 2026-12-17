@@ -1,0 +1,607 @@
+# L2.backend  net=tor on=test-vm
+# nix build .#checks.x86_64-linux.tor-integration --no-link -L
+# ran as: ./dash run L2.backend --net tor
+# cwd /home/a/git/personal/selfprivacy/selfprivacy-tor-tests
+# started 2026-12-16T12:07:02Z
+
+... [3089 lines trimmed] ...
+vm-test-run-tor-integration> das # [   15.533289] tor-relay-0-start[934]: Dec 16 12:07:28.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'relay0 fdLl/+yheQhktAHns1msYcOa2u04q1bwB8Sc/T8Bx60'
+vm-test-run-tor-integration> das # [   15.533892] tor-relay-0-start[934]: Dec 16 12:07:28.000 [notice] Bootstrapped 0% (starting): Starting
+vm-test-run-tor-integration> das # [   15.534782] tor-relay-0-start[934]: Dec 16 12:07:28.000 [notice] Starting with guard context "default"
+vm-test-run-tor-integration> das # [   15.544301] tor-relay-0-start[934]: Dec 16 12:07:28.000 [warn] Unable to parse '/etc/resolv.conf', or no nameservers in '/etc/resolv.conf' (6)
+vm-test-run-tor-integration> das: (finished: waiting for unit tor-relay-1, in 0.13 seconds)
+vm-test-run-tor-integration> das: must succeed: systemctl restart tor-relay-2
+vm-test-run-tor-integration> das # [   15.589568] systemd[1]: Starting Tor relay 2...
+vm-test-run-tor-integration> das # [   15.655787] tor-relay-1-start[957]: Dec 16 12:07:28.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:P-224
+vm-test-run-tor-integration> das # [   15.656824] tor-relay-1-start[957]: Dec 16 12:07:28.000 [notice] Your Tor server's identity key fingerprint is 'relay1 5F125BDFC2CBFD75AA9818D2213270E1F392158A'
+vm-test-run-tor-integration> das # [   15.657917] tor-relay-1-start[957]: Dec 16 12:07:28.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'relay1 mZI1J2S4Mxukt603UZITY8rY9Ili08egYyJssBgSLik'
+vm-test-run-tor-integration> das # [   15.659154] tor-relay-1-start[957]: Dec 16 12:07:28.000 [notice] Bootstrapped 0% (starting): Starting
+vm-test-run-tor-integration> das # [   15.660236] tor-relay-1-start[957]: Dec 16 12:07:28.000 [notice] Starting with guard context "default"
+vm-test-run-tor-integration> das # [   15.661250] tor-relay-1-start[957]: Dec 16 12:07:28.000 [warn] Unable to parse '/etc/resolv.conf', or no nameservers in '/etc/resolv.conf' (6)
+vm-test-run-tor-integration> das # [   15.686490] systemd[1]: Started Tor relay 2.
+vm-test-run-tor-integration> das: (finished: must succeed: systemctl restart tor-relay-2, in 0.13 seconds)
+vm-test-run-tor-integration> das: waiting for unit tor-relay-2
+vm-test-run-tor-integration> das # [   15.759968] tor-relay-2-start[989]: Dec 16 12:07:29.040 [notice] Tor 0.4.9.17 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.6.5, Zlib 1.3.2, Liblzma 5.8.4, Libzstd 1.5.7 and Glibc 2.42 as libc.
+vm-test-run-tor-integration> das # [   15.761133] tor-relay-2-start[989]: Dec 16 12:07:29.040 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+vm-test-run-tor-integration> das # [   15.763092] tor-relay-2-start[989]: Dec 16 12:07:29.040 [notice] Read configuration file "/var/lib/tor-da/relay2/torrc".
+vm-test-run-tor-integration> das: (finished: waiting for unit tor-relay-2, in 0.08 seconds)
+vm-test-run-tor-integration> backend: must succeed: echo 'RGlyQXV0aG9yaXR5IGRhMCBvcnBvcnQ9NTAwMCBuby12MiB2M2lkZW50PUUyRDE0RjBERDVBRjA1RTEyQTRDNDhBM0JFQ0FGNzE0QTlENTlDMjcgMTkyLjE2OC4xLjM6NzAwMCBEN0U2MTIxOTM3NjFBMzk5NzczOTA2OTE1RkY1MTU1MjM2NUEzOTRFCkRpckF1dGhvcml0eSBkYTEgb3Jwb3J0PTUwMDEgbm8tdjIgdjNpZGVudD1CQzlCRDRBMDgxODYxNkY4MUM5QUUxNTU0NzYwRDc3QTdBMTU0NUYyIDE5Mi4xNjguMS4zOjcwMDEgMUEzNjc3NjQ1NDg5Q0Y5RTg0NUJCMjhERkI3NUUyNjBEM0YwMTBFQwpEaXJBdXRob3JpdHkgZGEyIG9ycG9ydD01MDAyIG5vLXYyIHYzaWRlbnQ9RjExQ0QwQUM3NDJENDkyNjRGN0FCQkE4MDk1RDg0NDUyMUI5RTE4MiAxOTIuMTY4LjEuMzo3MDAyIEIzODhBM0I3OTk4QzVBNTYwRjQ1QjIwQ0NFNzk5MTNCOUQxMENCMTI=' | base64 --decode > /var/lib/tor/dirservers.conf
+vm-test-run-tor-integration> das # [   15.771512] tor-relay-2-start[989]: Dec 16 12:07:29.051 [warn] Your ContactInfo config option is not set. Please strongly consider setting it, so we can contact you if your relay is misconfigured, end-of-life, or something else goes wrong. It is also possible that your relay might get rejected from the network due to a missing valid contact address.
+vm-test-run-tor-integration> das # [   15.772633] tor-relay-2-start[989]: Dec 16 12:07:29.052 [notice] Based on detected system memory, MaxMemInQueues is set to 1477 MB. You can override this by setting MaxMemInQueues by hand.
+vm-test-run-tor-integration> das # [   15.773400] tor-relay-2-start[989]: Dec 16 12:07:29.052 [notice] By default, Tor does not run as an exit relay. If you want to be an exit relay, set ExitRelay to 1. To suppress this message in the future, set ExitRelay to 0.
+vm-test-run-tor-integration> das # [   15.774192] tor-relay-2-start[989]: Dec 16 12:07:29.052 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+vm-test-run-tor-integration> das # [   15.775165] tor-relay-2-start[989]: Dec 16 12:07:29.052 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+vm-test-run-tor-integration> das # [   15.792702] tor-relay-2-start[989]: Dec 16 12:07:29.073 [notice] Opening OR listener on 0.0.0.0:5012
+vm-test-run-tor-integration> das # [   15.793699] tor-relay-2-start[989]: Dec 16 12:07:29.073 [notice] Opened OR listener connection (ready) on 0.0.0.0:5012
+vm-test-run-tor-integration> das # [   15.794755] tor-relay-2-start[989]: Dec 16 12:07:29.073 [warn] Fixing permissions on directory /var/lib/tor-da/relay2
+vm-test-run-tor-integration> backend: (finished: must succeed: echo 'RGlyQXV0aG9yaXR5IGRhMCBvcnBvcnQ9NTAwMCBuby12MiB2M2lkZW50PUUyRDE0RjBERDVBRjA1RTEyQTRDNDhBM0JFQ0FGNzE0QTlENTlDMjcgMTkyLjE2OC4xLjM6NzAwMCBEN0U2MTIxOTM3NjFBMzk5NzczOTA2OTE1RkY1MTU1MjM2NUEzOTRFCkRpckF1dGhvcml0eSBkYTEgb3Jwb3J0PTUwMDEgbm8tdjIgdjNpZGVudD1CQzlCRDRBMDgxODYxNkY4MUM5QUUxNTU0NzYwRDc3QTdBMTU0NUYyIDE5Mi4xNjguMS4zOjcwMDEgMUEzNjc3NjQ1NDg5Q0Y5RTg0NUJCMjhERkI3NUUyNjBEM0YwMTBFQwpEaXJBdXRob3JpdHkgZGEyIG9ycG9ydD01MDAyIG5vLXYyIHYzaWRlbnQ9RjExQ0QwQUM3NDJENDkyNjRGN0FCQkE4MDk1RDg0NDUyMUI5RTE4MiAxOTIuMTY4LjEuMzo3MDAyIEIzODhBM0I3OTk4QzVBNTYwRjQ1QjIwQ0NFNzk5MTNCOUQxMENCMTI=' | base64 --decode > /var/lib/tor/dirservers.conf, in 0.03 seconds)
+vm-test-run-tor-integration> backend: must succeed: systemctl restart selfprivacy-tor
+vm-test-run-tor-integration> das # [   15.798711] tor-relay-2-start[989]: Dec 16 12:07:29.000 [notice] Configured to measure directory request statistics, but no GeoIP database found. Please specify a GeoIP database using the GeoIPFile option.
+vm-test-run-tor-integration> das # [   15.799749] tor-relay-2-start[989]: Dec 16 12:07:29.000 [warn] You are running Tor as root. You don't need to, and you probably shouldn't.
+vm-test-run-tor-integration> backend # [   15.968150] selfprivacy-tor-start[770]: Dec 16 12:07:29.000 [notice] Catching signal TERM, exiting cleanly.
+vm-test-run-tor-integration> backend # [   15.969969] systemd[1]: Stopping Tor hidden service for SelfPrivacy...
+vm-test-run-tor-integration> das # [   15.840880] tor-relay-2-start[989]: Dec 16 12:07:29.000 [notice] You are running a new relay. Thanks for helping the Tor network! If you wish to know what will happen in the upcoming weeks regarding its usage, have a look at https://blog.torproject.org/lifecycle-of-a-new-relay
+vm-test-run-tor-integration> backend # [   15.985825] systemd[1]: selfprivacy-tor.service: Deactivated successfully.
+vm-test-run-tor-integration> backend # [   15.988075] systemd[1]: Stopped Tor hidden service for SelfPrivacy.
+vm-test-run-tor-integration> das # [   15.842373] tor-relay-2-start[989]: Dec 16 12:07:29.000 [notice] It looks like I need to generate and sign a new medium-term signing key, because I don't have one. To do that, I need to load (or create) the permanent master identity key. If the master identity key was not moved or encrypted with a passphrase, this will be done automatically and no further action is required. Otherwise, provide the necessary data using 'tor --keygen' to do it manually.
+vm-test-run-tor-integration> backend # [   15.993812] systemd[1]: Starting Tor hidden service for SelfPrivacy...
+vm-test-run-tor-integration> backend # [   16.071159] systemd[1]: Started Tor hidden service for SelfPrivacy.
+vm-test-run-tor-integration> backend: (finished: must succeed: systemctl restart selfprivacy-tor, in 0.14 seconds)
+vm-test-run-tor-integration> client: must succeed: echo 'RGlyQXV0aG9yaXR5IGRhMCBvcnBvcnQ9NTAwMCBuby12MiB2M2lkZW50PUUyRDE0RjBERDVBRjA1RTEyQTRDNDhBM0JFQ0FGNzE0QTlENTlDMjcgMTkyLjE2OC4xLjM6NzAwMCBEN0U2MTIxOTM3NjFBMzk5NzczOTA2OTE1RkY1MTU1MjM2NUEzOTRFCkRpckF1dGhvcml0eSBkYTEgb3Jwb3J0PTUwMDEgbm8tdjIgdjNpZGVudD1CQzlCRDRBMDgxODYxNkY4MUM5QUUxNTU0NzYwRDc3QTdBMTU0NUYyIDE5Mi4xNjguMS4zOjcwMDEgMUEzNjc3NjQ1NDg5Q0Y5RTg0NUJCMjhERkI3NUUyNjBEM0YwMTBFQwpEaXJBdXRob3JpdHkgZGEyIG9ycG9ydD01MDAyIG5vLXYyIHYzaWRlbnQ9RjExQ0QwQUM3NDJENDkyNjRGN0FCQkE4MDk1RDg0NDUyMUI5RTE4MiAxOTIuMTY4LjEuMzo3MDAyIEIzODhBM0I3OTk4QzVBNTYwRjQ1QjIwQ0NFNzk5MTNCOUQxMENCMTI=' | base64 --decode > /var/lib/tor-client/dirservers.conf
+vm-test-run-tor-integration> client: waiting for the VM to finish booting
+vm-test-run-tor-integration> client: Guest shell says: b'Spawning backdoor root shell...\n'
+vm-test-run-tor-integration> client: connected to guest root shell
+vm-test-run-tor-integration> client: (connecting took 0.00 seconds)
+vm-test-run-tor-integration> client: (finished: waiting for the VM to finish booting, in 0.00 seconds)
+vm-test-run-tor-integration> client: (finished: must succeed: echo 'RGlyQXV0aG9yaXR5IGRhMCBvcnBvcnQ9NTAwMCBuby12MiB2M2lkZW50PUUyRDE0RjBERDVBRjA1RTEyQTRDNDhBM0JFQ0FGNzE0QTlENTlDMjcgMTkyLjE2OC4xLjM6NzAwMCBEN0U2MTIxOTM3NjFBMzk5NzczOTA2OTE1RkY1MTU1MjM2NUEzOTRFCkRpckF1dGhvcml0eSBkYTEgb3Jwb3J0PTUwMDEgbm8tdjIgdjNpZGVudD1CQzlCRDRBMDgxODYxNkY4MUM5QUUxNTU0NzYwRDc3QTdBMTU0NUYyIDE5Mi4xNjguMS4zOjcwMDEgMUEzNjc3NjQ1NDg5Q0Y5RTg0NUJCMjhERkI3NUUyNjBEM0YwMTBFQwpEaXJBdXRob3JpdHkgZGEyIG9ycG9ydD01MDAyIG5vLXYyIHYzaWRlbnQ9RjExQ0QwQUM3NDJENDkyNjRGN0FCQkE4MDk1RDg0NDUyMUI5RTE4MiAxOTIuMTY4LjEuMzo3MDAyIEIzODhBM0I3OTk4QzVBNTYwRjQ1QjIwQ0NFNzk5MTNCOUQxMENCMTI=' | base64 --decode > /var/lib/tor-client/dirservers.conf, in 0.03 seconds)
+vm-test-run-tor-integration> client: must succeed: systemctl restart selfprivacy-tor-client
+vm-test-run-tor-integration> backend # [   16.144268] selfprivacy-tor-start[844]: Dec 16 12:07:29.435 [notice] Tor 0.4.9.17 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.6.5, Zlib 1.3.2, Liblzma 5.8.4, Libzstd 1.5.7 and Glibc 2.42 as libc.
+vm-test-run-tor-integration> backend # [   16.145083] selfprivacy-tor-start[844]: Dec 16 12:07:29.435 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+vm-test-run-tor-integration> client # [   15.985696] selfprivacy-tor-client-start[770]: Dec 16 12:07:29.000 [notice] Catching signal TERM, exiting cleanly.
+vm-test-run-tor-integration> backend # [   16.146415] selfprivacy-tor-start[844]: Dec 16 12:07:29.435 [notice] Read configuration file "/var/lib/tor/torrc".
+vm-test-run-tor-integration> client # [   15.987687] systemd[1]: Stopping Tor client for SelfPrivacy tests...
+vm-test-run-tor-integration> backend # [   16.148298] selfprivacy-tor-start[844]: Dec 16 12:07:29.440 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+vm-test-run-tor-integration> backend # [   16.149377] selfprivacy-tor-start[844]: Dec 16 12:07:29.440 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+vm-test-run-tor-integration> backend # [   16.150211] selfprivacy-tor-start[844]: Dec 16 12:07:29.000 [warn] You are running Tor as root. You don't need to, and you probably shouldn't.
+vm-test-run-tor-integration> das # [   16.022819] tor-relay-2-start[989]: Dec 16 12:07:29.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:P-224
+vm-test-run-tor-integration> das # [   16.024248] tor-relay-2-start[989]: Dec 16 12:07:29.000 [notice] Your Tor server's identity key fingerprint is 'relay2 685BFAE26E2CF24257B7D2E19998E1427AEE3D5E'
+vm-test-run-tor-integration> das # [   16.025321] tor-relay-2-start[989]: Dec 16 12:07:29.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'relay2 R/ydx7PAw64vIKocfMACTFMVIjto/zn19J4gTuUpsks'
+vm-test-run-tor-integration> das # [   16.025993] tor-relay-2-start[989]: Dec 16 12:07:29.000 [notice] Bootstrapped 0% (starting): Starting
+vm-test-run-tor-integration> das # [   16.026883] tor-relay-2-start[989]: Dec 16 12:07:29.000 [notice] Starting with guard context "default"
+vm-test-run-tor-integration> client # [   16.009169] systemd[1]: selfprivacy-tor-client.service: Deactivated successfully.
+vm-test-run-tor-integration> das # [   16.028197] tor-relay-2-start[989]: Dec 16 12:07:29.000 [warn] Unable to parse '/etc/resolv.conf', or no nameservers in '/etc/resolv.conf' (6)
+vm-test-run-tor-integration> client # [   16.011434] systemd[1]: Stopped Tor client for SelfPrivacy tests.
+vm-test-run-tor-integration> backend # [   16.178965] selfprivacy-tor-start[844]: Dec 16 12:07:29.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:P-224
+vm-test-run-tor-integration> client # [   16.017455] systemd[1]: Starting Tor client for SelfPrivacy tests...
+vm-test-run-tor-integration> backend # [   16.180100] selfprivacy-tor-start[844]: Dec 16 12:07:29.000 [notice] Bootstrapped 0% (starting): Starting
+vm-test-run-tor-integration> backend # [   16.181401] selfprivacy-tor-start[844]: Dec 16 12:07:29.000 [notice] Starting with guard context "default"
+vm-test-run-tor-integration> client # [   16.061785] systemd[1]: Started Tor client for SelfPrivacy tests.
+vm-test-run-tor-integration> client: (finished: must succeed: systemctl restart selfprivacy-tor-client, in 0.12 seconds)
+vm-test-run-tor-integration> das: waiting for success: test "$(grep -E '^s .*Running' /var/lib/tor-da/0/cached-consensus 2>/dev/null | wc -l)" -ge 6
+vm-test-run-tor-integration> das # [   16.136450] tor-da-1-start[889]: Dec 16 12:07:29.000 [notice] Scheduling voting.  Known authority IDs are E2D14F0DD5AF05E12A4C48A3BECAF714A9D59C27, BC9BD4A0818616F81C9AE1554760D77A7A1545F2, F11CD0AC742D49264F7ABBA8095D844521B9E182. Mine is BC9BD4A0818616F81C9AE1554760D77A7A1545F2.
+vm-test-run-tor-integration> das # [   16.145752] tor-da-0-start[871]: Dec 16 12:07:29.000 [notice] Scheduling voting.  Known authority IDs are E2D14F0DD5AF05E12A4C48A3BECAF714A9D59C27, BC9BD4A0818616F81C9AE1554760D77A7A1545F2, F11CD0AC742D49264F7ABBA8095D844521B9E182. Mine is E2D14F0DD5AF05E12A4C48A3BECAF714A9D59C27.
+vm-test-run-tor-integration> das # [   16.157560] tor-da-1-start[889]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   16.161166] tor-da-1-start[889]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> client # [   16.142559] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.183 [notice] Tor 0.4.9.17 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.6.5, Zlib 1.3.2, Liblzma 5.8.4, Libzstd 1.5.7 and Glibc 2.42 as libc.
+vm-test-run-tor-integration> client # [   16.147756] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.183 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+vm-test-run-tor-integration> das # [   16.174960] tor-da-0-start[871]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> client # [   16.152562] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.183 [notice] Read configuration file "/var/lib/tor-client/torrc".
+vm-test-run-tor-integration> das # [   16.179773] tor-da-0-start[871]: Dec 16 12:07:29.000 [warn] We just marked ourself as down. Are your external addresses reachable?
+vm-test-run-tor-integration> client # [   16.155791] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.187 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+vm-test-run-tor-integration> client # [   16.165264] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.187 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+vm-test-run-tor-integration> das # [   16.192364] tor-da-0-start[871]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> client # [   16.171107] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.187 [notice] Opening Socks listener on 127.0.0.1:9050
+vm-test-run-tor-integration> client # [   16.174208] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.187 [notice] Opened Socks listener connection (ready) on 127.0.0.1:9050
+vm-test-run-tor-integration> client # [   16.177739] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.000 [warn] You are running Tor as root. You don't need to, and you probably shouldn't.
+vm-test-run-tor-integration> client # [   16.180382] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:P-224
+vm-test-run-tor-integration> client # [   16.183346] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.000 [notice] Bootstrapped 0% (starting): Starting
+vm-test-run-tor-integration> client # [   16.185289] selfprivacy-tor-client-start[800]: Dec 16 12:07:29.000 [notice] Starting with guard context "default"
+vm-test-run-tor-integration> das # [   16.295096] tor-da-2-start[907]: Dec 16 12:07:29.000 [notice] Scheduling voting.  Known authority IDs are E2D14F0DD5AF05E12A4C48A3BECAF714A9D59C27, BC9BD4A0818616F81C9AE1554760D77A7A1545F2, F11CD0AC742D49264F7ABBA8095D844521B9E182. Mine is F11CD0AC742D49264F7ABBA8095D844521B9E182.
+vm-test-run-tor-integration> das # [   16.301377] tor-da-2-start[907]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   16.311631] tor-da-2-start[907]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   16.553360] tor-relay-0-start[934]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   16.559256] tor-relay-0-start[934]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   16.585754] dhcpcd[749]: eth0: leased 10.0.2.15 for 86400 seconds
+vm-test-run-tor-integration> das # [   16.587223] dhcpcd[749]: eth0: adding route to 10.0.2.0/24
+vm-test-run-tor-integration> das # [   16.588602] dhcpcd[749]: eth0: adding default route via 10.0.2.2
+vm-test-run-tor-integration> das # [   16.663112] tor-relay-1-start[957]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   16.665444] tor-relay-1-start[957]: Dec 16 12:07:29.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   16.762540] systemd[1]: Started DHCP Client.
+vm-test-run-tor-integration> das # [   16.765287] systemd[1]: Reached target Multi-User System.
+vm-test-run-tor-integration> das # [   16.766833] systemd[1]: Startup finished in 1.277s (kernel) + 4.527s (initrd) + 10.961s (userspace) = 16.766s.
+vm-test-run-tor-integration> das # [   17.032584] tor-relay-2-start[989]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   17.034156] tor-relay-2-start[989]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> backend # [   17.189778] selfprivacy-tor-start[844]: Dec 16 12:07:30.000 [notice] Bootstrapped 5% (conn): Connecting to a relay
+vm-test-run-tor-integration> backend # [   17.192108] selfprivacy-tor-start[844]: Dec 16 12:07:30.000 [notice] Bootstrapped 10% (conn_done): Connected to a relay
+vm-test-run-tor-integration> backend # [   17.213884] selfprivacy-tor-start[844]: Dec 16 12:07:30.000 [notice] Bootstrapped 14% (handshake): Handshaking with a relay
+vm-test-run-tor-integration> backend # [   17.218419] selfprivacy-tor-start[844]: Dec 16 12:07:30.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+vm-test-run-tor-integration> backend # [   17.218966] selfprivacy-tor-start[844]: Dec 16 12:07:30.000 [notice] Bootstrapped 20% (onehop_create): Establishing an encrypted directory connection
+vm-test-run-tor-integration> backend # [   17.223323] selfprivacy-tor-start[844]: Dec 16 12:07:30.000 [notice] Bootstrapped 25% (requesting_status): Asking for networkstatus consensus
+vm-test-run-tor-integration> das # [   17.083423] tor-da-1-start[889]: Dec 16 12:07:30.000 [notice] Self-testing indicates your ORPort 192.168.1.3:5001 is reachable from the outside. Excellent. Publishing server descriptor.
+vm-test-run-tor-integration> backend # [   17.227906] selfprivacy-tor-start[844]: Dec 16 12:07:30.000 [notice] Bootstrapped 30% (loading_status): Loading networkstatus consensus
+vm-test-run-tor-integration> das # [   17.127211] tor-da-0-start[871]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   17.131082] tor-da-0-start[871]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> backend # [   17.270345] selfprivacy-tor-start[844]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5001 while fetching consensus directory.
+vm-test-run-tor-integration> client # [   17.178109] selfprivacy-tor-client-start[800]: Dec 16 12:07:30.000 [notice] Bootstrapped 5% (conn): Connecting to a relay
+vm-test-run-tor-integration> client # [   17.181587] selfprivacy-tor-client-start[800]: Dec 16 12:07:30.000 [notice] Bootstrapped 10% (conn_done): Connected to a relay
+vm-test-run-tor-integration> client # [   17.224613] selfprivacy-tor-client-start[800]: Dec 16 12:07:30.000 [notice] Bootstrapped 14% (handshake): Handshaking with a relay
+vm-test-run-tor-integration> client # [   17.232888] selfprivacy-tor-client-start[800]: Dec 16 12:07:30.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+vm-test-run-tor-integration> client # [   17.233301] selfprivacy-tor-client-start[800]: Dec 16 12:07:30.000 [notice] Bootstrapped 20% (onehop_create): Establishing an encrypted directory connection
+vm-test-run-tor-integration> das # [   17.264762] tor-da-2-start[907]: Dec 16 12:07:30.000 [notice] Self-testing indicates your ORPort 192.168.1.3:5002 is reachable from the outside. Excellent. Publishing server descriptor.
+vm-test-run-tor-integration> client # [   17.241289] selfprivacy-tor-client-start[800]: Dec 16 12:07:30.000 [notice] Bootstrapped 25% (requesting_status): Asking for networkstatus consensus
+vm-test-run-tor-integration> client # [   17.245919] selfprivacy-tor-client-start[800]: Dec 16 12:07:30.000 [notice] Bootstrapped 30% (loading_status): Loading networkstatus consensus
+vm-test-run-tor-integration> das # [   17.295231] tor-da-2-start[907]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   17.300096] tor-da-2-start[907]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> client # [   17.287795] selfprivacy-tor-client-start[800]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   17.551446] tor-relay-0-start[934]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   17.661931] tor-relay-1-start[957]: Dec 16 12:07:30.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   18.030265] tor-relay-2-start[989]: Dec 16 12:07:31.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> backend # [   18.241767] selfprivacy-tor-start[844]: Dec 16 12:07:31.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5002 while fetching consensus directory.
+vm-test-run-tor-integration> backend # [   18.242358] dhcpcd[747]: eth0: leased 10.0.2.15 for 86400 seconds
+vm-test-run-tor-integration> backend # [   18.242607] dhcpcd[747]: eth0: adding route to 10.0.2.0/24
+vm-test-run-tor-integration> backend # [   18.245265] dhcpcd[747]: eth0: adding default route via 10.0.2.2
+vm-test-run-tor-integration> das # [   18.127917] tor-da-1-start[889]: Dec 16 12:07:31.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   18.129321] tor-da-0-start[871]: Dec 16 12:07:31.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   18.130331] tor-da-1-start[889]: Dec 16 12:07:31.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> client # [   18.230865] selfprivacy-tor-client-start[800]: Dec 16 12:07:31.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5001 while fetching consensus directory.
+vm-test-run-tor-integration> backend # [   18.397565] systemd[1]: Started DHCP Client.
+vm-test-run-tor-integration> backend # [   18.400795] systemd[1]: Reached target Network is Online.
+vm-test-run-tor-integration> backend # [   18.406952] systemd[1]: Started SelfPrivacy API Task Worker.
+vm-test-run-tor-integration> backend # [   18.413137] systemd[1]: Started SelfPrivacy GraphQL API.
+vm-test-run-tor-integration> backend # [   18.414625] systemd[1]: Reached target Multi-User System.
+vm-test-run-tor-integration> backend # [   18.416948] systemd[1]: Startup finished in 1.487s (kernel) + 4.545s (initrd) + 12.383s (userspace) = 18.415s.
+vm-test-run-tor-integration> das # [   18.553488] tor-relay-0-start[934]: Dec 16 12:07:31.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   18.555197] tor-relay-0-start[934]: Dec 16 12:07:31.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   18.664413] tor-relay-1-start[957]: Dec 16 12:07:31.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   19.032272] tor-relay-2-start[989]: Dec 16 12:07:32.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   19.033552] tor-relay-2-start[989]: Dec 16 12:07:32.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   19.125901] tor-da-0-start[871]: Dec 16 12:07:32.000 [notice] Time to vote.
+vm-test-run-tor-integration> das # [   19.127968] tor-da-1-start[889]: Dec 16 12:07:32.000 [notice] Time to vote.
+vm-test-run-tor-integration> das # [   19.129281] tor-da-1-start[889]: Dec 16 12:07:32.000 [notice] Choosing valid-after time in vote as 2026-12-16 12:07:40: consensus_set=0, last_interval=20
+vm-test-run-tor-integration> das # [   19.134447] tor-da-0-start[871]: Dec 16 12:07:32.000 [notice] Choosing valid-after time in vote as 2026-12-16 12:07:40: consensus_set=0, last_interval=20
+vm-test-run-tor-integration> das # [   19.136097] tor-da-1-start[889]: Dec 16 12:07:32.000 [notice] Retrieved da1's vote from self.
+vm-test-run-tor-integration> das # [   19.137469] tor-da-1-start[889]: Dec 16 12:07:32.000 [notice] Vote posted.
+vm-test-run-tor-integration> das # [   19.139459] tor-da-2-start[907]: Dec 16 12:07:32.000 [notice] da1 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   19.142753] tor-da-1-start[889]: Dec 16 12:07:32.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7002
+vm-test-run-tor-integration> das # [   19.143830] tor-da-1-start[889]: Dec 16 12:07:32.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   19.149934] tor-da-0-start[871]: Dec 16 12:07:32.000 [notice] Retrieved da0's vote from self.
+vm-test-run-tor-integration> das # [   19.152675] tor-da-0-start[871]: Dec 16 12:07:32.000 [notice] Vote posted.
+vm-test-run-tor-integration> das # [   19.155555] tor-da-1-start[889]: Dec 16 12:07:32.000 [notice] da0 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   19.156886] tor-da-2-start[907]: Dec 16 12:07:32.000 [notice] da0 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   19.159655] tor-da-0-start[871]: Dec 16 12:07:32.000 [notice] da1 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   19.162230] tor-da-0-start[871]: Dec 16 12:07:32.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7001
+vm-test-run-tor-integration> das # [   19.163493] tor-da-0-start[871]: Dec 16 12:07:32.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7002
+vm-test-run-tor-integration> das # [   19.164305] tor-da-1-start[889]: Dec 16 12:07:32.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7000
+vm-test-run-tor-integration> das # [   19.168375] tor-da-0-start[871]: Dec 16 12:07:32.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   19.211189] tor-da-0-start[871]: Dec 16 12:07:32.000 [notice] Self-testing indicates your ORPort 192.168.1.3:5000 is reachable from the outside. Excellent. Publishing server descriptor.
+vm-test-run-tor-integration> client # [   19.231138] selfprivacy-tor-client-start[800]: Dec 16 12:07:32.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   19.294598] tor-da-2-start[907]: Dec 16 12:07:32.000 [notice] Time to vote.
+vm-test-run-tor-integration> das # [   19.296569] tor-da-2-start[907]: Dec 16 12:07:32.000 [notice] Choosing valid-after time in vote as 2026-12-16 12:07:40: consensus_set=0, last_interval=20
+vm-test-run-tor-integration> das # [   19.302120] tor-da-2-start[907]: Dec 16 12:07:32.000 [notice] Retrieved da2's vote from self.
+vm-test-run-tor-integration> das # [   19.306884] tor-da-2-start[907]: Dec 16 12:07:32.000 [notice] Vote posted.
+vm-test-run-tor-integration> das # [   19.309814] tor-da-2-start[907]: Dec 16 12:07:32.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7000
+vm-test-run-tor-integration> das # [   19.313075] tor-da-2-start[907]: Dec 16 12:07:32.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   19.318280] tor-da-2-start[907]: Dec 16 12:07:32.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7001
+vm-test-run-tor-integration> das # [   19.321532] tor-da-2-start[907]: Dec 16 12:07:32.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   19.324629] tor-da-1-start[889]: Dec 16 12:07:32.000 [notice] da2 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   19.326570] tor-da-0-start[871]: Dec 16 12:07:32.000 [notice] da2 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   19.665822] tor-relay-1-start[957]: Dec 16 12:07:32.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   19.669065] tor-relay-1-start[957]: Dec 16 12:07:32.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> client # [   19.815255] dhcpcd[751]: eth0: leased 10.0.2.15 for 86400 seconds
+vm-test-run-tor-integration> client # [   19.817629] dhcpcd[751]: eth0: adding route to 10.0.2.0/24
+vm-test-run-tor-integration> client # [   19.819274] dhcpcd[751]: eth0: adding default route via 10.0.2.2
+vm-test-run-tor-integration> client # [   19.992462] systemd[1]: Started DHCP Client.
+vm-test-run-tor-integration> client # [   19.995272] systemd[1]: Reached target Multi-User System.
+vm-test-run-tor-integration> client # [   19.997153] systemd[1]: Startup finished in 1.290s (kernel) + 4.579s (initrd) + 14.126s (userspace) = 19.997s.
+vm-test-run-tor-integration> das # [   20.033693] tor-relay-2-start[989]: Dec 16 12:07:33.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> backend # [   20.242621] selfprivacy-tor-start[844]: Dec 16 12:07:33.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   20.130309] tor-da-1-start[889]: Dec 16 12:07:33.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   20.154473] tor-da-0-start[871]: Dec 16 12:07:33.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   20.556343] tor-relay-0-start[934]: Dec 16 12:07:33.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   21.126628] tor-da-0-start[871]: Dec 16 12:07:34.000 [notice] Time to fetch any votes that we're missing.
+vm-test-run-tor-integration> das # [   21.130418] tor-da-1-start[889]: Dec 16 12:07:34.000 [notice] Time to fetch any votes that we're missing.
+vm-test-run-tor-integration> das # [   21.133867] tor-da-1-start[889]: Dec 16 12:07:34.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> client # [   21.184101] selfprivacy-tor-client-start[800]: Dec 16 12:07:34.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   21.297368] tor-da-2-start[907]: Dec 16 12:07:34.000 [notice] Time to fetch any votes that we're missing.
+vm-test-run-tor-integration> das # [   21.299361] tor-da-2-start[907]: Dec 16 12:07:34.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   22.131437] tor-da-1-start[889]: Dec 16 12:07:35.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   22.155363] tor-da-0-start[871]: Dec 16 12:07:35.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   22.156860] tor-da-0-start[871]: Dec 16 12:07:35.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   22.300119] tor-da-2-start[907]: Dec 16 12:07:35.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   22.301422] tor-da-2-start[907]: Dec 16 12:07:35.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   22.559548] tor-relay-0-start[934]: Dec 16 12:07:35.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   22.560995] tor-relay-0-start[934]: Dec 16 12:07:35.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   22.668682] tor-relay-1-start[957]: Dec 16 12:07:35.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   23.037866] tor-relay-2-start[989]: Dec 16 12:07:36.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> backend # [   23.196908] selfprivacy-tor-start[844]: Dec 16 12:07:36.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   23.128922] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Time to compute a consensus.
+vm-test-run-tor-integration> das # [   23.130571] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Time to compute a consensus.
+vm-test-run-tor-integration> das # [   23.133543] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Computed bandwidth weights for Case 2b1 (Wgg=weight_scale, Wmd=Wgd) with v10: G=1 M=1 E=1 D=8 T=11
+vm-test-run-tor-integration> das # [   23.135263] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Computed bandwidth weights for Case 2b1 (Wgg=weight_scale, Wmd=Wgd) with v10: G=1 M=1 E=1 D=8 T=11
+vm-test-run-tor-integration> das # [   23.136357] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Bandwidth-weight Case 2b (balanced) is verified and valid.
+vm-test-run-tor-integration> das # [   23.137555] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Bandwidth-weight Case 2b (balanced) is verified and valid.
+vm-test-run-tor-integration> das # [   23.138671] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Computed bandwidth weights for Case 2b1 (Wgg=weight_scale, Wmd=Wgd) with v10: G=1 M=1 E=1 D=8 T=11
+vm-test-run-tor-integration> das # [   23.140119] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Bandwidth-weight Case 2b (balanced) is verified and valid.
+vm-test-run-tor-integration> das # [   23.140865] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Consensus computed; uploading signature(s)
+vm-test-run-tor-integration> das # [   23.141953] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Signature(s) posted.
+vm-test-run-tor-integration> das # [   23.143179] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Computed bandwidth weights for Case 2b1 (Wgg=weight_scale, Wmd=Wgd) with v10: G=1 M=1 E=1 D=8 T=11
+vm-test-run-tor-integration> das # [   23.144108] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Bandwidth-weight Case 2b (balanced) is verified and valid.
+vm-test-run-tor-integration> das # [   23.145200] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Consensus computed; uploading signature(s)
+vm-test-run-tor-integration> das # [   23.145873] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Signature(s) posted.
+vm-test-run-tor-integration> das # [   23.146841] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Got a signature from 192.168.1.3. Adding it to the pending consensus.
+vm-test-run-tor-integration> das # [   23.147573] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Added a signature for da1 from 192.168.1.3.
+vm-test-run-tor-integration> das # [   23.148312] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Exported consensus transparency file /var/lib/tor-da/0/consensus-transparency-ns.
+vm-test-run-tor-integration> das # [   23.148953] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Exported consensus transparency file /var/lib/tor-da/0/consensus-transparency-microdesc.
+vm-test-run-tor-integration> das # [   23.149913] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Uploaded signature(s) to dirserver 192.168.1.3:7001
+vm-test-run-tor-integration> das # [   23.150896] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Got a signature from 192.168.1.3. Adding it to the pending consensus.
+vm-test-run-tor-integration> das # [   23.151595] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Added a signature for da0 from 192.168.1.3.
+vm-test-run-tor-integration> das # [   23.152467] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Exported consensus transparency file /var/lib/tor-da/1/consensus-transparency-ns.
+vm-test-run-tor-integration> das # [   23.153435] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Exported consensus transparency file /var/lib/tor-da/1/consensus-transparency-microdesc.
+vm-test-run-tor-integration> das # [   23.154150] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Uploaded signature(s) to dirserver 192.168.1.3:7000
+vm-test-run-tor-integration> das # [   23.155196] tor-da-1-start[889]: Dec 16 12:07:36.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   23.156423] tor-da-0-start[871]: Dec 16 12:07:36.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   23.188437] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Got a signature from 192.168.1.3. Queuing it for the next consensus.
+vm-test-run-tor-integration> das # [   23.191630] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Uploaded signature(s) to dirserver 192.168.1.3:7002
+vm-test-run-tor-integration> das # [   23.193128] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Got a signature from 192.168.1.3. Queuing it for the next consensus.
+vm-test-run-tor-integration> das # [   23.194540] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Uploaded signature(s) to dirserver 192.168.1.3:7002
+vm-test-run-tor-integration> das # [   23.298613] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Time to compute a consensus.
+vm-test-run-tor-integration> das # [   23.300462] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Computed bandwidth weights for Case 2b1 (Wgg=weight_scale, Wmd=Wgd) with v10: G=1 M=1 E=1 D=8 T=11
+vm-test-run-tor-integration> das # [   23.301909] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Bandwidth-weight Case 2b (balanced) is verified and valid.
+vm-test-run-tor-integration> das # [   23.303131] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Computed bandwidth weights for Case 2b1 (Wgg=weight_scale, Wmd=Wgd) with v10: G=1 M=1 E=1 D=8 T=11
+vm-test-run-tor-integration> das # [   23.304339] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Bandwidth-weight Case 2b (balanced) is verified and valid.
+vm-test-run-tor-integration> das # [   23.305366] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Added a signature for da1 from pending.
+vm-test-run-tor-integration> das # [   23.307034] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Exported consensus transparency file /var/lib/tor-da/2/consensus-transparency-ns.
+vm-test-run-tor-integration> das # [   23.307909] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Exported consensus transparency file /var/lib/tor-da/2/consensus-transparency-microdesc.
+vm-test-run-tor-integration> das # [   23.309077] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Added a signature for da0 from pending.
+vm-test-run-tor-integration> das # [   23.310071] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Added 4 pending signatures while building consensus.
+vm-test-run-tor-integration> das # [   23.310930] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Consensus computed; uploading signature(s)
+vm-test-run-tor-integration> das # [   23.312119] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Signature(s) posted.
+vm-test-run-tor-integration> das # [   23.313053] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Uploaded signature(s) to dirserver 192.168.1.3:7001
+vm-test-run-tor-integration> das # [   23.313972] tor-da-2-start[907]: Dec 16 12:07:36.000 [notice] Uploaded signature(s) to dirserver 192.168.1.3:7000
+vm-test-run-tor-integration> das # [   23.315096] tor-da-2-start[907]: Dec 16 12:07:36.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   23.316054] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Got a signature from 192.168.1.3. Adding it to the pending consensus.
+vm-test-run-tor-integration> das # [   23.316869] tor-da-1-start[889]: Dec 16 12:07:36.000 [notice] Added a signature for da2 from 192.168.1.3.
+vm-test-run-tor-integration> das # [   23.318058] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Got a signature from 192.168.1.3. Adding it to the pending consensus.
+vm-test-run-tor-integration> das # [   23.318856] tor-da-0-start[871]: Dec 16 12:07:36.000 [notice] Added a signature for da2 from 192.168.1.3.
+vm-test-run-tor-integration> backend # [   23.661676] python[905]: [2026-12-16 12:07:36,952] INFO:huey.consumer:MainThread:Huey consumer started with 1 thread, PID 905 at 2026-12-16 12:07:36.952119
+vm-test-run-tor-integration> backend # [   23.662510] python[905]: [2026-12-16 12:07:36,953] INFO:huey.consumer:MainThread:Scheduler runs every 1 second(s).
+vm-test-run-tor-integration> backend # [   23.663769] python[905]: [2026-12-16 12:07:36,953] INFO:huey.consumer:MainThread:Periodic tasks are enabled.
+vm-test-run-tor-integration> backend # [   23.664943] python[905]: [2026-12-16 12:07:36,953] INFO:huey.consumer:MainThread:The following commands are available:
+vm-test-run-tor-integration> backend # [   23.666395] python[905]: + selfprivacy_api.jobs.upgrade_system.rebuild_system_task
+vm-test-run-tor-integration> backend # [   23.668127] python[905]: + selfprivacy_api.backup.tasks.start_backup
+vm-test-run-tor-integration> backend # [   23.669139] python[905]: + selfprivacy_api.backup.tasks.prune_autobackup_snapshots
+vm-test-run-tor-integration> backend # [   23.670535] python[905]: + selfprivacy_api.backup.tasks.restore_snapshot
+vm-test-run-tor-integration> backend # [   23.672227] python[905]: + selfprivacy_api.backup.tasks.full_restore
+vm-test-run-tor-integration> backend # [   23.673980] python[905]: + selfprivacy_api.backup.tasks.automatic_backup
+vm-test-run-tor-integration> backend # [   23.675200] python[905]: + selfprivacy_api.backup.tasks.total_backup
+vm-test-run-tor-integration> backend # [   23.677545] python[905]: + selfprivacy_api.backup.tasks.reload_snapshot_cache
+vm-test-run-tor-integration> backend # [   23.679978] python[905]: + selfprivacy_api.jobs.nix_collect_garbage.nix_collect_garbage_task
+vm-test-run-tor-integration> backend # [   23.681456] python[905]: + selfprivacy_api.jobs.test.test_job
+vm-test-run-tor-integration> backend # [   23.683229] python[905]: + selfprivacy_api.services.tasks.suggested_services_sync
+vm-test-run-tor-integration> backend # [   23.685133] python[905]: + selfprivacy_api.services.tasks.move_service
+vm-test-run-tor-integration> das # [   23.560302] tor-relay-0-start[934]: Dec 16 12:07:36.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   23.670418] tor-relay-1-start[957]: Dec 16 12:07:36.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   24.302690] tor-da-2-start[907]: Dec 16 12:07:37.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   24.672830] tor-relay-1-start[957]: Dec 16 12:07:37.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   25.040665] tor-relay-2-start[989]: Dec 16 12:07:38.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   25.131136] tor-da-0-start[871]: Dec 16 12:07:38.000 [notice] Time to fetch any signatures that we're missing.
+vm-test-run-tor-integration> das # [   25.133194] tor-da-1-start[889]: Dec 16 12:07:38.000 [notice] Time to fetch any signatures that we're missing.
+vm-test-run-tor-integration> das # [   25.138869] tor-da-1-start[889]: Dec 16 12:07:38.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   25.156674] tor-da-0-start[871]: Dec 16 12:07:38.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> client # [   25.188661] selfprivacy-tor-client-start[800]: Dec 16 12:07:38.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   25.299388] tor-da-2-start[907]: Dec 16 12:07:38.000 [notice] Time to fetch any signatures that we're missing.
+vm-test-run-tor-integration> das # [   25.301328] tor-da-2-start[907]: Dec 16 12:07:38.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   26.043119] tor-relay-2-start[989]: Dec 16 12:07:39.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   26.139271] tor-da-1-start[889]: Dec 16 12:07:39.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   26.673979] tor-relay-1-start[957]: Dec 16 12:07:39.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7002 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   27.043824] tor-relay-2-start[989]: Dec 16 12:07:40.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:7001 while fetching consensus directory.
+vm-test-run-tor-integration> backend # [   27.241964] selfprivacy-tor-start[844]: Dec 16 12:07:40.000 [warn] Received http status code 404 ("Not found") from server 192.168.1.3:5000 while fetching consensus directory.
+vm-test-run-tor-integration> das # [   27.131281] tor-da-0-start[871]: Dec 16 12:07:40.000 [notice] Time to publish the consensus and discard old votes
+vm-test-run-tor-integration> das # [   27.133385] tor-da-1-start[889]: Dec 16 12:07:40.000 [notice] Time to publish the consensus and discard old votes
+vm-test-run-tor-integration> das # [   27.135194] tor-da-0-start[871]: Dec 16 12:07:40.000 [notice] Published ns consensus
+vm-test-run-tor-integration> das # [   27.136145] tor-da-0-start[871]: Dec 16 12:07:40.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+vm-test-run-tor-integration> das # [   27.141124] tor-da-0-start[871]: Dec 16 12:07:40.000 [notice] Published microdesc consensus
+vm-test-run-tor-integration> das # [   27.148730] tor-da-1-start[889]: Dec 16 12:07:40.000 [notice] Published ns consensus
+vm-test-run-tor-integration> das # [   27.151289] tor-da-1-start[889]: Dec 16 12:07:40.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+vm-test-run-tor-integration> das # [   27.158494] tor-da-1-start[889]: Dec 16 12:07:40.000 [notice] Published microdesc consensus
+vm-test-run-tor-integration> das # [   27.172183] tor-da-1-start[889]: Dec 16 12:07:40.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+vm-test-run-tor-integration> das # [   27.175416] tor-da-1-start[889]: Dec 16 12:07:40.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+vm-test-run-tor-integration> das # [   27.179167] tor-da-1-start[889]: Dec 16 12:07:40.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+vm-test-run-tor-integration> das # [   27.183134] tor-da-1-start[889]: Dec 16 12:07:40.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+vm-test-run-tor-integration> das # [   27.184212] tor-da-0-start[871]: Dec 16 12:07:40.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+vm-test-run-tor-integration> das # [   27.187150] tor-da-0-start[871]: Dec 16 12:07:40.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+vm-test-run-tor-integration> das # [   27.188058] tor-da-0-start[871]: Dec 16 12:07:40.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+vm-test-run-tor-integration> das # [   27.188480] tor-da-0-start[871]: Dec 16 12:07:40.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+vm-test-run-tor-integration> backend # [   27.347827] app.py[906]: /nix/store/8r5751iak8ldmg0hni1l9kab9i2q3h1j-python3.12-authlib-1.9.1/lib/python3.12/site-packages/authlib/integrations/httpx_client/assertion_client.py:5: AuthlibDeprecationWarning: The httpx module is deprecated; please use httpx2 instead.
+vm-test-run-tor-integration> backend # [   27.355276] app.py[906]:   from ._compat import httpx2
+vm-test-run-tor-integration> das # [   27.300906] tor-da-2-start[907]: Dec 16 12:07:40.000 [notice] Time to publish the consensus and discard old votes
+vm-test-run-tor-integration> das # [   27.303552] tor-da-2-start[907]: Dec 16 12:07:40.000 [notice] Published ns consensus
+vm-test-run-tor-integration> das # [   27.305157] tor-da-2-start[907]: Dec 16 12:07:40.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+vm-test-run-tor-integration> das # [   27.307882] tor-da-2-start[907]: Dec 16 12:07:40.000 [notice] Published microdesc consensus
+vm-test-run-tor-integration> das # [   27.311312] tor-da-2-start[907]: Dec 16 12:07:40.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+vm-test-run-tor-integration> das # [   27.312969] tor-da-2-start[907]: Dec 16 12:07:40.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+vm-test-run-tor-integration> das # [   27.314887] tor-da-2-start[907]: Dec 16 12:07:40.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+vm-test-run-tor-integration> das # [   27.316313] tor-da-2-start[907]: Dec 16 12:07:40.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+vm-test-run-tor-integration> das # [   27.325759] tor-relay-0-start[934]: Dec 16 12:07:40.000 [notice] Self-testing indicates your ORPort 192.168.1.3:5010 is reachable from the outside. Excellent. Publishing server descriptor.
+vm-test-run-tor-integration> das # [   27.432844] tor-da-2-start[907]: Dec 16 12:07:40.000 [notice] Bootstrapped 100% (done): Done
+vm-test-run-tor-integration> das # [   27.571947] tor-relay-0-start[934]: Dec 16 12:07:40.000 [notice] I learned some more directory information, but not enough to build a circuit: We have no usable consensus.
+vm-test-run-tor-integration> das # [   27.583912] tor-relay-0-start[934]: Dec 16 12:07:40.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+vm-test-run-tor-integration> das # [   27.585238] tor-relay-0-start[934]: Dec 16 12:07:40.000 [notice] I learned some more directory information, but not enough to build a circuit: We need more microdescriptors: we have 0/6, and can only build 0% of likely paths. (We have 0% of guards bw, 0% of midpoint bw, and 0% of end bw (no exits in consensus, using mid) = 0% of path bw.)
+vm-test-run-tor-integration> das: (finished: waiting for success: test "$(grep -E '^s .*Running' /var/lib/tor-da/0/cached-consensus 2>/dev/null | wc -l)" -ge 6, in 11.61 seconds)
+vm-test-run-tor-integration> backend: waiting for success: test -f /var/lib/tor/hidden_service/hostname
+vm-test-run-tor-integration> backend: (finished: waiting for success: test -f /var/lib/tor/hidden_service/hostname, in 0.04 seconds)
+vm-test-run-tor-integration> backend: must succeed: cat /var/lib/tor/hidden_service/hostname
+vm-test-run-tor-integration> backend: (finished: must succeed: cat /var/lib/tor/hidden_service/hostname, in 0.03 seconds)
+vm-test-run-tor-integration> backend: must succeed: systemctl restart selfprivacy-generate-ssl-cert.service
+vm-test-run-tor-integration> backend # [   27.942354] systemd[1]: selfprivacy-generate-ssl-cert.service: Deactivated successfully.
+vm-test-run-tor-integration> backend # [   27.943962] systemd[1]: Stopped Generate self-signed TLS certificate for .onion HTTPS.
+vm-test-run-tor-integration> backend # [   27.946352] systemd[1]: Stopping Generate self-signed TLS certificate for .onion HTTPS...
+vm-test-run-tor-integration> backend # [   27.950102] systemd[1]: Starting Generate self-signed TLS certificate for .onion HTTPS...
+vm-test-run-tor-integration> backend # [   28.048688] selfprivacy-generate-ssl-cert-start[935]: -----
+vm-test-run-tor-integration> backend # [   28.066739] selfprivacy-generate-ssl-cert-start[930]: Generated TLS cert with SAN=DNS:redacted-onion-address.onion,DNS:*.onion
+vm-test-run-tor-integration> backend # [   28.071140] systemd[1]: Finished Generate self-signed TLS certificate for .onion HTTPS.
+vm-test-run-tor-integration> backend: (finished: must succeed: systemctl restart selfprivacy-generate-ssl-cert.service, in 0.16 seconds)
+vm-test-run-tor-integration> backend: waiting for unit selfprivacy-generate-ssl-cert.service
+vm-test-run-tor-integration> backend: (finished: waiting for unit selfprivacy-generate-ssl-cert.service, in 0.08 seconds)
+vm-test-run-tor-integration> backend: waiting for success: test -f /etc/ssl/selfprivacy/cert.pem
+vm-test-run-tor-integration> backend: (finished: waiting for success: test -f /etc/ssl/selfprivacy/cert.pem, in 0.03 seconds)
+vm-test-run-tor-integration> backend: must succeed: systemctl reload nginx
+vm-test-run-tor-integration> das # [   28.047477] tor-relay-2-start[989]: Dec 16 12:07:41.000 [notice] I learned some more directory information, but not enough to build a circuit: We have no usable consensus.
+vm-test-run-tor-integration> das # [   28.052440] tor-relay-2-start[989]: Dec 16 12:07:41.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+vm-test-run-tor-integration> das # [   28.057336] tor-relay-2-start[989]: Dec 16 12:07:41.000 [notice] I learned some more directory information, but not enough to build a circuit: We need more microdescriptors: we have 0/6, and can only build 0% of likely paths. (We have 0% of guards bw, 0% of midpoint bw, and 0% of end bw (no exits in consensus, using mid) = 0% of path bw.)
+vm-test-run-tor-integration> backend # [   28.212125] systemd[1]: Reloading Nginx Web Server...
+vm-test-run-tor-integration> das # [   28.174153] tor-relay-1-start[957]: Dec 16 12:07:41.000 [notice] Self-testing indicates your ORPort 192.168.1.3:5011 is reachable from the outside. Excellent. Publishing server descriptor.
+vm-test-run-tor-integration> das # [   28.183786] tor-da-0-start[871]: Dec 16 12:07:41.000 [notice] Bootstrapped 100% (done): Done
+vm-test-run-tor-integration> backend # [   28.325389] app.py[906]: INFO:     Started server process [906]
+vm-test-run-tor-integration> backend # [   28.327066] app.py[906]: INFO:     Waiting for application startup.
+vm-test-run-tor-integration> backend # [   28.330113] nginx[951]: nginx: the configuration file /nix/store/6vrjkc1ysbbkgw2f3qnp3v1ilggm3i5h-nginx.conf syntax is ok
+vm-test-run-tor-integration> backend # [   28.330853] nginx[951]: nginx: configuration file /nix/store/6vrjkc1ysbbkgw2f3qnp3v1ilggm3i5h-nginx.conf test is successful
+vm-test-run-tor-integration> backend # [   28.347221] app.py[906]: ERROR:root:Done
+vm-test-run-tor-integration> das # [   28.228988] tor-da-1-start[889]: Dec 16 12:07:41.000 [notice] Bootstrapped 100% (done): Done
+vm-test-run-tor-integration> backend # [   28.423678] systemd[1]: Reloaded Nginx Web Server.
+vm-test-run-tor-integration> backend: (finished: must succeed: systemctl reload nginx, in 0.25 seconds)
+vm-test-run-tor-integration> backend: must succeed: jq '.domain = "redacted-onion-address.onion"' /etc/nixos/userdata.json > /tmp/ud.json && mv /tmp/ud.json /etc/nixos/userdata.json
+vm-test-run-tor-integration> backend: (finished: must succeed: jq '.domain = "redacted-onion-address.onion"' /etc/nixos/userdata.json > /tmp/ud.json && mv /tmp/ud.json /etc/nixos/userdata.json, in 0.07 seconds)
+vm-test-run-tor-integration> backend: must succeed: systemctl restart selfprivacy-api
+vm-test-run-tor-integration> backend # [   28.539401] systemd[1]: Stopping SelfPrivacy GraphQL API...
+vm-test-run-tor-integration> das # [   28.563537] tor-relay-0-start[934]: Dec 16 12:07:41.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+vm-test-run-tor-integration> das # [   28.566110] tor-relay-0-start[934]: Dec 16 12:07:41.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+vm-test-run-tor-integration> das # [   28.568979] tor-relay-0-start[934]: Dec 16 12:07:41.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+vm-test-run-tor-integration> das # [   28.572277] tor-relay-0-start[934]: Dec 16 12:07:41.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+vm-test-run-tor-integration> backend # [   28.937783] app.py[906]: ERROR:root:Error while migrating add_monitoring
+vm-test-run-tor-integration> backend # [   28.952473] app.py[906]: ERROR:root:Traceback (most recent call last):
+vm-test-run-tor-integration> backend # [   28.953918] app.py[906]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/migrations/__init__.py", line 72, in run_migrations
+vm-test-run-tor-integration> backend # [   28.958423] app.py[906]:     await migration.migrate()
+vm-test-run-tor-integration> backend # [   28.960159] app.py[906]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/migrations/add_monitoring.py", line 30, in migrate
+vm-test-run-tor-integration> backend # [   28.963568] app.py[906]:     async with FlakeServiceManager() as manager:
+vm-test-run-tor-integration> backend # [   28.965078] app.py[906]:                ^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   28.966362] app.py[906]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/services/flake_service_manager.py", line 169, in __aexit__
+vm-test-run-tor-integration> backend # [   28.970437] app.py[906]:     content = await format_nix_expr(content)
+vm-test-run-tor-integration> backend # [   28.972944] app.py[906]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   28.975472] app.py[906]:   File "/nix/store/bpw58wai1dsxkhz7l9zfs06q5iq4cii7-python3.12-opentelemetry-api-1.34.0/lib/python3.12/site-packages/opentelemetry/util/_decorator.py", line 71, in async_wrapper
+vm-test-run-tor-integration> backend # [   28.982473] app.py[906]:     return await func(*args, **kwargs)  # type: ignore
+vm-test-run-tor-integration> backend # [   28.985434] app.py[906]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   28.987170] app.py[906]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/utils/nix.py", line 74, in format_nix_expr
+vm-test-run-tor-integration> backend # [   28.990968] app.py[906]:     process = await asyncio.create_subprocess_exec(
+vm-test-run-tor-integration> backend # [   28.993280] app.py[906]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   28.995873] app.py[906]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/subprocess.py", line 224, in create_subprocess_exec
+vm-test-run-tor-integration> backend # [   29.001061] app.py[906]:     transport, protocol = await loop.subprocess_exec(
+vm-test-run-tor-integration> backend # [   29.003001] app.py[906]:                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend: (finished: must succeed: systemctl restart selfprivacy-api, in 0.50 seconds)
+vm-test-run-tor-integration> backend: waiting for unit selfprivacy-api.service
+vm-test-run-tor-integration> backend # [   29.005330] app.py[906]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/base_events.py", line 1756, in subprocess_exec
+vm-test-run-tor-integration> backend # [   29.008166] app.py[906]:     transport = await self._make_subprocess_transport(
+vm-test-run-tor-integration> backend # [   29.010450] app.py[906]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   29.013733] app.py[906]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/unix_events.py", line 211, in _make_subprocess_transport
+vm-test-run-tor-integration> backend # [   29.017551] app.py[906]:     transp = _UnixSubprocessTransport(self, protocol, args, shell,
+vm-test-run-tor-integration> backend # [   29.020302] app.py[906]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   29.022666] app.py[906]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/base_subprocess.py", line 36, in __init__
+vm-test-run-tor-integration> backend # [   29.025364] app.py[906]:     self._start(args=args, shell=shell, stdin=stdin, stdout=stdout,
+vm-test-run-tor-integration> backend # [   29.027308] app.py[906]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/unix_events.py", line 820, in _start
+vm-test-run-tor-integration> backend # [   29.031405] app.py[906]:     self._proc = subprocess.Popen(
+vm-test-run-tor-integration> backend # [   29.032607] app.py[906]:                  ^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   29.033777] app.py[906]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/subprocess.py", line 1026, in __init__
+vm-test-run-tor-integration> backend # [   29.036878] app.py[906]:     self._execute_child(args, executable, preexec_fn, close_fds,
+vm-test-run-tor-integration> backend # [   29.038469] app.py[906]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/subprocess.py", line 1955, in _execute_child
+vm-test-run-tor-integration> backend # [   29.041399] app.py[906]:     raise child_exception_type(errno_num, err_msg, err_filename)
+vm-test-run-tor-integration> backend # [   29.043246] app.py[906]: FileNotFoundError: [Errno 2] No such file or directory: 'nixfmt'
+vm-test-run-tor-integration> backend # [   29.045941] app.py[906]: ERROR:root:Skipping this migration
+vm-test-run-tor-integration> backend # [   29.047931] app.py[906]: INFO:     Application startup complete.
+vm-test-run-tor-integration> backend # [   29.050446] app.py[906]: INFO:     Uvicorn running on http://127.0.0.1:5050 (Press CTRL+C to quit)
+vm-test-run-tor-integration> backend # [   29.053890] systemd[1]: selfprivacy-api.service: Deactivated successfully.
+vm-test-run-tor-integration> backend # [   29.056610] systemd[1]: Stopped SelfPrivacy GraphQL API.
+vm-test-run-tor-integration> backend # [   29.058738] systemd[1]: selfprivacy-api.service: Consumed 4.837s CPU time over 10.574s wall clock time, 125.5M memory peak.
+vm-test-run-tor-integration> backend # [   29.062165] systemd[1]: Started SelfPrivacy GraphQL API.
+vm-test-run-tor-integration> backend: (finished: waiting for unit selfprivacy-api.service, in 0.07 seconds)
+vm-test-run-tor-integration> backend: waiting for TCP port 5050 on localhost
+vm-test-run-tor-integration> das # [   29.044260] tor-relay-2-start[989]: Dec 16 12:07:42.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+vm-test-run-tor-integration> das # [   29.047469] tor-relay-2-start[989]: Dec 16 12:07:42.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+vm-test-run-tor-integration> das # [   29.050203] tor-relay-2-start[989]: Dec 16 12:07:42.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+vm-test-run-tor-integration> das # [   29.053320] tor-relay-2-start[989]: Dec 16 12:07:42.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+vm-test-run-tor-integration> das # [   29.677776] tor-relay-1-start[957]: Dec 16 12:07:42.000 [notice] I learned some more directory information, but not enough to build a circuit: We have no usable consensus.
+vm-test-run-tor-integration> das # [   29.680803] tor-relay-1-start[957]: Dec 16 12:07:42.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+vm-test-run-tor-integration> das # [   29.683804] tor-relay-1-start[957]: Dec 16 12:07:42.000 [notice] I learned some more directory information, but not enough to build a circuit: We need more microdescriptors: we have 0/6, and can only build 0% of likely paths. (We have 0% of guards bw, 0% of midpoint bw, and 0% of end bw (no exits in consensus, using mid) = 0% of path bw.)
+vm-test-run-tor-integration> das # [   30.053448] tor-relay-2-start[989]: Dec 16 12:07:43.000 [notice] Bootstrapped 100% (done): Done
+vm-test-run-tor-integration> das # [   30.576155] tor-relay-0-start[934]: Dec 16 12:07:43.000 [notice] Bootstrapped 100% (done): Done
+vm-test-run-tor-integration> das # [   30.676617] tor-relay-1-start[957]: Dec 16 12:07:43.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+vm-test-run-tor-integration> das # [   30.680762] tor-relay-1-start[957]: Dec 16 12:07:43.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+vm-test-run-tor-integration> das # [   30.684378] tor-relay-1-start[957]: Dec 16 12:07:43.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+vm-test-run-tor-integration> das # [   30.687194] tor-relay-1-start[957]: Dec 16 12:07:43.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+vm-test-run-tor-integration> das # [   31.689309] tor-relay-1-start[957]: Dec 16 12:07:44.000 [notice] Bootstrapped 100% (done): Done
+vm-test-run-tor-integration> backend # [   33.209558] selfprivacy-tor-start[844]: Dec 16 12:07:46.000 [notice] I learned some more directory information, but not enough to build a circuit: We have no usable consensus.
+vm-test-run-tor-integration> backend # [   33.214367] selfprivacy-tor-start[844]: Dec 16 12:07:46.000 [notice] Bootstrapped 40% (loading_keys): Loading authority key certs
+vm-test-run-tor-integration> backend # [   33.217331] selfprivacy-tor-start[844]: Dec 16 12:07:46.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+vm-test-run-tor-integration> backend # [   33.220552] selfprivacy-tor-start[844]: Dec 16 12:07:46.000 [notice] Bootstrapped 45% (requesting_descriptors): Asking for relay descriptors
+vm-test-run-tor-integration> backend # [   33.222993] selfprivacy-tor-start[844]: Dec 16 12:07:46.000 [notice] I learned some more directory information, but not enough to build a circuit: We need more microdescriptors: we have 0/6, and can only build 0% of likely paths. (We have 0% of guards bw, 0% of midpoint bw, and 0% of end bw (no exits in consensus, using mid) = 0% of path bw.)
+vm-test-run-tor-integration> backend # [   33.228392] selfprivacy-tor-start[844]: Dec 16 12:07:46.000 [notice] Bootstrapped 50% (loading_descriptors): Loading relay descriptors
+vm-test-run-tor-integration> backend # [   33.230727] selfprivacy-tor-start[844]: Dec 16 12:07:46.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+vm-test-run-tor-integration> backend # [   34.203798] selfprivacy-tor-start[844]: Dec 16 12:07:47.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+vm-test-run-tor-integration> backend # [   34.205123] selfprivacy-tor-start[844]: Dec 16 12:07:47.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+vm-test-run-tor-integration> das # [   34.068699] tor-relay-2-start[989]: Dec 16 12:07:47.000 [notice] Self-testing indicates your ORPort 192.168.1.3:5012 is reachable from the outside. Excellent. Publishing server descriptor.
+vm-test-run-tor-integration> backend # [   34.220797] selfprivacy-tor-start[844]: Dec 16 12:07:47.000 [notice] Bootstrapped 100% (done): Done
+vm-test-run-tor-integration> das # [   34.125786] tor-relay-2-start[989]: Dec 16 12:07:47.000 [notice] Performing bandwidth self-test...done.
+vm-test-run-tor-integration> backend # [   35.956349] app.py[998]: /nix/store/8r5751iak8ldmg0hni1l9kab9i2q3h1j-python3.12-authlib-1.9.1/lib/python3.12/site-packages/authlib/integrations/httpx_client/assertion_client.py:5: AuthlibDeprecationWarning: The httpx module is deprecated; please use httpx2 instead.
+vm-test-run-tor-integration> backend # [   35.962048] app.py[998]:   from ._compat import httpx2
+vm-test-run-tor-integration> client # [   36.206401] selfprivacy-tor-client-start[800]: Dec 16 12:07:49.000 [notice] I learned some more directory information, but not enough to build a circuit: We have no usable consensus.
+vm-test-run-tor-integration> client # [   36.211381] selfprivacy-tor-client-start[800]: Dec 16 12:07:49.000 [notice] Bootstrapped 40% (loading_keys): Loading authority key certs
+vm-test-run-tor-integration> client # [   36.219124] selfprivacy-tor-client-start[800]: Dec 16 12:07:49.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+vm-test-run-tor-integration> client # [   36.223549] selfprivacy-tor-client-start[800]: Dec 16 12:07:49.000 [notice] Bootstrapped 45% (requesting_descriptors): Asking for relay descriptors
+vm-test-run-tor-integration> client # [   36.227254] selfprivacy-tor-client-start[800]: Dec 16 12:07:49.000 [notice] I learned some more directory information, but not enough to build a circuit: We need more microdescriptors: we have 0/6, and can only build 0% of likely paths. (We have 0% of guards bw, 0% of midpoint bw, and 0% of end bw (no exits in consensus, using mid) = 0% of path bw.)
+vm-test-run-tor-integration> client # [   36.233454] selfprivacy-tor-client-start[800]: Dec 16 12:07:49.000 [notice] Bootstrapped 50% (loading_descriptors): Loading relay descriptors
+vm-test-run-tor-integration> client # [   36.235917] selfprivacy-tor-client-start[800]: Dec 16 12:07:49.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+vm-test-run-tor-integration> backend # [   36.560835] app.py[998]: INFO:     Started server process [998]
+vm-test-run-tor-integration> backend # [   36.562534] app.py[998]: INFO:     Waiting for application startup.
+vm-test-run-tor-integration> backend # [   37.031530] app.py[998]: ERROR:root:Error while migrating add_monitoring
+vm-test-run-tor-integration> backend # [   37.045136] app.py[998]: ERROR:root:Traceback (most recent call last):
+vm-test-run-tor-integration> backend # [   37.046636] app.py[998]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/migrations/__init__.py", line 72, in run_migrations
+vm-test-run-tor-integration> backend # [   37.050293] app.py[998]:     await migration.migrate()
+vm-test-run-tor-integration> backend # [   37.051450] app.py[998]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/migrations/add_monitoring.py", line 30, in migrate
+vm-test-run-tor-integration> backend # [   37.055057] app.py[998]:     async with FlakeServiceManager() as manager:
+vm-test-run-tor-integration> backend # [   37.056592] app.py[998]:                ^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   37.057888] app.py[998]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/services/flake_service_manager.py", line 169, in __aexit__
+vm-test-run-tor-integration> backend # [   37.061400] app.py[998]:     content = await format_nix_expr(content)
+vm-test-run-tor-integration> backend # [   37.062800] app.py[998]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   37.064203] app.py[998]:   File "/nix/store/bpw58wai1dsxkhz7l9zfs06q5iq4cii7-python3.12-opentelemetry-api-1.34.0/lib/python3.12/site-packages/opentelemetry/util/_decorator.py", line 71, in async_wrapper
+vm-test-run-tor-integration> backend # [   37.067433] app.py[998]:     return await func(*args, **kwargs)  # type: ignore
+vm-test-run-tor-integration> backend # [   37.068935] app.py[998]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   37.070230] app.py[998]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/utils/nix.py", line 74, in format_nix_expr
+vm-test-run-tor-integration> backend # [   37.073433] app.py[998]:     process = await asyncio.create_subprocess_exec(
+vm-test-run-tor-integration> backend # [   37.075055] app.py[998]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   37.076711] app.py[998]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/subprocess.py", line 224, in create_subprocess_exec
+vm-test-run-tor-integration> backend # [   37.079401] app.py[998]:     transport, protocol = await loop.subprocess_exec(
+vm-test-run-tor-integration> backend # [   37.080874] app.py[998]:                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   37.082357] app.py[998]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/base_events.py", line 1756, in subprocess_exec
+vm-test-run-tor-integration> backend # [   37.085137] app.py[998]:     transport = await self._make_subprocess_transport(
+vm-test-run-tor-integration> backend # [   37.086849] app.py[998]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   37.088325] app.py[998]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/unix_events.py", line 211, in _make_subprocess_transport
+vm-test-run-tor-integration> backend # [   37.091230] app.py[998]:     transp = _UnixSubprocessTransport(self, protocol, args, shell,
+vm-test-run-tor-integration> backend # [   37.092893] app.py[998]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   37.094604] app.py[998]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/base_subprocess.py", line 36, in __init__
+vm-test-run-tor-integration> backend # [   37.097227] app.py[998]:     self._start(args=args, shell=shell, stdin=stdin, stdout=stdout,
+vm-test-run-tor-integration> backend # [   37.099051] app.py[998]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/asyncio/unix_events.py", line 820, in _start
+vm-test-run-tor-integration> backend # [   37.101501] app.py[998]:     self._proc = subprocess.Popen(
+vm-test-run-tor-integration> backend # [   37.102723] app.py[998]:                  ^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   37.103915] app.py[998]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/subprocess.py", line 1026, in __init__
+vm-test-run-tor-integration> backend # [   37.106319] app.py[998]:     self._execute_child(args, executable, preexec_fn, close_fds,
+vm-test-run-tor-integration> backend # [   37.107844] app.py[998]:   File "/nix/store/x9ibaxp13lfxm9ksvr9j8mg7kv49qwdc-python3-3.12.16/lib/python3.12/subprocess.py", line 1955, in _execute_child
+vm-test-run-tor-integration> backend # [   37.110878] app.py[998]:     raise child_exception_type(errno_num, err_msg, err_filename)
+vm-test-run-tor-integration> backend # [   37.112865] app.py[998]: FileNotFoundError: [Errno 2] No such file or directory: 'nixfmt'
+vm-test-run-tor-integration> backend # [   37.114800] app.py[998]: ERROR:root:Skipping this migration
+vm-test-run-tor-integration> backend # [   37.116093] app.py[998]: INFO:     Application startup complete.
+vm-test-run-tor-integration> backend # [   37.117391] app.py[998]: INFO:     Uvicorn running on http://127.0.0.1:5050 (Press CTRL+C to quit)
+vm-test-run-tor-integration> client # [   37.197574] selfprivacy-tor-client-start[800]: Dec 16 12:07:50.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+vm-test-run-tor-integration> client # [   37.200914] selfprivacy-tor-client-start[800]: Dec 16 12:07:50.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+vm-test-run-tor-integration> client # [   37.211078] selfprivacy-tor-client-start[800]: Dec 16 12:07:50.000 [notice] Bootstrapped 100% (done): Done
+vm-test-run-tor-integration> backend # Connection to localhost (127.0.0.1) 5050 port [tcp/mmcc] succeeded!
+vm-test-run-tor-integration> backend: (finished: waiting for TCP port 5050 on localhost, in 8.42 seconds)
+vm-test-run-tor-integration> backend: must succeed: systemd-run --unit=certserver --collect -- python3 -m http.server 8080 --directory /etc/ssl/selfprivacy
+vm-test-run-tor-integration> backend # [   37.538608] systemd[1]: Started [systemd-run] /run/current-system/sw/bin/python3 -m http.server 8080 --directory /etc/ssl/selfprivacy.
+vm-test-run-tor-integration> backend # Running as unit: certserver.service; invocation ID: 5fd4b527b50a4d9c9d273ee374672419
+vm-test-run-tor-integration> backend: (finished: must succeed: systemd-run --unit=certserver --collect -- python3 -m http.server 8080 --directory /etc/ssl/selfprivacy, in 0.05 seconds)
+vm-test-run-tor-integration> backend: waiting for TCP port 8080 on localhost
+vm-test-run-tor-integration> das # [   37.691363] tor-relay-0-start[934]: Dec 16 12:07:50.000 [notice] Performing bandwidth self-test...done.
+vm-test-run-tor-integration> backend # Connection to localhost (127.0.0.1) 8080 port [tcp/http-alt] succeeded!
+vm-test-run-tor-integration> backend: (finished: waiting for TCP port 8080 on localhost, in 1.08 seconds)
+vm-test-run-tor-integration> client: must succeed: curl -sf http://backend:8080/cert.pem -o /tmp/backend-cert.pem
+vm-test-run-tor-integration> backend # [   38.748186] python3[1071]: 192.168.1.2 - - [16/Dec/2026 12:07:52] "GET /cert.pem HTTP/1.1" 200 -
+vm-test-run-tor-integration> client: (finished: must succeed: curl -sf http://backend:8080/cert.pem -o /tmp/backend-cert.pem, in 0.12 seconds)
+vm-test-run-tor-integration> client: waiting for success: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf https://redacted-onion-address.onion/api/version
+vm-test-run-tor-integration> das # [   39.132162] tor-da-0-start[871]: Dec 16 12:07:52.000 [notice] Time to vote.
+vm-test-run-tor-integration> das # [   39.134083] tor-da-0-start[871]: Dec 16 12:07:52.000 [notice] Choosing valid-after time in vote as 2026-12-16 12:08:00: consensus_set=1, last_interval=20
+vm-test-run-tor-integration> das # [   39.137779] tor-da-1-start[889]: Dec 16 12:07:52.000 [notice] Time to vote.
+vm-test-run-tor-integration> das # [   39.139309] tor-da-1-start[889]: Dec 16 12:07:52.000 [notice] Choosing valid-after time in vote as 2026-12-16 12:08:00: consensus_set=1, last_interval=20
+vm-test-run-tor-integration> das # [   39.141715] tor-da-1-start[889]: Dec 16 12:07:52.000 [notice] Retrieved da1's vote from self.
+vm-test-run-tor-integration> das # [   39.143273] tor-da-1-start[889]: Dec 16 12:07:52.000 [notice] Vote posted.
+vm-test-run-tor-integration> das # [   39.145333] tor-da-1-start[889]: Dec 16 12:07:52.000 [notice] da0 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   39.147704] tor-da-2-start[907]: Dec 16 12:07:52.000 [notice] da0 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   39.149635] tor-da-2-start[907]: Dec 16 12:07:52.000 [notice] da1 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   39.151371] tor-da-0-start[871]: Dec 16 12:07:52.000 [notice] Retrieved da0's vote from self.
+vm-test-run-tor-integration> das # [   39.152794] tor-da-0-start[871]: Dec 16 12:07:52.000 [notice] Vote posted.
+vm-test-run-tor-integration> das # [   39.154204] tor-da-0-start[871]: Dec 16 12:07:52.000 [notice] da1 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   39.155953] tor-da-0-start[871]: Dec 16 12:07:52.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7002
+vm-test-run-tor-integration> das # [   39.157956] tor-da-0-start[871]: Dec 16 12:07:52.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7001
+vm-test-run-tor-integration> das # [   39.159939] tor-da-1-start[889]: Dec 16 12:07:52.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7000
+vm-test-run-tor-integration> das # [   39.161798] tor-da-1-start[889]: Dec 16 12:07:52.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7002
+vm-test-run-tor-integration> das # [   39.300974] tor-da-2-start[907]: Dec 16 12:07:52.000 [notice] Time to vote.
+vm-test-run-tor-integration> das # [   39.303663] tor-da-2-start[907]: Dec 16 12:07:52.000 [notice] Choosing valid-after time in vote as 2026-12-16 12:08:00: consensus_set=1, last_interval=20
+vm-test-run-tor-integration> das # [   39.307586] tor-da-2-start[907]: Dec 16 12:07:52.000 [notice] Retrieved da2's vote from self.
+vm-test-run-tor-integration> das # [   39.310133] tor-da-2-start[907]: Dec 16 12:07:52.000 [notice] Vote posted.
+vm-test-run-tor-integration> das # [   39.311935] tor-da-0-start[871]: Dec 16 12:07:52.000 [notice] da2 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   39.314226] tor-da-1-start[889]: Dec 16 12:07:52.000 [notice] da2 posted a vote to me from 192.168.1.3.
+vm-test-run-tor-integration> das # [   39.316156] tor-da-2-start[907]: Dec 16 12:07:52.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7000
+vm-test-run-tor-integration> das # [   39.317966] tor-da-2-start[907]: Dec 16 12:07:52.000 [notice] Uploaded my vote to dirserver 192.168.1.3:7001
+vm-test-run-tor-integration> backend # [   39.571259] app.py[998]: INFO:     127.0.0.1:52218 - "GET /api/version HTTP/1.1" 200 OK
+vm-test-run-tor-integration> client: (finished: waiting for success: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf https://redacted-onion-address.onion/api/version, in 0.87 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf https://redacted-onion-address.onion/api/version
+vm-test-run-tor-integration> backend # [   39.730761] app.py[998]: INFO:     127.0.0.1:52220 - "GET /api/version HTTP/1.1" 200 OK
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf https://redacted-onion-address.onion/api/version, in 0.16 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf -X POST https://redacted-onion-address.onion/graphql -H 'Authorization: Bearer test-token-chutney' -H 'Content-Type: application/json' -d '{"query": "{ api { version } }"}'
+vm-test-run-tor-integration> das # [   39.796540] tor-relay-1-start[957]: Dec 16 12:07:53.000 [notice] Performing bandwidth self-test...done.
+vm-test-run-tor-integration> backend # [   40.054756] app.py[998]: INFO:     127.0.0.1:0 - "POST /graphql HTTP/1.1" 200 OK
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf -X POST https://redacted-onion-address.onion/graphql -H 'Authorization: Bearer test-token-chutney' -H 'Content-Type: application/json' -d '{"query": "{ api { version } }"}', in 0.31 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -X POST https://redacted-onion-address.onion/graphql -H 'Authorization: Bearer WRONG' -H 'Content-Type: application/json' -d '{"query": "{ system { __typename } }"}'
+vm-test-run-tor-integration> backend # [   40.236686] app.py[998]: ERROR:strawberry.execution:You must be authenticated to access this resource.
+vm-test-run-tor-integration> backend # [   40.237196] app.py[998]: GraphQL request:1:3
+vm-test-run-tor-integration> backend # [   40.238189] app.py[998]: 1 | { system { __typename } }
+vm-test-run-tor-integration> backend # [   40.239127] app.py[998]:   |   ^
+vm-test-run-tor-integration> backend # [   40.240126] app.py[998]: Traceback (most recent call last):
+vm-test-run-tor-integration> backend # [   40.241104] app.py[998]:   File "/nix/store/h1pr4k5y8c6s1iwmhb8b1v9nvm41kcbh-python3.12-graphql-core-3.2.13/lib/python3.12/site-packages/graphql/execution/execute.py", line 684, in await_result
+vm-test-run-tor-integration> backend # [   40.242113] app.py[998]:     return_type, field_nodes, info, path, await result
+vm-test-run-tor-integration> backend # [   40.243144] app.py[998]:                                           ^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   40.244248] app.py[998]:   File "/nix/store/vmspknmi3pfhvrmai096myijsr2gp7a9-python3.12-selfprivacy-graphql-api-19be157/lib/python3.12/site-packages/selfprivacy_api/graphql/__init__.py", line 98, in resolve
+vm-test-run-tor-integration> backend # [   40.245230] app.py[998]:     result = await result
+vm-test-run-tor-integration> backend # [   40.246355] app.py[998]:              ^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   40.247263] app.py[998]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/schema/schema_converter.py", line 789, in _async_resolver
+vm-test-run-tor-integration> backend # [   40.248300] app.py[998]:     return await await_maybe(
+vm-test-run-tor-integration> backend # [   40.249360] app.py[998]:            ^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   40.249695] app.py[998]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/utils/await_maybe.py", line 13, in await_maybe
+vm-test-run-tor-integration> backend # [   40.250857] app.py[998]:     return await value
+vm-test-run-tor-integration> backend # [   40.251759] app.py[998]:            ^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   40.252970] app.py[998]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/permission.py", line 209, in resolve_async
+vm-test-run-tor-integration> backend # [   40.254312] app.py[998]:     return self._on_unauthorized(permission)
+vm-test-run-tor-integration> backend # [   40.255356] app.py[998]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   40.256409] app.py[998]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/permission.py", line 181, in _on_unauthorized
+vm-test-run-tor-integration> backend # [   40.257429] app.py[998]:     return permission.on_unauthorized()
+vm-test-run-tor-integration> backend # [   40.258793] app.py[998]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+vm-test-run-tor-integration> backend # [   40.260172] app.py[998]:   File "/nix/store/fyykpyf7pbiadlmn5ihd0mxfa8rb0adx-python3.12-strawberry-graphql-0.289.2/lib/python3.12/site-packages/strawberry/permission.py", line 105, in on_unauthorized
+vm-test-run-tor-integration> backend # [   40.261215] app.py[998]:     raise error
+vm-test-run-tor-integration> backend # [   40.261556] app.py[998]: strawberry.exceptions.StrawberryGraphQLError: You must be authenticated to access this resource.
+vm-test-run-tor-integration> backend # [   40.262906] app.py[998]: INFO:     127.0.0.1:0 - "POST /graphql HTTP/1.1" 200 OK
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -X POST https://redacted-onion-address.onion/graphql -H 'Authorization: Bearer WRONG' -H 'Content-Type: application/json' -d '{"query": "{ system { __typename } }"}', in 0.21 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf -X POST https://redacted-onion-address.onion/graphql -H 'Authorization: Bearer test-token-chutney' -H 'Content-Type: application/json' -d '{"query": "{ system { __typename } }"}'
+vm-test-run-tor-integration> backend # [   40.432673] app.py[998]: INFO:     127.0.0.1:0 - "POST /graphql HTTP/1.1" 200 OK
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf -X POST https://redacted-onion-address.onion/graphql -H 'Authorization: Bearer test-token-chutney' -H 'Content-Type: application/json' -d '{"query": "{ system { __typename } }"}', in 0.17 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf -X POST https://redacted-onion-address.onion/graphql -H 'Authorization: Bearer test-token-chutney' -H 'Content-Type: application/json' -d '{"query": "{ services { allServices { id url } } }"}'
+vm-test-run-tor-integration> backend # [   40.732716] app.py[998]: INFO:     127.0.0.1:0 - "POST /graphql HTTP/1.1" 200 OK
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -sf -X POST https://redacted-onion-address.onion/graphql -H 'Authorization: Bearer test-token-chutney' -H 'Content-Type: application/json' -d '{"query": "{ services { allServices { id url } } }"}', in 0.27 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/api/version
+vm-test-run-tor-integration> backend # [   40.828406] app.py[998]: INFO:     127.0.0.1:52270 - "GET /api/version HTTP/1.1" 200 OK
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/api/version, in 0.13 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/nextcloud/
+vm-test-run-tor-integration> backend # [   41.019772] nginx[966]: 2026/12/16 12:07:54 [error] 966#966: *15 connect() failed (111: Connection refused) while connecting to upstream, client: 127.0.0.1, server: onion, request: "GET /nextcloud/ HTTP/2.0", upstream: "http://127.0.0.1:8081/", host: "redacted-onion-address.onion"
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/nextcloud/, in 0.20 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/git/
+vm-test-run-tor-integration> backend # [   41.168847] nginx[966]: 2026/12/16 12:07:54 [error] 966#966: *17 connect() failed (111: Connection refused) while connecting to upstream, client: 127.0.0.1, server: onion, request: "GET /git/ HTTP/2.0", upstream: "http://127.0.0.1:3000/", host: "redacted-onion-address.onion"
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/git/, in 0.15 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/_matrix/
+vm-test-run-tor-integration> das # [   41.133836] tor-da-1-start[889]: Dec 16 12:07:54.000 [notice] Time to fetch any votes that we're missing.
+vm-test-run-tor-integration> das # [   41.135847] tor-da-0-start[871]: Dec 16 12:07:54.000 [notice] Time to fetch any votes that we're missing.
+vm-test-run-tor-integration> backend # [   41.335371] nginx[966]: 2026/12/16 12:07:54 [error] 966#966: *19 connect() failed (111: Connection refused) while connecting to upstream, client: 127.0.0.1, server: onion, request: "GET /_matrix/ HTTP/2.0", upstream: "http://127.0.0.1:8008/_matrix/", host: "redacted-onion-address.onion"
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/_matrix/, in 0.17 seconds)
+vm-test-run-tor-integration> client: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/prometheus/
+vm-test-run-tor-integration> das # [   41.300978] tor-da-2-start[907]: Dec 16 12:07:54.000 [notice] Time to fetch any votes that we're missing.
+vm-test-run-tor-integration> backend # [   41.543196] nginx[966]: 2026/12/16 12:07:54 [error] 966#966: *21 connect() failed (111: Connection refused) while connecting to upstream, client: 127.0.0.1, server: onion, request: "GET /prometheus/ HTTP/2.0", upstream: "http://127.0.0.1:9001/prometheus/", host: "redacted-onion-address.onion"
+vm-test-run-tor-integration> client: (finished: must succeed: curl --socks5-hostname localhost:9050 --cacert /tmp/backend-cert.pem -s -o /dev/null -w '%{http_code}' https://redacted-onion-address.onion/prometheus/, in 0.21 seconds)
+vm-test-run-tor-integration> backend: must succeed: openssl x509 -in /etc/ssl/selfprivacy/cert.pem -noout -text
+vm-test-run-tor-integration> backend: (finished: must succeed: openssl x509 -in /etc/ssl/selfprivacy/cert.pem -noout -text, in 0.09 seconds)
+vm-test-run-tor-integration> All Level 2 Tor integration tests passed.
+vm-test-run-tor-integration> (finished: run the VM test script, in 42.95 seconds)
+vm-test-run-tor-integration> test script finished in 43.10s
+vm-test-run-tor-integration> cleanup
+vm-test-run-tor-integration> kill QemuMachine (pid 16)
+vm-test-run-tor-integration> backend # qemu-system-x86_64: terminating on signal 15 from pid 6 (/nix/store/9qkpw9669q6w9nl6bmh2k35nq76i52nf-python3-3.13.18/bin/python3.13)
+vm-test-run-tor-integration> kill QemuMachine (pid 15)
+vm-test-run-tor-integration> client # qemu-system-x86_64: terminating on signal 15 from pid 6 (/nix/store/9qkpw9669q6w9nl6bmh2k35nq76i52nf-python3-3.13.18/bin/python3.13)
+vm-test-run-tor-integration> kill QemuMachine (pid 17)
+vm-test-run-tor-integration> das # qemu-system-x86_64: terminating on signal 15 from pid 6 (/nix/store/9qkpw9669q6w9nl6bmh2k35nq76i52nf-python3-3.13.18/bin/python3.13)
+vm-test-run-tor-integration> (finished: cleanup, in 0.56 seconds)

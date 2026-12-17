@@ -1,0 +1,29 @@
+# L3.menus.desktop  net=tor on=vm
+# TMPDIR='/home/a/.cache/dl3/44286-menus' nix develop .#linux -c flutter test integration_test/menus_flow_test.dart -d linux --dart-define=ONION_DOMAIN=redacted-onion-address.onion --dart-define=API_TOKEN=<redacted> --dart-define=SOCKS_PORT=9050
+# cwd /home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app
+# started 2026-11-08T20:39:49Z
+
+warning: Git tree '/home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app' is dirty
+00:00 +0: loading /home/a/git/personal/selfprivacy/Manager-Ubuntu-SelfPrivacy-Over-Tor/flutter-app/selfprivacy.org.app/integration_test/menus_flow_test.dart
+Building Linux application...                                   
+✓ Built build/linux/x64/debug/bundle/selfprivacy
+00:00 +0: Navigate the main menus (automated)
+[90m[🌎 Easy Localization] [DEBUG] Localization initialized[0m
+GraphQL Response: QueryResult(source: QueryResultSource.network, data: {api: {version: 3.8.3, __typename: Api}, __typename: Query}, context: Context({ResponseExtensions: Instance of 'ResponseExtensions', HttpLinkResponseContext: Instance of 'HttpLinkResponseContext'}), exception: null, timestamp: 2026-11-08 21:40:23.383434)
+[shot] 01-launch -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213943-824a.shots/01-launch.png
+[DEV] Services fetched: 7 services: gitea(ServiceStatus.failed), jitsi-meet(ServiceStatus.active), simple-nixos-mailserver(ServiceStatus.inactive), matrix(ServiceStatus.active), nextcloud(ServiceStatus.active), monitoring(ServiceStatus.active), selfprivacy-api(ServiceStatus.active)
+[90m[🌎 Easy Localization] [DEBUG] Start[0m
+[90m[🌎 Easy Localization] [DEBUG] Init state[0m
+[90m[🌎 Easy Localization] [DEBUG] Build[0m
+[90m[🌎 Easy Localization] [DEBUG] Init Localization Delegate[0m
+[90m[🌎 Easy Localization] [DEBUG] Init provider[0m
+[90m[🌎 Easy Localization] [DEBUG] Load Localization Delegate[0m
+[90m[🌎 Easy Localization] [DEBUG] Load asset from assets/translations[0m
+[90m[🌎 Easy Localization] [DEBUG] Load asset from assets/translations[0m
+[shot] 02-providers -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213943-824a.shots/02-providers.png
+[shot] 03-services -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213943-824a.shots/03-services.png
+[shot] 04-users -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213943-824a.shots/04-users.png
+[shot] 05-more -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213943-824a.shots/05-more.png
+[shot] 06-back-to-providers -> /home/a/git/personal/selfprivacy/dev-dashboard/testresults/media/20261108T213943-824a.shots/06-back-to-providers.png
+00:14 +1: (tearDownAll)
+00:15 +1: All tests passed!

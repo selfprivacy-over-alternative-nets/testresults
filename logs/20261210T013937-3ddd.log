@@ -1,0 +1,437 @@
+# L1.onion-routing  net=- on=-
+# nix run .#pytest-vm -- tests/test_onion_routing.py -q
+# ran as: ./dash run L1.onion-routing
+# cwd /home/a/git/personal/selfprivacy/selfprivacy-api
+# started 2026-12-10T00:39:48Z
+
++ shopt -s nullglob
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/ar/LC_MESSAGES/messages.mo selfprivacy_api/locale/ar/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/az/LC_MESSAGES/messages.mo selfprivacy_api/locale/az/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/be/LC_MESSAGES/messages.mo selfprivacy_api/locale/be/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/cs/LC_MESSAGES/messages.mo selfprivacy_api/locale/cs/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/de/LC_MESSAGES/messages.mo selfprivacy_api/locale/de/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/eo/LC_MESSAGES/messages.mo selfprivacy_api/locale/eo/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/es/LC_MESSAGES/messages.mo selfprivacy_api/locale/es/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/et/LC_MESSAGES/messages.mo selfprivacy_api/locale/et/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/fr/LC_MESSAGES/messages.mo selfprivacy_api/locale/fr/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/he/LC_MESSAGES/messages.mo selfprivacy_api/locale/he/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/id/LC_MESSAGES/messages.mo selfprivacy_api/locale/id/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/it/LC_MESSAGES/messages.mo selfprivacy_api/locale/it/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/ja/LC_MESSAGES/messages.mo selfprivacy_api/locale/ja/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/ka/LC_MESSAGES/messages.mo selfprivacy_api/locale/ka/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/kk/LC_MESSAGES/messages.mo selfprivacy_api/locale/kk/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/lv/LC_MESSAGES/messages.mo selfprivacy_api/locale/lv/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/mk/LC_MESSAGES/messages.mo selfprivacy_api/locale/mk/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/nl/LC_MESSAGES/messages.mo selfprivacy_api/locale/nl/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/pl/LC_MESSAGES/messages.mo selfprivacy_api/locale/pl/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/ru/LC_MESSAGES/messages.mo selfprivacy_api/locale/ru/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/sk/LC_MESSAGES/messages.mo selfprivacy_api/locale/sk/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/sl/LC_MESSAGES/messages.mo selfprivacy_api/locale/sl/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/th/LC_MESSAGES/messages.mo selfprivacy_api/locale/th/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/uk/LC_MESSAGES/messages.mo selfprivacy_api/locale/uk/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/uz/LC_MESSAGES/messages.mo selfprivacy_api/locale/uz/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/zh_Hans/LC_MESSAGES/messages.mo selfprivacy_api/locale/zh_Hans/LC_MESSAGES/messages.po
++ for po in selfprivacy_api/locale/*/LC_MESSAGES/messages.po
++ /nix/store/9r43c08l5j2kj003gvsh2msnhxm9c1kk-gettext-1.0/bin/msgfmt -o selfprivacy_api/locale/zh_Hant/LC_MESSAGES/messages.mo selfprivacy_api/locale/zh_Hant/LC_MESSAGES/messages.po
++ export TMPDIR=/tmp/nixos-vm-tmp-dir
++ TMPDIR=/tmp/nixos-vm-tmp-dir
++ export API_SOURCES=/home/a/git/personal/selfprivacy/selfprivacy-api
++ API_SOURCES=/home/a/git/personal/selfprivacy/selfprivacy-api
++ '[' 2 -gt 0 ']'
++ printf -v PYTEST_VM_ARGS ' %q' tests/test_onion_routing.py -q
++ export PYTEST_VM_ARGS
++ '[' -f /etc/arch-release ']'
++ /nix/store/fb8gj2xqg3zdnjzri0yfk9n5bglimj8s-nixos-test-driver-default/bin/nixos-test-driver
+Machine state will be reset. To keep it, pass --keep-machine-state
+start all VLans
+(finished: start all VLans, in 0.00 seconds)
+machine: deleting machine state directory /run/user/1000/vm-state-machine
+machine: if you want to keep the machine state, pass --keep-machine-state
+Test will time out and terminate in 3600 seconds
+run the VM test script
+start all VMs
+machine: starting vm
+machine: QEMU running (pid 608907)
+machine # Disk image does not exist, creating the virtualisation disk image...
+machine # Formatting '/run/user/1000/vm-state-machine/tmp.JC279CHEd1', fmt=raw size=1073741824
+machine # mke2fs 1.47.4 (6-Mar-2025)
+machine # Discarding device blocks:      0/262144             done
+machine # Creating filesystem with 262144 4k blocks and 65536 inodes
+machine # Filesystem UUID: 66a2c1f7-beef-4f7e-90c8-27c387e6df30
+machine # Superblock backups stored on blocks:
+machine # 	32768, 98304, 163840, 229376
+(finished: start all VMs, in 0.20 seconds)
+machine # 
+machine: must succeed: cd /root/source && coverage run --data-file=/tmp/.coverage -m pytest  tests/test_onion_routing.py -q >&2
+machine # Allocating group tables: 0/8   done
+machine: waiting for the VM to finish booting
+machine # Writing inode tables: 0/8   done
+machine # Creating journal (8192 blocks): done
+machine # Writing superblocks and filesystem accounting information: 0/8   done
+machine # 
+machine # Virtualisation disk image created.
+machine # Formatting 'empty0.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=1073741824 lazy_refcounts=off refcount_bits=16
+machine # Formatting 'empty1.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=209715200 lazy_refcounts=off refcount_bits=16
+machine # VNC server running on ::1:5900
+machine # [    1.301552] systemd-modules-load[68]: Inserted module 'dm_mod'
+machine # [    1.306207] systemd-modules-load[68]: Inserted module 'virtio_balloon'
+machine # [    1.307786] systemd-modules-load[68]: Inserted module 'virtio_gpu'
+machine # [    1.312815] systemd[1]: Starting Create System Files and Directories...
+machine # [    1.323182] systemd-udevd[76]: Using default interface naming scheme 'v260'.
+machine # [    1.355638] systemd[1]: Finished Create System Files and Directories.
+machine # [    1.365077] systemd[1]: Started Rule-based Manager for Device Events and Files.
+machine # [    1.416109] systemd[1]: Finished Coldplug All udev Devices.
+machine # [    1.416731] systemd[1]: Reached target System Initialization.
+machine # [    1.417594] systemd[1]: Reached target Basic System.
+machine # [    1.734467] (udev-worker)[96]: Network interface NamePolicy= disabled on kernel command line.
+machine # [    1.748488] (udev-worker)[87]: [0;1;38:5:185meth1: Config file /etc/systemd/network/40-eth1.link is applied to device based on potentially unpredictable interface name.
+machine # [    1.750133] (udev-worker)[87]: Network interface NamePolicy= disabled on kernel command line.
+machine # [    1.755963] systemd[1]: Starting Virtual Console Setup...
+machine # [    1.783873] systemd[1]: Found device /dev/disk/by-label/nixos.
+machine # [    1.784936] systemd[1]: Reached target Initrd Root Device.
+machine # [    1.788488] systemd[1]: Starting File System Check on /dev/disk/by-label/nixos...
+machine # [    1.802299] systemd-vconsole-setup[102]: Configuration of first virtual console was skipped, ignoring remaining ones.
+machine # [    1.806267] systemd[1]: Finished Virtual Console Setup.
+machine # [    1.833290] systemd-fsck[107]: nixos: clean, 12/65536 files, 13019/262144 blocks
+machine # [    1.839962] systemd[1]: Finished File System Check on /dev/disk/by-label/nixos.
+machine # [    2.094240] systemd[1]: Mounting /sysroot...
+machine # [    2.224225] systemd[1]: Mounted /sysroot.
+machine # [    2.226584] systemd[1]: Reached target Initrd Root File System.
+machine # [    2.229387] systemd[1]: Mounting /sysroot/nix/.ro-store...
+machine # [    2.233126] systemd[1]: Mounting /sysroot/nix/.rw-store...
+machine # [    2.237125] systemd[1]: Mounting /sysroot/root/source...
+machine # [    2.240139] systemd[1]: Mounting /sysroot/run...
+machine # [    2.249567] systemd[1]: Mounting /sysroot/tmp/shared...
+machine # [    2.254326] systemd[1]: Mounting /sysroot/tmp/xchg...
+machine # [    2.260286] systemd[1]: Starting Mountpoints Configured in the Real Root...
+machine # [    2.291831] systemd[1]: Mounted /sysroot/run.
+machine # [    2.301222] systemd-sysroot-fstab-check[133]: /sysroot should be mounted in the initrd, will request daemon-reload.
+machine # [    2.303848] systemd[1]: Mounted /sysroot/nix/.ro-store.
+machine # [    2.307898] systemd[1]: Mounted /sysroot/nix/.rw-store.
+machine # [    2.308823] systemd[1]: Mounted /sysroot/root/source.
+machine # [    2.309969] systemd[1]: Mounted /sysroot/tmp/shared.
+machine # [    2.312902] systemd[1]: Mounted /sysroot/tmp/xchg.
+machine # [    2.317450] systemd[1]: Reload requested from client PID 133 ('systemd-sysroot') (unit initrd-parse-etc.service)...
+machine # [    2.319143] systemd[1]: Reloading...
+machine # [    2.405688] systemd[1]: Reloading finished in 86 ms.
+machine # [    2.412779] systemd-sysroot-fstab-check[133]: Requesting initrd-fs.target/start/replace...
+machine # [    2.416792] systemd-sysroot-fstab-check[133]: Requesting swap.target/start/replace...
+machine # [    2.418098] systemd[1]: Starting rw-sysroot-nix-store.service...
+machine # [    2.423469] systemd[1]: initrd-parse-etc.service: Deactivated successfully.
+machine # [    2.426436] systemd[1]: Finished Mountpoints Configured in the Real Root.
+machine # [    2.427524] systemd[1]: initrd-parse-etc.service: Triggering OnSuccess= dependencies.
+machine # [    2.435831] systemd[1]: rw-sysroot-nix-store.service: Deactivated successfully.
+machine # [    2.437468] systemd[1]: Finished rw-sysroot-nix-store.service.
+machine # [    3.094093] systemd[1]: Mounting /sysroot/nix/store...
+machine # [    3.117943] systemd[1]: Mounted /sysroot/nix/store.
+machine # [    3.119298] systemd[1]: Reached target Initrd File Systems.
+machine # [    3.121689] systemd[1]: Starting Find NixOS closure...
+machine # [    3.125197] systemd[1]: Starting Create Volatile Files and Directories in the Real Root...
+machine # [    3.149177] systemd[1]: Finished Create Volatile Files and Directories in the Real Root.
+machine # [    3.152626] systemd[1]: sysroot-run-credentials-systemd\x2dtmpfiles\x2dsetup\x2dsysroot.service.mount: Deactivated successfully.
+machine # [    3.157870] systemd[1]: Finished Find NixOS closure.
+machine # [    3.159645] systemd[1]: Reached target Initrd Default Target.
+machine # [    3.162286] systemd[1]: Starting Cleaning Up and Shutting Down Daemons...
+machine # [    3.178522] systemd[1]: Stopped target Initrd Default Target.
+machine # [    3.180074] systemd[1]: Stopped target Basic System.
+machine # [    3.180888] systemd[1]: Stopped target Initrd Root Device.
+machine # [    3.182135] systemd[1]: Stopped target Path Units.
+machine # [    3.182583] systemd[1]: systemd-ask-password-console.path: Deactivated successfully.
+machine # [    3.183322] systemd[1]: Stopped Dispatch Password Requests to Console Directory Watch.
+machine # [    3.184085] systemd[1]: Stopped target Slice Units.
+machine # [    3.184611] systemd[1]: Stopped target Socket Units.
+machine # [    3.185517] systemd[1]: Stopped target System Initialization.
+machine # [    3.186319] systemd[1]: Stopped target Swaps.
+machine # [    3.187722] systemd[1]: Stopped target Timer Units.
+machine # [    3.189212] systemd[1]: dbus.socket: Deactivated successfully.
+machine # [    3.189857] systemd[1]: Closed D-Bus System Message Bus Socket.
+machine # [    3.191249] systemd[1]: initrd-find-nixos-closure.service: Deactivated successfully.
+machine # [    3.193393] systemd[1]: Stopped Find NixOS closure.
+machine # [    3.194045] systemd[1]: Load Kernel Module 9pnet_virtio skipped, unmet condition check ConditionKernelModuleLoaded=!9pnet_virtio
+machine # [    3.195908] systemd[1]: Starting rw-sysroot-nix-store.service...
+machine # [    3.196594] systemd[1]: systemd-sysctl.service: Deactivated successfully.
+machine # [    3.197490] systemd[1]: Stopped Apply Kernel Variables.
+machine # [    3.199356] systemd[1]: systemd-modules-load.service: Deactivated successfully.
+machine # [    3.201126] systemd[1]: Stopped Load Kernel Modules.
+machine # [    3.201906] systemd[1]: systemd-tmpfiles-setup-sysroot.service: Deactivated successfully.
+machine # [    3.203161] systemd[1]: Stopped Create Volatile Files and Directories in the Real Root.
+machine # [    3.204330] systemd[1]: systemd-tmpfiles-setup.service: Deactivated successfully.
+machine # [    3.205167] systemd[1]: Stopped Create System Files and Directories.
+machine # [    3.205931] systemd[1]: Stopped target Local File Systems.
+machine # [    3.208147] systemd[1]: Stopped target Preparation for Local File Systems.
+machine # [    3.209246] systemd[1]: systemd-udev-trigger.service: Deactivated successfully.
+machine # [    3.211225] systemd[1]: Stopped Coldplug All udev Devices.
+machine # [    3.212436] systemd[1]: Stopping Rule-based Manager for Device Events and Files...
+machine # [    3.213897] systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+machine # [    3.216217] systemd[1]: Stopped Virtual Console Setup.
+machine # [    3.227750] systemd[1]: systemd-udevd.service: Deactivated successfully.
+machine # [    3.230085] systemd[1]: Stopped Rule-based Manager for Device Events and Files.
+machine # [    3.233091] systemd[1]: initrd-cleanup.service: Deactivated successfully.
+machine # [    3.234281] systemd[1]: Finished Cleaning Up and Shutting Down Daemons.
+machine # [    3.238989] systemd[1]: systemd-udevd-control.socket: Deactivated successfully.
+machine # [    3.239813] systemd[1]: Closed udev Control Socket.
+machine # [    3.243202] systemd[1]: Starting Cleanup udev Database...
+machine # [    3.244206] systemd[1]: systemd-tmpfiles-setup-dev.service: Deactivated successfully.
+machine # [    3.245312] systemd[1]: Stopped Create Static Device Nodes in /dev.
+machine # [    3.247367] systemd[1]: systemd-tmpfiles-setup-dev-early.service: Deactivated successfully.
+machine # [    3.248284] systemd[1]: Stopped Create Static Device Nodes in /dev gracefully.
+machine # [    3.249091] systemd[1]: kmod-static-nodes.service: Deactivated successfully.
+machine # [    3.249724] systemd[1]: Stopped Create List of Static Device Nodes.
+machine # [    3.251159] systemd[1]: rw-sysroot-nix-store.service: Deactivated successfully.
+machine # [    3.253154] systemd[1]: Finished rw-sysroot-nix-store.service.
+machine # [    3.267162] systemd[1]: initrd-udevadm-cleanup-db.service: Deactivated successfully.
+machine # [    3.268384] systemd[1]: Finished Cleanup udev Database.
+machine # [    3.269432] systemd[1]: Reached target Switch Root.
+machine # [    3.270943] systemd[1]: Starting NixOS Activation...
+machine # [    3.385464] initrd-nixos-activation-start[178]: booting system configuration /nix/store/zj6pp5s0nza4smxqg7kbqxqgd3fccvn1-nixos-system-machine-test
+machine # [    3.433081] initrd-nixos-activation-start[178]: running activation script...
+machine # [    3.842093] initrd-nixos-activation-start[201]: setting up /etc...
+machine # [    4.154208] systemd[1]: initrd-nixos-activation.service: Deactivated successfully.
+machine # [    4.156094] systemd[1]: Finished NixOS Activation.
+machine # [    4.159864] systemd[1]: Starting Switch Root...
+machine # [    4.174875] systemd[1]: Switching root.
+machine # connecting to host...
+machine: Guest shell says: b'Spawning backdoor root shell...\n'
+machine: connected to guest root shell
+machine: (connecting took 9.96 seconds)
+machine: (finished: waiting for the VM to finish booting, in 9.96 seconds)
+machine # .......................                                                  [100%]
+machine # =============================== warnings summary ===============================
+machine # ../../nix/store/2yk1xlxk6mi1fzp3hjhs71rcj2smbqsy-python3-3.12.16-env/lib/python3.12/site-packages/starlette/testclient.py:45
+machine #   /nix/store/2yk1xlxk6mi1fzp3hjhs71rcj2smbqsy-python3-3.12.16-env/lib/python3.12/site-packages/starlette/testclient.py:45: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+machine #     _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+machine # 
+machine # -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+machine # 23 passed, 1 warning in 0.93s
+machine: (finished: must succeed: cd /root/source && coverage run --data-file=/tmp/.coverage -m pytest  tests/test_onion_routing.py -q >&2, in 24.41 seconds)
+machine: must succeed: cd /root/source && coverage xml --rcfile=/root/source/.coveragerc --data-file=/tmp/.coverage -o /tmp/coverage.xml >&2
+machine # Wrote XML report to /tmp/coverage.xml
+machine: (finished: must succeed: cd /root/source && coverage xml --rcfile=/root/source/.coveragerc --data-file=/tmp/.coverage -o /tmp/coverage.xml >&2, in 2.33 seconds)
+machine: must succeed: mkdir -p /tmp/shared/tmplitf2r8x
+machine: (finished: must succeed: mkdir -p /tmp/shared/tmplitf2r8x, in 0.03 seconds)
+machine: must succeed: cp -r /tmp/coverage.xml /tmp/shared/tmplitf2r8x/coverage.xml
+machine: (finished: must succeed: cp -r /tmp/coverage.xml /tmp/shared/tmplitf2r8x/coverage.xml, in 0.03 seconds)
+machine: must succeed: cd /root/source && coverage report --data-file=/tmp/.coverage >&2
+machine # Name                                                                                Stmts   Miss  Cover
+machine # -------------------------------------------------------------------------------------------------------
+machine # selfprivacy_api/__init__.py                                                             0      0   100%
+machine # selfprivacy_api/actions/__init__.py                                                     0      0   100%
+machine # selfprivacy_api/actions/api_tokens.py                                                  92     92     0%
+machine # selfprivacy_api/actions/email_passwords.py                                             21     21     0%
+machine # selfprivacy_api/actions/kanidm_credential_type.py                                      19     19     0%
+machine # selfprivacy_api/actions/otel.py                                                        37     37     0%
+machine # selfprivacy_api/actions/services.py                                                    18     18     0%
+machine # selfprivacy_api/actions/ssh.py                                                         97     97     0%
+machine # selfprivacy_api/actions/system.py                                                      96     96     0%
+machine # selfprivacy_api/actions/users.py                                                      114    114     0%
+machine # selfprivacy_api/app.py                                                                110    110     0%
+machine # selfprivacy_api/backup/__init__.py                                                    427    427     0%
+machine # selfprivacy_api/backup/backuppers/__init__.py                                          37     37     0%
+machine # selfprivacy_api/backup/backuppers/none_backupper.py                                    25     25     0%
+machine # selfprivacy_api/backup/backuppers/restic_backupper.py                                 316    316     0%
+machine # selfprivacy_api/backup/jobs.py                                                         88     88     0%
+machine # selfprivacy_api/backup/local_secret.py                                                 44     44     0%
+machine # selfprivacy_api/backup/providers/__init__.py                                           14     14     0%
+machine # selfprivacy_api/backup/providers/backblaze.py                                           6      6     0%
+machine # selfprivacy_api/backup/providers/local_file.py                                          6      6     0%
+machine # selfprivacy_api/backup/providers/memory.py                                              6      6     0%
+machine # selfprivacy_api/backup/providers/none.py                                                6      6     0%
+machine # selfprivacy_api/backup/providers/provider.py                                           12     12     0%
+machine # selfprivacy_api/backup/storage.py                                                     134    134     0%
+machine # selfprivacy_api/backup/tasks.py                                                       124    124     0%
+machine # selfprivacy_api/backup/util.py                                                         20     20     0%
+machine # selfprivacy_api/dependencies.py                                                         2      2     0%
+machine # selfprivacy_api/exceptions/__init__.py                                                 12      2    83%
+machine # selfprivacy_api/exceptions/abstract_exception.py                                       19      9    53%
+machine # selfprivacy_api/exceptions/kanidm.py                                                   69     31    55%
+machine # selfprivacy_api/exceptions/services.py                                                141     63    55%
+machine # selfprivacy_api/exceptions/ssh.py                                                      24     24     0%
+machine # selfprivacy_api/exceptions/system.py                                                   47     23    51%
+machine # selfprivacy_api/exceptions/tokens.py                                                   45     14    69%
+machine # selfprivacy_api/exceptions/users.py                                                    60     22    63%
+machine # selfprivacy_api/graphql/__init__.py                                                    70     70     0%
+machine # selfprivacy_api/graphql/common_types/__init__.py                                        0      0   100%
+machine # selfprivacy_api/graphql/common_types/backup.py                                         24     24     0%
+machine # selfprivacy_api/graphql/common_types/dns.py                                            10     10     0%
+machine # selfprivacy_api/graphql/common_types/email_password_metadata.py                        19     19     0%
+machine # selfprivacy_api/graphql/common_types/groups.py                                         18     18     0%
+machine # selfprivacy_api/graphql/common_types/jobs.py                                           43     43     0%
+machine # selfprivacy_api/graphql/common_types/kanidm_credential_type.py                         10     10     0%
+machine # selfprivacy_api/graphql/common_types/service.py                                       164    164     0%
+machine # selfprivacy_api/graphql/common_types/system.py                                         11     11     0%
+machine # selfprivacy_api/graphql/common_types/user.py                                           40     40     0%
+machine # selfprivacy_api/graphql/mutations/__init__.py                                           0      0   100%
+machine # selfprivacy_api/graphql/mutations/api_mutations.py                                    103    103     0%
+machine # selfprivacy_api/graphql/mutations/backup_mutations.py                                 134    134     0%
+machine # selfprivacy_api/graphql/mutations/deprecated_mutations.py                              55     55     0%
+machine # selfprivacy_api/graphql/mutations/email_passwords_metadata_mutations.py                21     21     0%
+machine # selfprivacy_api/graphql/mutations/job_mutations.py                                     20     20     0%
+machine # selfprivacy_api/graphql/mutations/mutation_interface.py                                14     14     0%
+machine # selfprivacy_api/graphql/mutations/services_mutations.py                               124    124     0%
+machine # selfprivacy_api/graphql/mutations/storage_mutations.py                                 62     62     0%
+machine # selfprivacy_api/graphql/mutations/system_mutations.py                                 158    158     0%
+machine # selfprivacy_api/graphql/mutations/users_mutations.py                                  101    101     0%
+machine # selfprivacy_api/graphql/queries/__init__.py                                             0      0   100%
+machine # selfprivacy_api/graphql/queries/api_queries.py                                         38     38     0%
+machine # selfprivacy_api/graphql/queries/backup.py                                              54     54     0%
+machine # selfprivacy_api/graphql/queries/common.py                                              17     17     0%
+machine # selfprivacy_api/graphql/queries/groups.py                                               7      7     0%
+machine # selfprivacy_api/graphql/queries/jobs.py                                                30     30     0%
+machine # selfprivacy_api/graphql/queries/logs.py                                                53     53     0%
+machine # selfprivacy_api/graphql/queries/monitoring.py                                          96     96     0%
+machine # selfprivacy_api/graphql/queries/providers.py                                           28     28     0%
+machine # selfprivacy_api/graphql/queries/services.py                                            17     17     0%
+machine # selfprivacy_api/graphql/queries/storage.py                                             12     12     0%
+machine # selfprivacy_api/graphql/queries/system.py                                             125    125     0%
+machine # selfprivacy_api/graphql/queries/users.py                                               22     22     0%
+machine # selfprivacy_api/graphql/schema.py                                                     114    114     0%
+machine # selfprivacy_api/graphql/subscriptions/__init__.py                                       0      0   100%
+machine # selfprivacy_api/graphql/subscriptions/jobs.py                                           9      9     0%
+machine # selfprivacy_api/graphql/subscriptions/logs.py                                          30     30     0%
+machine # selfprivacy_api/jobs/__init__.py                                                      208    133    36%
+machine # selfprivacy_api/jobs/migrate_to_binds.py                                              154    154     0%
+machine # selfprivacy_api/jobs/nix_collect_garbage.py                                            60     60     0%
+machine # selfprivacy_api/jobs/test.py                                                           18     18     0%
+machine # selfprivacy_api/jobs/upgrade_system.py                                                 72     59    18%
+machine # selfprivacy_api/migrations/__init__.py                                                 33     33     0%
+machine # selfprivacy_api/migrations/add_monitoring.py                                           24     24     0%
+machine # selfprivacy_api/migrations/add_postgres_location.py                                    26     26     0%
+machine # selfprivacy_api/migrations/check_for_system_rebuild_jobs.py                            18     18     0%
+machine # selfprivacy_api/migrations/configure_hetzner_bootloader.py                             39     39     0%
+machine # selfprivacy_api/migrations/merge_sp_modules_flake.py                                   20     20     0%
+machine # selfprivacy_api/migrations/migrate_users_from_json.py                                  45     45     0%
+machine # selfprivacy_api/migrations/migration.py                                                14     14     0%
+machine # selfprivacy_api/migrations/move_suggested_services_to_hash.py                          35     35     0%
+machine # selfprivacy_api/migrations/replace_blockdevices_to_uuid.py                             33     33     0%
+machine # selfprivacy_api/migrations/switch_to_flakes.py                                         19     19     0%
+machine # selfprivacy_api/migrations/write_token_to_redis.py                                     44     44     0%
+machine # selfprivacy_api/models/__init__.py                                                      0      0   100%
+machine # selfprivacy_api/models/backup/__init__.py                                               0      0   100%
+machine # selfprivacy_api/models/backup/provider.py                                               8      8     0%
+machine # selfprivacy_api/models/backup/snapshot.py                                               8      8     0%
+machine # selfprivacy_api/models/email_password_metadata.py                                      10      0   100%
+machine # selfprivacy_api/models/group.py                                                        12      1    92%
+machine # selfprivacy_api/models/kanidm_credential_type.py                                        6      6     0%
+machine # selfprivacy_api/models/otel.py                                                          8      8     0%
+machine # selfprivacy_api/models/owned_path.py                                                    5      0   100%
+machine # selfprivacy_api/models/services.py                                                     77     10    87%
+machine # selfprivacy_api/models/tokens/__init__.py                                               0      0   100%
+machine # selfprivacy_api/models/tokens/new_device_key.py                                        20      7    65%
+machine # selfprivacy_api/models/tokens/recovery_key.py                                          26     11    58%
+machine # selfprivacy_api/models/tokens/time.py                                                   8      5    38%
+machine # selfprivacy_api/models/tokens/token.py                                                 12      3    75%
+machine # selfprivacy_api/models/user.py                                                         17      0   100%
+machine # selfprivacy_api/repositories/__init__.py                                                0      0   100%
+machine # selfprivacy_api/repositories/email_password/__init__.py                                 2      2     0%
+machine # selfprivacy_api/repositories/email_password/abstract_email_password_repository.py      15     15     0%
+machine # selfprivacy_api/repositories/email_password/email_password_redis_repository.py         51     51     0%
+machine # selfprivacy_api/repositories/tokens/__init__.py                                         2      0   100%
+machine # selfprivacy_api/repositories/tokens/abstract_tokens_repository.py                     123     77    37%
+machine # selfprivacy_api/repositories/tokens/redis_tokens_repository.py                        123     80    35%
+machine # selfprivacy_api/repositories/users/__init__.py                                          2      0   100%
+machine # selfprivacy_api/repositories/users/abstract_user_repository.py                         32      0   100%
+machine # selfprivacy_api/repositories/users/json_user_repository.py                             90     52    42%
+machine # selfprivacy_api/repositories/users/kanidm_user_repository.py                           98     98     0%
+machine # selfprivacy_api/repositories/users/test_user_repository.py                            131    131     0%
+machine # selfprivacy_api/services/__init__.py                                                  273    149    45%
+machine # selfprivacy_api/services/api_icon.py                                                    1      0   100%
+machine # selfprivacy_api/services/config_item.py                                               145    104    28%
+machine # selfprivacy_api/services/flake_service_manager.py                                      92     64    30%
+machine # selfprivacy_api/services/generic_size_counter.py                                       30     22    27%
+machine # selfprivacy_api/services/mailserver/__init__.py                                        86     36    58%
+machine # selfprivacy_api/services/mailserver/icon.py                                             1      0   100%
+machine # selfprivacy_api/services/moving.py                                                     39     24    38%
+machine # selfprivacy_api/services/onion_routing.py                                               1      0   100%
+machine # selfprivacy_api/services/owned_path.py                                                 61     41    33%
+machine # selfprivacy_api/services/prometheus/__init__.py                                        66     19    71%
+machine # selfprivacy_api/services/prometheus/icon.py                                             1      0   100%
+machine # selfprivacy_api/services/remote.py                                                     16     10    38%
+machine # selfprivacy_api/services/service.py                                                   306    173    43%
+machine # selfprivacy_api/services/suggested.py                                                  79     60    24%
+machine # selfprivacy_api/services/tasks.py                                                      18     18     0%
+machine # selfprivacy_api/services/templated_service.py                                         329    233    29%
+machine # selfprivacy_api/services/test_service/__init__.py                                     120     46    62%
+machine # selfprivacy_api/services/test_service/icon.py                                           1      0   100%
+machine # selfprivacy_api/task_registry.py                                                       46     46     0%
+machine # selfprivacy_api/update_channels.py                                                     21     21     0%
+machine # selfprivacy_api/userpanel/__init__.py                                                   0      0   100%
+machine # selfprivacy_api/userpanel/auth/__init__.py                                              0      0   100%
+machine # selfprivacy_api/userpanel/auth/oauth.py                                                11     11     0%
+machine # selfprivacy_api/userpanel/auth/session.py                                              55     55     0%
+machine # selfprivacy_api/userpanel/routes/__init__.py                                            0      0   100%
+machine # selfprivacy_api/userpanel/routes/dependencies.py                                       13     13     0%
+machine # selfprivacy_api/userpanel/routes/internal.py                                           29     29     0%
+machine # selfprivacy_api/userpanel/routes/login.py                                              47     47     0%
+machine # selfprivacy_api/userpanel/routes/user.py                                              121    121     0%
+machine # selfprivacy_api/userpanel/static/__init__.py                                            2      2     0%
+machine # selfprivacy_api/userpanel/templates/__init__.py                                        15     15     0%
+machine # selfprivacy_api/utils/__init__.py                                                     184    113    39%
+machine # selfprivacy_api/utils/argon2.py                                                        14     14     0%
+machine # selfprivacy_api/utils/block_devices.py                                                175    137    22%
+machine # selfprivacy_api/utils/cached_call.py                                                    3      3     0%
+machine # selfprivacy_api/utils/dbus.py                                                          20      9    55%
+machine # selfprivacy_api/utils/default_subdomains.py                                             2      0   100%
+machine # selfprivacy_api/utils/graphql.py                                                       21     21     0%
+machine # selfprivacy_api/utils/huey.py                                                          76     46    39%
+machine # selfprivacy_api/utils/icons.py                                                          5      5     0%
+machine # selfprivacy_api/utils/kanidm.py                                                       159    121    24%
+machine # selfprivacy_api/utils/localization.py                                                  42     18    57%
+machine # selfprivacy_api/utils/memory_profiler.py                                               22     22     0%
+machine # selfprivacy_api/utils/monitoring.py                                                   154    154     0%
+machine # selfprivacy_api/utils/network.py                                                       19     13    32%
+machine # selfprivacy_api/utils/nix.py                                                           34     20    41%
+machine # selfprivacy_api/utils/oauth_secrets.py                                                 10     10     0%
+machine # selfprivacy_api/utils/observable.py                                                    24     12    50%
+machine # selfprivacy_api/utils/otel.py                                                          89     65    27%
+machine # selfprivacy_api/utils/postgres.py                                                      13      8    38%
+machine # selfprivacy_api/utils/redis_model_storage.py                                           34     25    26%
+machine # selfprivacy_api/utils/redis_pool.py                                                    48     26    46%
+machine # selfprivacy_api/utils/regex_strings.py                                                  1      1     0%
+machine # selfprivacy_api/utils/request_memo.py                                                  17     10    41%
+machine # selfprivacy_api/utils/self_service_portal_utils.py                                     46     46     0%
+machine # selfprivacy_api/utils/singleton_metaclass.py                                            9      4    56%
+machine # selfprivacy_api/utils/ssh.py                                                           51     51     0%
+machine # selfprivacy_api/utils/systemd.py                                                      110     76    31%
+machine # selfprivacy_api/utils/systemd_journal.py                                               44     44     0%
+machine # selfprivacy_api/utils/timeutils.py                                                     17     17     0%
+machine # selfprivacy_api/utils/unix_password.py                                                  9      6    33%
+machine # selfprivacy_api/utils/waitloop.py                                                      29     29     0%
+machine # -------------------------------------------------------------------------------------------------------
+machine # TOTAL                                                                                9395   7744    18%
+machine: (finished: must succeed: cd /root/source && coverage report --data-file=/tmp/.coverage >&2, in 2.50 seconds)
+(finished: run the VM test script, in 29.51 seconds)
+test script finished in 29.57s
+cleanup
+kill QemuMachine (pid 608907)
+machine # qemu-system-x86_64: terminating on signal 15 from pid 608900 (/nix/store/9qkpw9669q6w9nl6bmh2k35nq76i52nf-python3-3.13.18/bin/python3.13)
+(finished: cleanup, in 0.12 seconds)
+additionally exposed symbols:
+    machine,
+    vlan1,
+    start_all, test_script, machines, machines_qemu, machines_nspawn, vlans, driver, log, os, create_machine, subtest, run_tests, join_all, retry, serial_stdout_off, serial_stdout_on, polling_condition, BaseMachine, QemuMachine, NspawnMachine, t, debug, dump_machine_ssh

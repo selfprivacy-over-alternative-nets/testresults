@@ -1,0 +1,97 @@
+# install.usb-0d  net=- on=usb-0d
+# tools/e2e_install_usb.sh
+# ran as: ./dash run install.usb-0d --on usb-0d --to-usb /run/media/a/nixos-minimal-25.11-x86_64 --domain your-domain.example --wifi 'Example WiFi' --disk only --reach cloudflare --name buy --key /home/a/.ssh/selfprivacy-your-domain.example-20261208-1828_ed25519 --env TRANSPORT=https --env USB_DEV=/dev/sda --env USB_CONFIRMED=/dev/sda --env ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default --env FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-08T17:29:58Z
+
+ran as (every value written out):
+  DOMAIN=your-domain.example TRANSPORT=https KEY=/home/a/.ssh/selfprivacy-your-domain.example-20261208-1828_ed25519 USB_DEV=/dev/sda TARGET_DISK=only ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend WIFI_SSID='Example WiFi' WIFI_PSK=<hidden> CF_TUNNEL_TOKEN=<hidden> bash tools/e2e_install_usb.sh
+   warning: your-domain.example does not resolve yet — fine before its records are written, wrong if it is a typo
+
+== 0. preflight — setup availability (USB + wifi spec) ==
+   wifi 'Example WiFi' is in range ✓ (internet via it not verified — that needs connecting)
+
+== 1. the installer image, from the public repo, with what this install needs ==
+   building/fetching the installer image from github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default (nix build) ...
+   image: /home/a/.cache/selfprivacy-usb/iso/iso/nixos-minimal-25.11.20260207.23d72da-x86_64-linux.iso
+   installer image with this install's key and domain, disk, never-erase, secrets: /home/a/.cache/selfprivacy-usb/installer-with-key.iso
+   the stick will install SelfPrivacy for your-domain.example by itself; the disk it erases: the server's ONE internal disk, without a question (with several it asks)
+   never erased by this stick: the 2 serial number(s) of this computer's own disks
+   credentials it carries: CF_TUNNEL_TOKEN WIFI_SSID WIFI_PSK
+
+== 2. write the stick (ERASED): /dev/sda ==
+   (confirmed by name on the command line: dash showed this drive with the other removable drives)
+   /dev/sda1 is opened at /run/media/a/nixos-minimal-25.11-x86_64 and still in use — by: nautilus (pid 16369).
+   Your file manager shows the stick in a window: close that window (or that tab), or click on another folder in it.
+   Leave the stick in. This run goes on by itself once it is free (Ctrl-C stops it; nothing is erased yet) ...
+   unmounted /dev/sda1
+   wiped what an earlier image on this stick may have left after it (MiB 1297 on)
+   … 99% (1358954496 of 1359937536) writing the stick
+   … 100% (1359937536 of 1359937536) writing the stick
+   1296 MiB written in 5s
+   verified: /dev/sda holds the image byte for byte (1359937536 bytes)
+   the stick's block is written after the image (MiB 1297): the installer overwrites it once the install is done —
+   a used stick holds no credential and never installs again
+
+==    done — you may REMOVE the USB from this device. ==
+
+== 3. start the SERVER from the stick — it installs by itself ==
+>>> Put the stick into the SERVER, the server's network cable into your router, and switch it on so that it starts from
+    the stick (its boot menu: often F12, F11, F9 or Esc right after switching on).
+    (A computer that refuses to start from the stick: switch "Secure Boot" off in its setup. A start menu that lists the stick
+    twice: take the entry that says UEFI.)
+    Nothing is typed on the server: the stick carries your domain and the credentials and installs by itself.
+    It ERASES the server's one internal disk — it shows that disk for 30 seconds first (switching the server off stops it).
+    This computer watches when it is on the same network (the server is the one host that accepts this install's key).
+   looking for the server started from the stick (up to 20 min) ...
+   found: the installer runs on the server at root@192.168.1.201 (MAC ec:5c:68:68:51:77)
+
+== 4. the server's disk (ERASED) ==
+   Disks in this computer — the one you choose is ERASED, all of it:
+     > nvme0n1    WDC PC SN730 SDBQNTY-1T00-1001   953.9 GB   serial number 21023T800722   holds now: vfat "SPBOOT", ext4 "selfprivacy"
+     - sda        Kingston DataTraveler Max        953.9 GB   the stick this installer started from: never erased
+
+== 5. the stick installs SelfPrivacy for your-domain.example (10 to 40 minutes; what it prints follows) ==
+   (every line the stick prints: /home/a/.cache/selfprivacy-usb/install-logs/20261208-183711.log)
+   == starting: reading what the stick was given
+   SelfPrivacy installer — for your-domain.example, on a uefi computer
+   the stick carries: CF_TUNNEL_TOKEN WIFI_SSID WIFI_PSK (kept in memory; written to the server's disk at the end, then wiped off the stick)
+   Disks in this computer — the one you choose is ERASED, all of it:
+     > nvme0n1    WDC PC SN730 SDBQNTY-1T00-1001   953.9 GB   serial number 21023T800722   holds now: vfat "SPBOOT", ext4 "selfprivacy"
+     - sda        Kingston DataTraveler Max        953.9 GB   the stick this installer started from: never erased
+   == countdown: ERASING nvme0n1 (WDC PC SN730 SDBQNTY-1T00-1001, 953.9 GB) — this computer's only internal disk — in 30 seconds, to install SelfPrivacy for your-domain.example. SWITCH THIS COMPUTER OFF NOW to stop.
+      erasing nvme0n1 in 30 s (switch the computer off to stop)
+      erasing nvme0n1 in 20 s (switch the computer off to stop)
+      erasing nvme0n1 in 10 s (switch the computer off to stop)
+   == installing: erasing /dev/nvme0n1 and installing SelfPrivacy for your-domain.example on it
+   waiting for the internet — through this computer's network cable into your router, or the stick's wifi
+   no internet over a cable — joining the wifi 'Example WiFi' with the stick's password
+      joined 'Example WiFi'
+   -- 1/6  erasing /dev/nvme0n1 (953.9 GB) — uefi layout
+   -- 2/6  file systems
+   -- 3/6  the configuration from the stick, for your-domain.example, with this install's key and this computer's hardware
+   -- 4/6  nixos-install: downloads and builds the system (10 to 40 minutes)
+   reading the configuration and working out what this server needs (minutes without news are normal) ...
+   filesystem error: cannot create directory: No space left on device [/mnt/nix/store/99f9ksfwybf3naavcfs42wjyssqiliq5-source/pkgs/by-name/md/mdx-language-server]
+   unpacking 'github:NixOS/nixpkgs/23d72dabcb3b12469f57b37170fcbc1789bd7457?narHash=sha256-z5NJPSBwsLf/OfD8WTmh79tlSU8XgIbwmk6qB1/TFzY%3D' into the Git cache...
+   error:
+          … while evaluating the attribute 'nixpkgs.result'
+            at «flakes-internal»/call-flake.nix:94:7:
+              93|     {
+              94|       result =
+                |       ^
+              95|         if node.flake or true then
+   
+          … in the condition of the assert statement
+            at «flakes-internal»/call-flake.nix:96:11:
+              95|         if node.flake or true then
+              96|           assert builtins.isFunction flake.outputs;
+                |           ^
+              97|           result
+   
+          (stack trace truncated; use '--show-trace' to show the full, detailed trace)
+   
+          error: creating directory '/mnt/nix/store/tmp-2824-1455410859': No space left on device
+   == failed: the install stopped (exit 1) — the lines above say why
+the install did NOT finish (the lines above say why). To try again: this same command — a complete fresh run.
+(every line the stick printed: /home/a/.cache/selfprivacy-usb/install-logs/20261208-183711.log)

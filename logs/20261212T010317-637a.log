@@ -1,0 +1,30 @@
+# install.usb-0d  net=- on=usb-0d
+# tools/e2e_install_usb.sh
+# ran as: ./dash run install.usb-0d --on usb-0d --to-usb /run/media/a/nixos-minimal-26.05-x86_64 --domain your-domain.example --wifi Scherpenkampweg49 --disk only --reach cloudflare --name buy --key /home/a/.ssh/selfprivacy-your-domain.example-20261212-0102_ed25519 --env TRANSPORT=https --env USB_DEV=/dev/sda --env USB_CONFIRMED=/dev/sda --env ISO_FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default --env FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-12T00:03:20Z
+
+ran as (every value written out):
+  DOMAIN=your-domain.example TRANSPORT=https KEY=/home/a/.ssh/selfprivacy-your-domain.example-20261212-0102_ed25519 USB_DEV=/dev/sda TARGET_DISK=only ISO_FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default FLAKE=github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend WIFI_SSID='Scherpenkampweg49' WIFI_PSK=<hidden> CF_TUNNEL_TOKEN=<hidden> bash tools/e2e_install_usb.sh
+   your-domain.example exists in DNS ✓
+
+== 6/21 Building the USB stick ==
+
+== 0. preflight — setup availability (USB + wifi spec) ==
+   wifi 'Scherpenkampweg49' is in range ✓ (internet via it not verified — that needs connecting)
+
+== 1. the installer image, from the public repo, with what this install needs ==
+   building/fetching the installer image from github:selfprivacy-over-alternative-nets/Manager-Ubuntu-SelfPrivacy-over-alternative-nets?dir=backend#packages.x86_64-linux.default (nix build) ...
+   nothing to fetch or build: this image was made before
+   (the image's whole build log: /home/a/.cache/selfprivacy-usb/image-logs/20261212-010322.log)
+   image: /home/a/.cache/selfprivacy-usb/iso/iso/nixos-minimal-26.05.20261202.02c2b5b-x86_64-linux.iso
+   installer image with this install's key and domain, disk, tor, never-erase, secrets: /home/a/.cache/selfprivacy-usb/installer-with-key.iso
+   the stick will install SelfPrivacy for your-domain.example by itself; the disk it erases: the server's ONE internal disk, without a question (with several it asks)
+   never erased by this stick: the 2 serial number(s) of this computer's own disks
+   credentials it carries: CF_TUNNEL_TOKEN WIFI_SSID WIFI_PSK
+   Tor: on — the server is also an onion service, the second way in (switched off with --no-tor, or later in the app)
+
+== 7/21 Write the stick (ERASED): /dev/sda ==
+
+   (confirmed on the command line: dash showed this drive with the other removable drives, and ERASE was typed)
+   ✓ unmounted /dev/sda1

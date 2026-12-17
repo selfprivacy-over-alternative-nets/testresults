@@ -1,0 +1,44 @@
+# install.usb-0a  net=- on=usb-0a
+# tools/e2e_install_usb.sh
+# ran as: ./dash run install.usb-0a --on usb-0a --to-usb /run/media/a/nixos-minimal-25.11-x86_64 --domain selfprivacy.box --disk only --reach tailscale --key /home/a/.ssh/selfprivacy-selfprivacy.box-20261209-2227_ed25519 --env TRANSPORT=https --env USB_DEV=/dev/sda --env USB_CONFIRMED=/dev/sda --env ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default --env FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend
+# cwd /home/a/git/personal/selfprivacy/dev-dashboard
+# started 2026-12-09T21:27:53Z
+
+ran as (every value written out):
+  DOMAIN=selfprivacy.box TRANSPORT=https KEY=/home/a/.ssh/selfprivacy-selfprivacy.box-20261209-2227_ed25519 USB_DEV=/dev/sda TARGET_DISK=only ISO_FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default FLAKE=github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend bash tools/e2e_install_usb.sh
+   warning: selfprivacy.box does not resolve yet — fine before its records are written, wrong if it is a typo
+
+== 0. preflight — setup availability (USB + wifi spec) ==
+
+== 1. the installer image, from the public repo, with what this install needs ==
+   building/fetching the installer image from github:selfprivacy-over-tor/Manager-Ubuntu-SelfPrivacy-Over-Tor?dir=backend#packages.x86_64-linux.default (nix build) ...
+   image: /home/a/.cache/selfprivacy-usb/iso/iso/nixos-minimal-25.11.20260207.23d72da-x86_64-linux.iso
+   installer image with this install's key and domain, disk, never-erase, secrets: /home/a/.cache/selfprivacy-usb/installer-with-key.iso
+   the stick will install SelfPrivacy for selfprivacy.box by itself; the disk it erases: the server's ONE internal disk, without a question (with several it asks)
+   never erased by this stick: the 2 serial number(s) of this computer's own disks
+   credentials it carries: none
+
+== 2. write the stick (ERASED): /dev/sda ==
+   (confirmed by name on the command line: dash showed this drive with the other removable drives)
+   /dev/sda1 is opened at /run/media/a/nixos-minimal-25.11-x86_64 and still in use — by: nautilus (pid 40404).
+   Your file manager shows the stick in a window: close that window (or that tab), or click on another folder in it.
+   Leave the stick in. This run goes on by itself once it is free (Ctrl-C stops it; nothing is erased yet) ...
+   unmounted /dev/sda1
+   wiped what an earlier image on this stick may have left after it (MiB 1297 on)
+   … 100% (1359937536 of 1359937536) writing the stick
+   1296 MiB written in 6s
+   verified: /dev/sda holds the image byte for byte (1359937536 bytes)
+   the stick's block is written after the image (MiB 1297): the installer overwrites it once the install is done —
+   a used stick holds no credential and never installs again
+
+==    done — you may REMOVE the USB from this device. ==
+
+== 3. start the SERVER from the stick — it installs by itself ==
+>>> Put the stick into the SERVER, the server's network cable into your router, and switch it on so that it starts from
+    the stick (its boot menu: often F12, F11, F9 or Esc right after switching on).
+    (A computer that refuses to start from the stick: switch "Secure Boot" off in its setup. A start menu that lists the stick
+    twice: take the entry that says UEFI.)
+    Nothing is typed on the server: the stick carries your domain and installs by itself.
+    It ERASES the server's one internal disk — it shows that disk for 30 seconds first (switching the server off stops it).
+    This computer watches when it is on the same network (the server is the one host that accepts this install's key).
+   looking for the server started from the stick (up to 20 min) ...
