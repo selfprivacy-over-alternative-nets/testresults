@@ -1,5 +1,6 @@
-# Videos are large, local-only artifacts. Everything else (results, logs, screenshots) is committed.
-*.mp4
-*.webm
-*.mkv
-*.mov
+# This repo is PUBLIC. Only results.jsonl and logs/ are published — by `./dash publish` (dev-dashboard req 226), which first puts
+# the stand-ins in for every real value (the private deny list) and refuses while the scan still finds one.
+# Everything in media/ — the app's screenshots, the CLI's casts, GIFs and videos (req 221), the recordings — stays on the computer
+# that made it: a picture cannot be looked through for real values.
+media/*
+!media/.gitkeep
